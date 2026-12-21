@@ -1,11 +1,13 @@
 [
   {
-    "nom": "Zied Tlemçani",
+    "nom": "Ziad Tlemçani",
     "nationalites": [
       "Tunisie"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Vitória Sport Clube",
+      "Vissel Kobe"
     ],
     "ligues": [
       "Tunisie",
@@ -25,7 +27,12 @@
     ],
     "clubs": [
       "Club sportif sfaxien",
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "FC Metz",
+      "Al-Nassr FC",
+      "Zamalek SC",
+      "Al-Duhail SC",
+      "Al-Gharafa SC"
     ],
     "ligues": [
       "Tunisie",
@@ -49,7 +56,10 @@
     ],
     "clubs": [
       "Stade tunisien",
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Al-Duhail SC",
+      "KAS Eupen",
+      "Al-Arabi SC"
     ],
     "ligues": [
       "Tunisie",
@@ -95,7 +105,15 @@
       "Nigeria"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Bridge F.C.",
+      "Roda JC Kerkrade",
+      "PFC Levski Sofia",
+      "Columbus Crew",
+      "IF Elfsborg",
+      "C.D. Santa Clara",
+      "Iraklis Thessaloniki",
+      "Guangzhou City F.C."
     ],
     "ligues": [
       "Nigeria",
@@ -107,7 +125,10 @@
       "Chine"
     ],
     "poste": "Milieu",
-    "trophees": []
+    "trophees": [
+      "Supercoupe CAF",
+      "Coupe afro-asiatique"
+    ]
   },
   {
     "nom": "Radhi Jaïdi",
@@ -115,7 +136,10 @@
       "Tunisie"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Southampton FC",
+      "Bolton Wanderers",
+      "Birmingham City"
     ],
     "ligues": [
       "Tunisie",
@@ -138,7 +162,13 @@
       "Algérie"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "SC Bastia",
+      "OGC Nice",
+      "VfL Bochum",
+      "1. FC Kaiserslautern",
+      "Al-Nassr FC",
+      "Angers SCO"
     ],
     "ligues": [
       "Italie",
@@ -157,7 +187,9 @@
       "Ghana"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Asante Kotoko",
+      "Columbus Crew"
     ],
     "ligues": [
       "Ghana",
@@ -180,7 +212,10 @@
       "Club sportif sfaxien",
       "Espérance sportive de Tunis",
       "Union sportive monastirienne",
-      "Stade tunisien"
+      "Stade tunisien",
+      "FC Metz",
+      "Al-Ettifaq FC",
+      "Ismaily SC"
     ],
     "ligues": [
       "Tunisie",
@@ -202,7 +237,12 @@
       "Nigeria"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Bendel Insurance",
+      "FC Shakhtar Donetsk",
+      "Wigan Athletic",
+      "Kayserispor",
+      "FC Sevastopol"
     ],
     "ligues": [
       "Nigeria",
@@ -223,7 +263,11 @@
       "Tunisie"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Çaykur Rizespor",
+      "Benevento Calcio",
+      "Rubin Kazan",
+      "FC Lorient"
     ],
     "ligues": [
       "Tunisie",
@@ -268,7 +312,15 @@
       "Côte d'Ivoire"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Séwé Sport",
+      "Al Ain FC",
+      "1. FC Kaiserslautern",
+      "Hamburger SV",
+      "SV Werder Bremen",
+      "TSG Hoffenheim",
+      "AS Saint-Étienne",
+      "Energie Cottbus"
     ],
     "ligues": [
       "Côte d'Ivoire",
@@ -293,7 +345,14 @@
       "Tunisie"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "SC Bastia",
+      "Leyton Orient",
+      "Astra Giurgiu",
+      "SM Caen",
+      "Kasımpaşa",
+      "Denizlispor",
+      "CFR Cluj"
     ],
     "ligues": [
       "Tunisie",
@@ -318,7 +377,12 @@
       "Jeunesse sportive kairouanaise",
       "Espérance sportive de Tunis",
       "Stade tunisien",
-      "Club africain"
+      "Club africain",
+      "Sfax Railways Sports",
+      "Paris FC",
+      "SM Caen",
+      "SM Caen B",
+      "OGC Nice"
     ],
     "ligues": [
       "Tunisie",
@@ -336,18 +400,32 @@
       "Mali"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "AS Évry",
+      "Le Poiré-sur-Vie",
+      "Amiens SC",
+      "CS Marítimo",
+      "FC Porto",
+      "Vitória SC",
+      "Al-Hilal SFC",
+      "Sharjah FC",
+      "Al-Diriyah FC",
+      "FC Palm City"
     ],
     "ligues": [
       "France",
-      "Tunisie",
       "Portugal",
       "Arabie saoudite",
       "Émirats arabes unis"
     ],
     "poste": "Attaquant",
     "trophees": [
-      "Championnat de Tunisie"
+      "Championnat du Portugal",
+      "Coupe du Portugal",
+      "Supercoupe du Portugal",
+      "Ligue des champions de l’AFC",
+      "Championnat d’Arabie saoudite",
+      "Supercoupe d’Arabie saoudite",
+      "Coupe du Roi des champions"
     ]
   },
   {
@@ -379,7 +457,9 @@
       "Tunisie"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Yeni Malatyaspor",
+      "Al-Ahli SC"
     ],
     "ligues": [
       "Tunisie",
@@ -399,7 +479,9 @@
     ],
     "clubs": [
       "Union sportive monastirienne",
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "1. FC Nürnberg",
+      "FSV Frankfurt"
     ],
     "ligues": [
       "Tunisie",
@@ -416,7 +498,15 @@
       "Nigeria"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "USM Alger",
+      "Al-Shabab FC",
+      "Sivasspor",
+      "Beşiktaş",
+      "Kardemir Karabükspor",
+      "İstanbul Başakşehir",
+      "Manisaspor",
+      "Al-Ettifaq FC"
     ],
     "ligues": [
       "Nigeria",
@@ -464,7 +554,8 @@
     ],
     "clubs": [
       "Espérance sportive de Tunis",
-      "Club sportif sfaxien"
+      "Club sportif sfaxien",
+      "Kuwait SC"
     ],
     "ligues": [
       "Tunisie",
@@ -484,7 +575,13 @@
       "Tunisie"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "RC Lens",
+      "SM Caen",
+      "AJ Auxerre",
+      "Stade Brestois 29",
+      "Al-Sailiya SC",
+      "Kuwait SC"
     ],
     "ligues": [
       "Tunisie",
@@ -522,7 +619,13 @@
       "Cameroun"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "FC Sochaux-Montbéliard",
+      "BSC Young Boys",
+      "Lausanne-Sport",
+      "Platanias",
+      "Olympiacos",
+      "Al-Orobah FC"
     ],
     "ligues": [
       "Cameroun",
@@ -568,7 +671,8 @@
       "Tunisie"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Al-Ahli Saudi FC"
     ],
     "ligues": [
       "Tunisie",
@@ -586,7 +690,10 @@
       "Côte d'Ivoire"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Stade d'Abidjan",
+      "Lazer FC",
+      "Africa Sports d’Abidjan"
     ],
     "ligues": [
       "Côte d'Ivoire",
@@ -607,7 +714,13 @@
       "Maroc"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Raja Club Athletic",
+      "Qatar SC",
+      "Al-Nassr FC",
+      "Lille OSC",
+      "Al-Ittihad FC",
+      "Al-Ahli SC"
     ],
     "ligues": [
       "Maroc",
@@ -628,7 +741,13 @@
       "Tunisie"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Royal Excelsior Mouscron",
+      "CS Visé",
+      "OH Leuven",
+      "KSC Lokeren",
+      "Qatar SC",
+      "Udinese Calcio"
     ],
     "ligues": [
       "Tunisie",
@@ -649,7 +768,10 @@
       "Tunisie"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Olympique de Béja",
+      "AS Soliman",
+      "Club sportif de Hammam Lif"
     ],
     "ligues": [
       "Tunisie",
@@ -690,7 +812,11 @@
     ],
     "clubs": [
       "Espérance sportive de Tunis",
-      "Club sportif de Hammam Lif"
+      "Club sportif de Hammam Lif",
+      "ES Troyes AC",
+      "Antalyaspor",
+      "Gençlerbirliği SK",
+      "Shabab Al-Ahli Dubai"
     ],
     "ligues": [
       "Tunisie",
@@ -713,7 +839,13 @@
       "Tunisie"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Olympique Lyonnais Reserves and Academy",
+      "Juventus F.C. Next Gen",
+      "Standard Liège",
+      "US Cremonese",
+      "Delfino Pescara 1936",
+      "US Lecce"
     ],
     "ligues": [
       "France",
@@ -751,7 +883,10 @@
     ],
     "clubs": [
       "Jeunesse sportive kairouanaise",
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Denizlispor",
+      "Genoa CFC",
+      "Al-Ahli Saudi FC"
     ],
     "ligues": [
       "Tunisie",
@@ -774,7 +909,13 @@
     ],
     "clubs": [
       "Club africain",
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Stade Malien",
+      "Djoliba AC",
+      "Ismaily SC",
+      "Lokomotiv Moscow",
+      "Kuban Krasnodar",
+      "FC Krasnodar"
     ],
     "ligues": [
       "Mali",
@@ -822,7 +963,10 @@
       "Tunisie"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Ferencváros TC",
+      "Al Ahly FC",
+      "Al Shamal SC"
     ],
     "ligues": [
       "Tunisie",
@@ -842,7 +986,8 @@
       "Tunisie"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Genoa CFC"
     ],
     "ligues": [
       "Tunisie",
@@ -865,11 +1010,14 @@
       "Algérie"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "NA Hussein Dey",
+      "Al-Ahli Tripoli"
     ],
     "ligues": [
       "Algérie",
-      "Tunisie"
+      "Tunisie",
+      "Libye"
     ],
     "poste": "Défenseur",
     "trophees": [
@@ -884,7 +1032,9 @@
     "clubs": [
       "Espérance sportive de Tunis",
       "Olympique de Béja",
-      "Club sportif de Hammam Lif"
+      "Club sportif de Hammam Lif",
+      "FC Vorskla Poltava",
+      "Gaziantepspor"
     ],
     "ligues": [
       "Tunisie",
@@ -908,7 +1058,11 @@
     "clubs": [
       "Étoile sportive du Sahel",
       "Espérance sportive de Tunis",
-      "Stade tunisien"
+      "Stade tunisien",
+      "Moto Club de São Luís",
+      "SC Bastia",
+      "Al Sadd SC",
+      "Sakaryaspor"
     ],
     "ligues": [
       "Brésil",
@@ -933,7 +1087,9 @@
     ],
     "clubs": [
       "Espérance sportive de Tunis",
-      "Club sportif de Hammam Lif"
+      "Club sportif de Hammam Lif",
+      "OGC Nice",
+      "AS Monaco"
     ],
     "ligues": [
       "Tunisie",
@@ -974,7 +1130,8 @@
     ],
     "clubs": [
       "Club africain",
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Lillestrøm SK"
     ],
     "ligues": [
       "Tunisie",
@@ -1015,7 +1172,19 @@
       "Nigeria"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Stationery Stores FC",
+      "ASEC Mimosas",
+      "Servette FC",
+      "Pécsi MFC",
+      "Ferencvárosi TC",
+      "Mamelodi Sundowns",
+      "KSV Roeselare",
+      "Polonia Warszawa",
+      "1. FC Magdeburg",
+      "FC Sachsen Leipzig",
+      "Al-Khaleej FC",
+      "Shooting Stars SC"
     ],
     "ligues": [
       "Nigeria",
@@ -1024,7 +1193,10 @@
       "Tunisie",
       "Pologne",
       "Belgique",
-      "Vietnam"
+      "Vietnam",
+      "Afrique du Sud",
+      "Allemagne",
+      "Arabie saoudite"
     ],
     "poste": "Milieu",
     "trophees": [
@@ -1039,7 +1211,9 @@
     "clubs": [
       "Club sportif de Hammam Lif",
       "Espérance sportive de Tunis",
-      "Club athlétique bizertin"
+      "Club athlétique bizertin",
+      "Al-Ittihad FC",
+      "Olympique de Marseille"
     ],
     "ligues": [
       "Tunisie",
@@ -1047,7 +1221,10 @@
       "Arabie saoudite"
     ],
     "poste": "Attaquant",
-    "trophees": []
+    "trophees": [
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
   },
   {
     "nom": "Hocine Ragued",
@@ -1056,7 +1233,13 @@
       "Tunisie"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "FC Istres",
+      "Paris Saint-Germain",
+      "FC Gueugnon",
+      "RAEC Mons",
+      "Slavia Prague",
+      "Karabükspor"
     ],
     "ligues": [
       "France",
@@ -1075,7 +1258,14 @@
       "Jordanie"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Al-Ramtha SC",
+      "Al-Sailiya SC",
+      "Al-Ahli Tripoli",
+      "Al-Wehdat SC",
+      "Al-Shorta SC",
+      "Al-Hussein SC",
+      "Raja Club Athletic"
     ],
     "ligues": [
       "Jordanie",
@@ -1152,7 +1342,8 @@
       "Tunisie"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Genoa CFC"
     ],
     "ligues": [
       "Tunisie",
@@ -1174,7 +1365,11 @@
       "Ghana"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Hearts of Oak",
+      "Sogndal Fotball",
+      "Ümraniyespor",
+      "Balıkesirspor"
     ],
     "ligues": [
       "Ghana",
@@ -1215,7 +1410,13 @@
     ],
     "clubs": [
       "Club athlétique bizertin",
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Coton Sport FC de Garoua",
+      "BSC Young Boys",
+      "Fenerbahçe",
+      "Real Zaragoza",
+      "Eskişehirspor",
+      "ES Troyes AC"
     ],
     "ligues": [
       "Cameroun",
@@ -1261,7 +1462,15 @@
       "Nigeria"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Bridge F.C.",
+      "Enyimba International F.C.",
+      "FC Sion",
+      "Kazma SC",
+      "Kelantan FA",
+      "Johor Darul Ta’zim",
+      "Armed Forces FC",
+      "Perlis FA"
     ],
     "ligues": [
       "Nigeria",
@@ -1368,7 +1577,10 @@
       "Côte d'Ivoire"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "ASEC Mimosas",
+      "Al Jazira Club",
+      "Al Ain FC"
     ],
     "ligues": [
       "Côte d'Ivoire",
@@ -1536,7 +1748,10 @@
       "Maroc"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Adanaspor",
+      "Erzurumspor",
+      "Bursaspor"
     ],
     "ligues": [
       "Maroc",
@@ -1552,17 +1767,27 @@
   {
     "nom": "Emmanuel Mathias",
     "nationalites": [
-      "Nigeria"
+      "Togo"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "BCC Lions",
+      "Étoile Filante de Lomé",
+      "EGS Gafsa",
+      "Hapoel Petah Tikva",
+      "Heartland FC",
+      "Mamelodi Sundowns",
+      "ZESCO United",
+      "Platinum Stars",
+      "Lusaka Dynamos"
     ],
     "ligues": [
       "Nigeria",
       "Tunisie",
       "Afrique du Sud",
       "Israël",
-      "Zambie"
+      "Zambie",
+      "Togo"
     ],
     "poste": "Défenseur",
     "trophees": [
@@ -1594,7 +1819,15 @@
       "Mali"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Centre Salif Keita",
+      "JS Kabylie",
+      "Al Ahli Tripoli",
+      "Al-Duhail SC",
+      "FC Istres",
+      "Raja Club Athletic",
+      "Hassania Agadir",
+      "FC Arouca"
     ],
     "ligues": [
       "Mali",
@@ -1700,7 +1933,9 @@
     ],
     "clubs": [
       "Espérance sportive de Tunis",
-      "Club sportif de Hammam Lif"
+      "Club sportif de Hammam Lif",
+      "MKE Ankaragücü",
+      "Al-Qadsiah FC"
     ],
     "ligues": [
       "Tunisie",
@@ -1721,7 +1956,16 @@
       "Zambie"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Konkola Blades",
+      "Witbank Aces",
+      "FC Sion",
+      "Orlando Pirates",
+      "Dangerous Darkies",
+      "Moroka Swallows",
+      "FC AK",
+      "AmaZulu FC",
+      "Mpumalanga Black Aces"
     ],
     "ligues": [
       "Zambie",
@@ -1801,7 +2045,11 @@
     "clubs": [
       "Espérance sportive de Tunis",
       "Club sportif sfaxien",
-      "Club athlétique bizertin"
+      "Club athlétique bizertin",
+      "AS Ariana",
+      "FK Partizan",
+      "Al-Khor SC",
+      "ENPPI SC"
     ],
     "ligues": [
       "Tunisie",
@@ -1865,7 +2113,12 @@
       "Maroc"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Lierse SK",
+      "Paris FC",
+      "F91 Dudelange",
+      "Neftçi PFK",
+      "Raja Club Athletic"
     ],
     "ligues": [
       "Belgique",
@@ -1884,7 +2137,11 @@
       "France"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "RKC Waalwijk",
+      "FC Viktoria Plzeň",
+      "FC Fastav Zlín",
+      "FKS Stal Mielec"
     ],
     "ligues": [
       "France",
@@ -1903,14 +2160,28 @@
       "Nigeria"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Prime FC",
+      "Kiên Giang FC",
+      "Hoang Anh Gia Lai",
+      "Kahramanmaraşspor",
+      "Long An FC",
+      "Becamex Bình Dương",
+      "XSKT Cần Thơ",
+      "Hanoi FC",
+      "Ararat Yerevan",
+      "Oman Club",
+      "Song Lam Nghe An",
+      "Quy Nhon Binh Dinh FC"
     ],
     "ligues": [
       "Nigeria",
       "Russie",
       "Tunisie",
       "Vietnam",
-      "Arménie"
+      "Arménie",
+      "Turquie",
+      "Oman"
     ],
     "poste": "Attaquant",
     "trophees": [
@@ -1925,7 +2196,10 @@
       "Tunisie"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Stade Gabésien",
+      "Abha Club",
+      "Al-Wehda FC"
     ],
     "ligues": [
       "Tunisie",
@@ -1946,7 +2220,11 @@
       "Algérie"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "USM Alger",
+      "RC Arbaâ",
+      "Al-Ain FC",
+      "CR Belouizdad"
     ],
     "ligues": [
       "Algérie",
@@ -2004,7 +2282,16 @@
       "Algérie"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "OGC Nice",
+      "AS Cannes",
+      "KAA Gent",
+      "SC Bastia",
+      "MC Alger",
+      "AC Arles",
+      "CS Marítimo",
+      "CF Os Belenenses",
+      "Grenoble Foot 38"
     ],
     "ligues": [
       "France",
@@ -2047,7 +2334,9 @@
     ],
     "clubs": [
       "Club athlétique bizertin",
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Évian Thonon Gaillard",
+      "Wadi Degla SC"
     ],
     "ligues": [
       "Tunisie",
@@ -2090,7 +2379,10 @@
       "Algérie"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "USM Blida",
+      "ES Sétif",
+      "Damac FC"
     ],
     "ligues": [
       "Algérie",
@@ -2109,7 +2401,14 @@
     ],
     "clubs": [
       "Espérance sportive de Tunis",
-      "Club sportif de Hammam Lif"
+      "Club sportif de Hammam Lif",
+      "JS Kabylie",
+      "Al-Ittihad Tripoli",
+      "Sunshine Stars FC",
+      "Kahramanmaraşspor",
+      "Gaziantep FK",
+      "FC Irtysh Pavlodar",
+      "FC Taraz"
     ],
     "ligues": [
       "Nigeria",
@@ -2166,7 +2465,10 @@
       "Sénégal"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "ASC Jaraaf",
+      "Stade Lavallois",
+      "FC Nantes"
     ],
     "ligues": [
       "Sénégal",
@@ -2185,7 +2487,19 @@
       "Côte d'Ivoire"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Espoir Koumassi",
+      "Difaâ Hassani d’El Jadida",
+      "Ittihad Khemisset",
+      "Rapide Oued Zem",
+      "SC Gagnoa",
+      "KV Mechelen",
+      "RWDM",
+      "Hapoel Jerusalem",
+      "Tuzlaspor",
+      "Ankara Keçiörengücü",
+      "Beykoz Anadolu Spor",
+      "APR FC"
     ],
     "ligues": [
       "Côte d'Ivoire",
@@ -2194,7 +2508,8 @@
       "Tunisie",
       "France",
       "Israël",
-      "Turquie"
+      "Turquie",
+      "Rwanda"
     ],
     "poste": "Attaquant",
     "trophees": [
@@ -2235,7 +2550,15 @@
       "Ghana"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Great Olympics",
+      "Wacker Innsbruck",
+      "Eleven Wise",
+      "Tema Youth",
+      "Berekum Chelsea",
+      "Al Dhafra FC",
+      "Asante Kotoko SC",
+      "Yalova SK"
     ],
     "ligues": [
       "Ghana",
@@ -2277,7 +2600,15 @@
       "Cameroun"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Canon Yaoundé",
+      "JSM Béjaïa",
+      "FC Sion",
+      "T-Team FC",
+      "Neman Grodno",
+      "Al-Yarmouk SC",
+      "AS Fortuna de Mfou",
+      "Al-Khaleej FC"
     ],
     "ligues": [
       "Cameroun",
@@ -2285,7 +2616,9 @@
       "Tunisie",
       "Suisse",
       "Malaisie",
-      "Koweït"
+      "Koweït",
+      "Biélorussie",
+      "Arabie saoudite"
     ],
     "poste": "Attaquant",
     "trophees": [
@@ -2300,7 +2633,19 @@
       "Liberia"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Videoton FC",
+      "Al-Wakrah SC",
+      "Degerfors IF",
+      "Al-Ittihad SC",
+      "Al-Arabi SC",
+      "Al-Rayyan SC",
+      "Al-Khor SC",
+      "Perak FC",
+      "PSMS Medan",
+      "Persija Jakarta",
+      "Sriwijaya FC",
+      "Persis Solo"
     ],
     "ligues": [
       "Liberia",
@@ -2310,7 +2655,8 @@
       "Qatar",
       "Émirats arabes unis",
       "Indonésie",
-      "Arabie saoudite"
+      "Arabie saoudite",
+      "Malaisie"
     ],
     "poste": "Attaquant",
     "trophees": [
@@ -2323,7 +2669,8 @@
       "Tunisie"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Red Star FC"
     ],
     "ligues": [
       "Tunisie",
@@ -2360,17 +2707,30 @@
   {
     "nom": "Ady",
     "nationalites": [
-      "Brésil"
+      "Brésil",
+      "Tunisie"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Poções",
+      "EC Bahia",
+      "Santa Cruz FC",
+      "Madureira EC",
+      "Goiás EC",
+      "Santos FC",
+      "AA Portuguesa",
+      "Al-Qadsiah FC",
+      "Al-Ahli Tripoli",
+      "TPS Turku",
+      "JJK Jyväskylä",
+      "MyPa"
     ],
     "ligues": [
       "Brésil",
       "Tunisie",
       "Libye",
-      "Turquie",
-      "Chine"
+      "Arabie saoudite",
+      "Finlande"
     ],
     "poste": "Milieu",
     "trophees": [
@@ -2427,7 +2787,14 @@
     "clubs": [
       "Stade tunisien",
       "Espérance sportive de Tunis",
-      "Avenir sportif de La Marsa"
+      "Avenir sportif de La Marsa",
+      "Africa Sports d’Abidjan",
+      "Misr Lel Makkasa SC",
+      "Al Ahly SC",
+      "Gaziantep FK",
+      "Hajer Club",
+      "HJK Helsinki",
+      "Tala’ea El-Gaish SC"
     ],
     "ligues": [
       "Côte d'Ivoire",
@@ -2503,13 +2870,29 @@
       "Cameroun"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Venezia FC",
+      "Palermo FC",
+      "AC Cesena",
+      "AS Martina Franca",
+      "Al-Ain FC",
+      "Sharjah FC",
+      "Al-Ahli Tripoli",
+      "FC Zirka Kropyvnytskyi",
+      "Sheikh Russel KC",
+      "Benfica de Luanda",
+      "Sriwijaya FC"
     ],
     "ligues": [
       "Cameroun",
       "Italie",
       "Tunisie",
-      "Émirats arabes unis"
+      "Émirats arabes unis",
+      "Libye",
+      "Ukraine",
+      "Bangladesh",
+      "Angola",
+      "Indonésie"
     ],
     "poste": "Milieu",
     "trophees": [
@@ -2589,13 +2972,25 @@
       "Nigeria"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Shooting Stars SC",
+      "FC Schaffhausen",
+      "Rot-Weiß Oberhausen",
+      "SV Braunau",
+      "Bnei Sakhnin FC",
+      "Maccabi Herzliya",
+      "Hapoel Be’er Sheva",
+      "Julius Berger FC",
+      "Enyimba International FC"
     ],
     "ligues": [
       "Nigeria",
       "Tunisie",
       "Suisse",
-      "Égypte"
+      "Égypte",
+      "Allemagne",
+      "Autriche",
+      "Israël"
     ],
     "poste": "Milieu",
     "trophees": [
@@ -2651,7 +3046,8 @@
     "clubs": [
       "Union sportive monastirienne",
       "Espérance sportive de Tunis",
-      "Stade tunisien"
+      "Stade tunisien",
+      "Stella Club d’Adjamé"
     ],
     "ligues": [
       "Côte d'Ivoire",
@@ -2659,7 +3055,13 @@
       "Libye"
     ],
     "poste": "Milieu",
-    "trophees": []
+    "trophees": [
+      "Ligue des champions CAF",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie",
+      "Supercoupe de Tunisie",
+      "Coupe arabe des clubs"
+    ]
   },
   {
     "nom": "Marouane Bokri",
@@ -2696,13 +3098,23 @@
       "Tunisie"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "CD Tenerife",
+      "Al-Ain FC",
+      "Al Mokawloon Al Arab",
+      "Al-Ahli Benghazi",
+      "Stade Tunisien",
+      "Dibba Al-Hisn",
+      "Al-Quwa Al-Jawiya"
     ],
     "ligues": [
       "Tunisie",
       "Espagne",
       "Arabie saoudite",
-      "Égypte"
+      "Égypte",
+      "Libye",
+      "Émirats arabes unis",
+      "Irak"
     ],
     "poste": "Attaquant",
     "trophees": []
@@ -2713,7 +3125,10 @@
       "Algérie"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "USM Alger",
+      "MC Alger",
+      "NA Hussein Dey"
     ],
     "ligues": [
       "Algérie",
@@ -2728,7 +3143,13 @@
       "Algérie"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "USM Annaba",
+      "US Chaouia",
+      "JS Kabylie",
+      "Angers SCO",
+      "Wydad AC",
+      "USM Alger"
     ],
     "ligues": [
       "Algérie",
@@ -2792,7 +3213,9 @@
       "Club sportif sfaxien",
       "Union sportive monastirienne",
       "Étoile sportive du Sahel",
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Stade Gabésien",
+      "Al-Ahli Benghazi"
     ],
     "ligues": [
       "Tunisie",
@@ -2887,13 +3310,24 @@
       "Cameroun"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "PMUC Sporting Club",
+      "Coton Sport FC de Garoua",
+      "CS Constantine",
+      "Al-Khaleej FC",
+      "Al-Ettifaq FC",
+      "Al-Tai FC",
+      "Djiko FC de Bandjoun",
+      "Horoya AC",
+      "Gokulam Kerala FC"
     ],
     "ligues": [
       "Cameroun",
       "Tunisie",
       "Algérie",
-      "Arabie saoudite"
+      "Arabie saoudite",
+      "Guinée",
+      "Inde"
     ],
     "poste": "Défenseur",
     "trophees": []
@@ -2918,7 +3352,9 @@
       "République démocratique du Congo"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "DC Virunga",
+      "TP Mazembe"
     ],
     "ligues": [
       "République démocratique du Congo",
@@ -2937,13 +3373,25 @@
       "Cameroun"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Sahel FC",
+      "Coton Sport FC de Garoua",
+      "Al-Ahli Tripoli",
+      "Lillestrøm SK",
+      "Adana Demirspor",
+      "Jeunesse sportive kairouanaise",
+      "Al-Jahra SC",
+      "Al-Salmiya SC",
+      "Najran SC"
     ],
     "ligues": [
       "Cameroun",
       "Tunisie",
       "Norvège",
-      "Turquie"
+      "Turquie",
+      "Libye",
+      "Koweït",
+      "Arabie saoudite"
     ],
     "poste": "Milieu",
     "trophees": [
@@ -2957,7 +3405,10 @@
       "Nigeria"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Dolphins FC",
+      "HNK Hajduk Split",
+      "Erzurumspor"
     ],
     "ligues": [
       "Nigeria",
@@ -2976,13 +3427,19 @@
       "Nigeria"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Mouloudia Oujda",
+      "NK Dugopolje",
+      "Ankaraspor",
+      "Al-Nahda Club"
     ],
     "ligues": [
       "Nigeria",
       "Tunisie",
       "Croatie",
-      "Turquie"
+      "Turquie",
+      "Maroc",
+      "Oman"
     ],
     "poste": "Attaquant",
     "trophees": [
@@ -3014,7 +3471,8 @@
       "Nigeria"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Enyimba International FC"
     ],
     "ligues": [
       "Nigeria",
@@ -3054,7 +3512,14 @@
       "Algérie"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "CR Témouchent",
+      "IRB Maghnia",
+      "MC Oran",
+      "JS Kabylie",
+      "WA Tlemcen",
+      "ASO Chlef",
+      "RC Kouba"
     ],
     "ligues": [
       "Algérie",
@@ -3108,7 +3573,9 @@
       "Tunisie"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Royal Excel Mouscron",
+      "Al-Ittihad Club"
     ],
     "ligues": [
       "France",
@@ -3131,7 +3598,16 @@
       "Algérie"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "RCG Oran",
+      "MC Oran",
+      "CA Bordj Bou Arréridj",
+      "USM Alger",
+      "Al-Ahli Saudi FC",
+      "Qatar SC",
+      "Stade Brestois 29",
+      "AC Ajaccio",
+      "MC Alger"
     ],
     "ligues": [
       "Algérie",
@@ -3154,7 +3630,10 @@
       "Libye"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Al-Ahli Tripoli",
+      "C.D. Santa Clara",
+      "G.D. Chaves"
     ],
     "ligues": [
       "Libye",
@@ -3190,7 +3669,17 @@
       "Bulgarie"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Beroe Stara Zagora",
+      "CSKA Sofia",
+      "Slavia Sofia",
+      "Rakovski Ruse",
+      "Dobrudzha Dobrich",
+      "Belasitsa Petrich",
+      "Akademik Sofia",
+      "Olympik-Beroe",
+      "Nafpaktiakos Asteras",
+      "Olympik Teteven"
     ],
     "ligues": [
       "Bulgarie",
@@ -3261,7 +3750,8 @@
       "Côte d'Ivoire"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "FC San Pedro"
     ],
     "ligues": [
       "Côte d'Ivoire",
@@ -3292,7 +3782,15 @@
       "France"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "UR La Louvière Centre",
+      "F91 Dudelange",
+      "Ümraniyespor",
+      "Boluspor",
+      "CSM Politehnica Iași",
+      "FC Universitatea Cluj",
+      "FC Argeș",
+      "Raja Club Athletic"
     ],
     "ligues": [
       "France",
@@ -3507,7 +4005,14 @@
       "Algérie"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "JSM Béjaïa",
+      "DRB Tadjenanet",
+      "MC Alger",
+      "JS Kabylie",
+      "Al-Sharq FC",
+      "Al-Nahda Club",
+      "USM El Harrach"
     ],
     "ligues": [
       "Algérie",
@@ -3537,11 +4042,20 @@
       "Tunisie"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Espérance sportive de Zarzis",
+      "Club africain",
+      "Club sportif de Hammam Lif",
+      "Union sportive de Ben Guerdane",
+      "Kazma SC",
+      "Al-Kawkab FC",
+      "Al-Bukiryah FC",
+      "Al-Ansar FC"
     ],
     "ligues": [
       "Tunisie",
-      "Arabie saoudite"
+      "Arabie saoudite",
+      "Koweït"
     ],
     "poste": "Milieu",
     "trophees": []
@@ -3596,11 +4110,27 @@
       "Côte d'Ivoire"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "US Ouakam",
+      "Jendouba Sport",
+      "Avenir sportif de La Marsa",
+      "Club sportif sfaxien",
+      "FC Monthey",
+      "Club sportif de Hammam Lif",
+      "Al-Merrikh SC",
+      "Bloemfontein Celtic",
+      "EEPCO",
+      "Jimma Aba Jifar",
+      "Shire Endaselassie"
     ],
     "ligues": [
       "Côte d'Ivoire",
-      "Tunisie"
+      "Tunisie",
+      "Sénégal",
+      "Suisse",
+      "Soudan",
+      "Afrique du Sud",
+      "Éthiopie"
     ],
     "poste": "Attaquant",
     "trophees": []
@@ -3611,12 +4141,24 @@
       "Côte d'Ivoire"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Africa Sports d’Abidjan",
+      "MC Oran",
+      "MO Constantine",
+      "Raja Club Athletic",
+      "RC Strasbourg",
+      "Al-Nasr Benghazi",
+      "Avenir sportif de Gabès",
+      "Wydad de Fès",
+      "Moghreb de Tétouan"
     ],
     "ligues": [
       "Côte d'Ivoire",
       "Tunisie",
-      "Maroc"
+      "Maroc",
+      "Algérie",
+      "France",
+      "Libye"
     ],
     "poste": "Milieu",
     "trophees": []
@@ -3627,7 +4169,10 @@
       "Tunisie"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Stade Tunisien",
+      "Union sportive monastirienne",
+      "Al Masry SC"
     ],
     "ligues": [
       "Tunisie",
@@ -3658,11 +4203,31 @@
       "Cameroun"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Panthère du Ndé",
+      "Stade Tunisien",
+      "Étoile sportive de Métlaoui",
+      "Avenir sportif de La Marsa",
+      "Safa SC",
+      "Al-Shabab SC",
+      "Al-Ahli SC",
+      "Al-Rustaq SC",
+      "Al-Khaldiya SC",
+      "Al-Thoqbah FC",
+      "Al-Najaf SC",
+      "Al Dhaid SC",
+      "Al-Minaa SC",
+      "Amanat Baghdad SC"
     ],
     "ligues": [
       "Cameroun",
-      "Tunisie"
+      "Tunisie",
+      "Liban",
+      "Arabie saoudite",
+      "Oman",
+      "Bahreïn",
+      "Irak",
+      "Émirats arabes unis"
     ],
     "poste": "Attaquant",
     "trophees": []
@@ -3861,12 +4426,31 @@
       "Mali"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Onze Créateurs",
+      "Stade Malien",
+      "Djoliba AC",
+      "CSF Speranța Nisporeni",
+      "Buildcon FC",
+      "Al-Thoqbah FC",
+      "Al-Arabi SC",
+      "Al-Ansar FC",
+      "Arema FC",
+      "Al-Wehdat SC",
+      "Tadamon Sour",
+      "Jamus FC"
     ],
     "ligues": [
       "Mali",
       "Tunisie",
-      "Arabie saoudite"
+      "Arabie saoudite",
+      "Roumanie",
+      "Zambie",
+      "Sénégal",
+      "Indonésie",
+      "Jordanie",
+      "Liban",
+      "Soudan du Sud"
     ],
     "poste": "Défenseur",
     "trophees": []
@@ -4070,11 +4654,16 @@
       "Tunisie"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Avenir sportif de Soliman",
+      "Ghazl El Mahalla SC",
+      "CR Belouizdad"
     ],
     "ligues": [
       "Tunisie",
-      "Libye"
+      "Libye",
+      "Égypte",
+      "Algérie"
     ],
     "poste": "Attaquant",
     "trophees": []
@@ -4142,7 +4731,12 @@
       "France"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "FC 08 Homburg",
+      "Paris Saint-Germain",
+      "Louhans-Cuiseaux FC",
+      "Espérance sportive de Zarzis",
+      "Club africain"
     ],
     "ligues": [
       "France",
@@ -4242,11 +4836,19 @@
       "Sénégal"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "FC Metz",
+      "Louhans-Cuiseaux FC",
+      "C.F. Os Belenenses",
+      "Bnei Sakhnin FC",
+      "Hapoel Acre FC"
     ],
     "ligues": [
       "Sénégal",
-      "Tunisie"
+      "Tunisie",
+      "France",
+      "Portugal",
+      "Israël"
     ],
     "poste": "Milieu",
     "trophees": []
@@ -4257,7 +4859,12 @@
       "Tunisie"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Étoile Sportive du Sahel",
+      "Al-Madina SC",
+      "Al Ittihad Alexandria Club",
+      "Stade Tunisien",
+      "En Avant de Guingamp"
     ],
     "ligues": [
       "Tunisie"
@@ -4440,13 +5047,21 @@
       "Ghana"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Mine Stars FC",
+      "Asante Kotoko SC",
+      "Heart of Lions FC",
+      "Sharks FC",
+      "Aduana Stars FC",
+      "Tusker FC"
     ],
     "ligues": [
       "Ghana",
       "Tunisie",
       "Afrique du Sud",
-      "Égypte"
+      "Égypte",
+      "Kenya",
+      "Nigeria"
     ],
     "poste": "Attaquant",
     "trophees": []
@@ -4471,11 +5086,18 @@
       "Cameroun"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Aigle Royal Menoua",
+      "Caïman Douala",
+      "New Star de Douala",
+      "Bamboutos FC",
+      "Coton Sport FC de Garoua",
+      "AS Kigali"
     ],
     "ligues": [
       "Cameroun",
-      "Tunisie"
+      "Tunisie",
+      "Rwanda"
     ],
     "poste": "Milieu",
     "trophees": []
