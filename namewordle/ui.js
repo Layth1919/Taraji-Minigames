@@ -12,7 +12,7 @@
   async function names() {
     const r = await fetch("players.json");
     if (!r.ok) throw new Error("players.json");
-    return (await r.json()).map((p) => p.nom).filter((n) => answerOf(n).length >= 3);
+    return (await r.json()).map((p) => (typeof p === "string" ? p : p.nom)).filter((n) => answerOf(n).length >= 3);
   }
   let handler = null;
   document.addEventListener("keydown", (e) => {
