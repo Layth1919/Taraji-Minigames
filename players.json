@@ -7,6 +7,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Tunisie",
+      "Portugal",
+      "Japon"
+    ],
     "poste": "Attaquant",
     "trophees": [
       "Championnat de Tunisie",
@@ -21,6 +26,13 @@
     "clubs": [
       "Club sportif sfaxien",
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "Tunisie",
+      "France",
+      "Arabie saoudite",
+      "Égypte",
+      "Qatar"
     ],
     "poste": "Milieu",
     "trophees": [
@@ -38,6 +50,11 @@
     "clubs": [
       "Stade tunisien",
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "Tunisie",
+      "Qatar",
+      "Belgique"
     ],
     "poste": "Milieu",
     "trophees": [
@@ -59,6 +76,12 @@
       "Espérance sportive de Tunis",
       "Club africain"
     ],
+    "ligues": [
+      "Tunisie",
+      "Grèce",
+      "Turquie",
+      "Émirats arabes unis"
+    ],
     "poste": "Défenseur",
     "trophees": [
       "Championnat de Tunisie",
@@ -74,7 +97,17 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Nigeria",
+      "Tunisie",
+      "Pays-Bas",
+      "Bulgarie",
+      "Suède",
+      "Portugal",
+      "Chine"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Radhi Jaïdi",
@@ -83,6 +116,10 @@
     ],
     "clubs": [
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "Tunisie",
+      "Angleterre"
     ],
     "poste": "Défenseur",
     "trophees": [
@@ -103,7 +140,16 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Défenseur"
+    "ligues": [
+      "Italie",
+      "France",
+      "Allemagne",
+      "Arabie saoudite",
+      "Tunisie",
+      "Grèce"
+    ],
+    "poste": "Défenseur",
+    "trophees": []
   },
   {
     "nom": "Harrison Afful",
@@ -112,6 +158,11 @@
     ],
     "clubs": [
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "Ghana",
+      "Tunisie",
+      "États-Unis"
     ],
     "poste": "Défenseur",
     "trophees": [
@@ -131,6 +182,12 @@
       "Union sportive monastirienne",
       "Stade tunisien"
     ],
+    "ligues": [
+      "Tunisie",
+      "France",
+      "Arabie saoudite",
+      "Égypte"
+    ],
     "poste": "Milieu",
     "trophees": [
       "Coupe de la Confédération CAF",
@@ -147,6 +204,13 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Nigeria",
+      "Tunisie",
+      "Ukraine",
+      "Angleterre",
+      "Turquie"
+    ],
     "poste": "Attaquant",
     "trophees": [
       "Championnat de Tunisie"
@@ -160,6 +224,13 @@
     ],
     "clubs": [
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "Tunisie",
+      "Turquie",
+      "Italie",
+      "Russie",
+      "France"
     ],
     "poste": "Défenseur",
     "trophees": [
@@ -177,6 +248,13 @@
       "Club sportif de Hammam Lif",
       "Club africain"
     ],
+    "ligues": [
+      "Tunisie",
+      "Libye",
+      "France",
+      "Koweït",
+      "Émirats arabes unis"
+    ],
     "poste": "Milieu",
     "trophees": [
       "Coupe arabe des clubs",
@@ -192,6 +270,16 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Côte d'Ivoire",
+      "Tunisie",
+      "Émirats arabes unis",
+      "Allemagne",
+      "France",
+      "Inde",
+      "Arabie saoudite",
+      "Indonésie"
+    ],
     "poste": "Attaquant",
     "trophees": [
       "Championnat de Tunisie",
@@ -206,6 +294,14 @@
     ],
     "clubs": [
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "Tunisie",
+      "Angleterre",
+      "Roumanie",
+      "France",
+      "Turquie",
+      "Bulgarie"
     ],
     "poste": "Défenseur",
     "trophees": [
@@ -224,6 +320,10 @@
       "Stade tunisien",
       "Club africain"
     ],
+    "ligues": [
+      "Tunisie",
+      "France"
+    ],
     "poste": "Défenseur",
     "trophees": [
       "Championnat de Tunisie",
@@ -237,6 +337,13 @@
     ],
     "clubs": [
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "France",
+      "Tunisie",
+      "Portugal",
+      "Arabie saoudite",
+      "Émirats arabes unis"
     ],
     "poste": "Attaquant",
     "trophees": [
@@ -252,6 +359,11 @@
       "Espérance sportive de Tunis",
       "Club athlétique bizertin",
       "Club africain"
+    ],
+    "ligues": [
+      "Tunisie",
+      "Allemagne",
+      "Arabie saoudite"
     ],
     "poste": "Milieu",
     "trophees": [
@@ -269,6 +381,10 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Tunisie",
+      "Turquie"
+    ],
     "poste": "Milieu",
     "trophees": [
       "Ligue des champions CAF",
@@ -285,6 +401,10 @@
       "Union sportive monastirienne",
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Tunisie",
+      "Allemagne"
+    ],
     "poste": "Milieu",
     "trophees": [
       "Championnat de Tunisie"
@@ -297,6 +417,13 @@
     ],
     "clubs": [
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "Nigeria",
+      "Tunisie",
+      "Algérie",
+      "Turquie",
+      "Arabie saoudite"
     ],
     "poste": "Attaquant",
     "trophees": [
@@ -316,6 +443,14 @@
       "Étoile sportive du Sahel",
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Tunisie",
+      "Allemagne",
+      "Arabie saoudite",
+      "Qatar",
+      "Liban",
+      "Koweït"
+    ],
     "poste": "Attaquant",
     "trophees": [
       "Coupe de la Confédération CAF",
@@ -330,6 +465,10 @@
     "clubs": [
       "Espérance sportive de Tunis",
       "Club sportif sfaxien"
+    ],
+    "ligues": [
+      "Tunisie",
+      "Koweït"
     ],
     "poste": "Attaquant",
     "trophees": [
@@ -347,6 +486,13 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Tunisie",
+      "France",
+      "Koweït",
+      "Qatar",
+      "Émirats arabes unis"
+    ],
     "poste": "Attaquant",
     "trophees": [
       "Championnat de Tunisie"
@@ -360,7 +506,15 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Brésil",
+      "Tunisie",
+      "Japon",
+      "Corée du Sud",
+      "Qatar"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Yaya Banana",
@@ -369,6 +523,14 @@
     ],
     "clubs": [
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "Cameroun",
+      "Tunisie",
+      "France",
+      "Suisse",
+      "Grèce",
+      "Arabie saoudite"
     ],
     "poste": "Défenseur",
     "trophees": [
@@ -388,6 +550,10 @@
       "Stade tunisien",
       "Club athlétique bizertin"
     ],
+    "ligues": [
+      "Tunisie",
+      "France"
+    ],
     "poste": "Gardien",
     "trophees": [
       "Coupe de la Confédération CAF",
@@ -404,6 +570,10 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Tunisie",
+      "Arabie saoudite"
+    ],
     "poste": "Milieu",
     "trophees": [
       "Championnat de Tunisie",
@@ -417,6 +587,12 @@
     ],
     "clubs": [
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "Côte d'Ivoire",
+      "Tunisie",
+      "Égypte",
+      "Afrique du Sud"
     ],
     "poste": "Gardien",
     "trophees": [
@@ -433,6 +609,14 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Maroc",
+      "Angleterre",
+      "France",
+      "Tunisie",
+      "Arabie saoudite",
+      "Qatar"
+    ],
     "poste": "Attaquant",
     "trophees": [
       "Coupe de Tunisie"
@@ -445,6 +629,13 @@
     ],
     "clubs": [
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "Tunisie",
+      "Belgique",
+      "Qatar",
+      "Italie",
+      "Émirats arabes unis"
     ],
     "poste": "Attaquant",
     "trophees": [
@@ -459,6 +650,10 @@
     ],
     "clubs": [
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "Tunisie",
+      "Libye"
     ],
     "poste": "Gardien",
     "trophees": [
@@ -478,6 +673,9 @@
       "Club sportif sfaxien",
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Tunisie"
+    ],
     "poste": "Milieu",
     "trophees": [
       "Coupe arabe des clubs",
@@ -493,6 +691,12 @@
     "clubs": [
       "Espérance sportive de Tunis",
       "Club sportif de Hammam Lif"
+    ],
+    "ligues": [
+      "Tunisie",
+      "Émirats arabes unis",
+      "France",
+      "Turquie"
     ],
     "poste": "Milieu",
     "trophees": [
@@ -511,7 +715,14 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "France",
+      "Italie",
+      "Belgique",
+      "Tunisie"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Khalil Chemmam",
@@ -520,6 +731,10 @@
     ],
     "clubs": [
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "Tunisie",
+      "Portugal"
     ],
     "poste": "Défenseur",
     "trophees": [
@@ -538,6 +753,12 @@
       "Jeunesse sportive kairouanaise",
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Tunisie",
+      "Turquie",
+      "Italie",
+      "Arabie saoudite"
+    ],
     "poste": "Défenseur",
     "trophees": [
       "Coupe des vainqueurs de coupe CAF",
@@ -555,6 +776,15 @@
       "Club africain",
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Mali",
+      "Égypte",
+      "Tunisie",
+      "Russie",
+      "Ukraine",
+      "Malaisie",
+      "Inde"
+    ],
     "poste": "Attaquant",
     "trophees": [
       "Ligue des champions CAF",
@@ -570,6 +800,11 @@
     "clubs": [
       "Étoile sportive du Sahel",
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "Tunisie",
+      "Autriche",
+      "Arabie saoudite"
     ],
     "poste": "Milieu",
     "trophees": [
@@ -589,6 +824,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Tunisie",
+      "Hongrie",
+      "Égypte"
+    ],
     "poste": "Milieu",
     "trophees": [
       "Ligue des champions CAF",
@@ -603,6 +843,10 @@
     ],
     "clubs": [
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "Tunisie",
+      "Italie"
     ],
     "poste": "Gardien",
     "trophees": [
@@ -623,6 +867,10 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Algérie",
+      "Tunisie"
+    ],
     "poste": "Défenseur",
     "trophees": [
       "Championnat de Tunisie"
@@ -637,6 +885,11 @@
       "Espérance sportive de Tunis",
       "Olympique de Béja",
       "Club sportif de Hammam Lif"
+    ],
+    "ligues": [
+      "Tunisie",
+      "Ukraine",
+      "Turquie"
     ],
     "poste": "Milieu",
     "trophees": [
@@ -657,6 +910,13 @@
       "Espérance sportive de Tunis",
       "Stade tunisien"
     ],
+    "ligues": [
+      "Brésil",
+      "Tunisie",
+      "France",
+      "Qatar",
+      "Turquie"
+    ],
     "poste": "Défenseur",
     "trophees": [
       "Coupe des vainqueurs de coupe CAF",
@@ -675,7 +935,13 @@
       "Espérance sportive de Tunis",
       "Club sportif de Hammam Lif"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Tunisie",
+      "France",
+      "Algérie"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Oussama Darragi",
@@ -685,6 +951,13 @@
     "clubs": [
       "Espérance sportive de Tunis",
       "Club africain"
+    ],
+    "ligues": [
+      "Tunisie",
+      "Suisse",
+      "Arabie saoudite",
+      "Maroc",
+      "Algérie"
     ],
     "poste": "Milieu",
     "trophees": [
@@ -703,6 +976,10 @@
       "Club africain",
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Tunisie",
+      "Norvège"
+    ],
     "poste": "Milieu",
     "trophees": [
       "Ligue des champions CAF",
@@ -718,6 +995,10 @@
       "Étoile sportive du Sahel",
       "Club sportif sfaxien",
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "Tunisie",
+      "Qatar"
     ],
     "poste": "Attaquant",
     "trophees": [
@@ -736,6 +1017,15 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Nigeria",
+      "Suisse",
+      "Hongrie",
+      "Tunisie",
+      "Pologne",
+      "Belgique",
+      "Vietnam"
+    ],
     "poste": "Milieu",
     "trophees": [
       "Championnat de Tunisie"
@@ -751,7 +1041,13 @@
       "Espérance sportive de Tunis",
       "Club athlétique bizertin"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "Tunisie",
+      "France",
+      "Arabie saoudite"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Hocine Ragued",
@@ -762,7 +1058,16 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "France",
+      "Belgique",
+      "République tchèque",
+      "Turquie",
+      "Tunisie",
+      "Émirats arabes unis"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Mohammad Abu Zrayq",
@@ -772,7 +1077,15 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Jordanie",
+      "Qatar",
+      "Libye",
+      "Tunisie",
+      "Irak"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Mohamed Amine Ben Hmida",
@@ -782,6 +1095,9 @@
     "clubs": [
       "Espérance sportive de Tunis",
       "Olympique de Béja"
+    ],
+    "ligues": [
+      "Tunisie"
     ],
     "poste": "Défenseur",
     "trophees": [
@@ -797,6 +1113,11 @@
       "Club africain",
       "Étoile sportive du Sahel",
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "Tunisie",
+      "Arabie saoudite",
+      "Émirats arabes unis"
     ],
     "poste": "Attaquant",
     "trophees": [
@@ -816,6 +1137,9 @@
       "Étoile sportive du Sahel",
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Tunisie"
+    ],
     "poste": "Défenseur",
     "trophees": [
       "Championnat de Tunisie",
@@ -829,6 +1153,10 @@
     ],
     "clubs": [
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "Tunisie",
+      "Italie"
     ],
     "poste": "Attaquant",
     "trophees": [
@@ -848,6 +1176,12 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Ghana",
+      "Tunisie",
+      "Norvège",
+      "Turquie"
+    ],
     "poste": "Attaquant",
     "trophees": [
       "Championnat de Tunisie"
@@ -861,6 +1195,13 @@
     "clubs": [
       "Étoile sportive du Sahel",
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "Tunisie",
+      "Russie",
+      "Suisse",
+      "Ouzbékistan",
+      "Émirats arabes unis"
     ],
     "poste": "Milieu",
     "trophees": [
@@ -876,6 +1217,15 @@
       "Club athlétique bizertin",
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Cameroun",
+      "Tunisie",
+      "Suisse",
+      "Turquie",
+      "Espagne",
+      "France",
+      "Émirats arabes unis"
+    ],
     "poste": "Attaquant",
     "trophees": [
       "Coupe arabe des clubs",
@@ -890,6 +1240,10 @@
     "clubs": [
       "Club sportif de Hammam Lif",
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "Tunisie",
+      "Émirats arabes unis"
     ],
     "poste": "Milieu",
     "trophees": [
@@ -909,6 +1263,13 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Nigeria",
+      "Tunisie",
+      "Suisse",
+      "Kazakhstan",
+      "Malaisie"
+    ],
     "poste": "Défenseur",
     "trophees": [
       "Championnat de Tunisie",
@@ -922,6 +1283,9 @@
     ],
     "clubs": [
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "Tunisie"
     ],
     "poste": "Défenseur",
     "trophees": [
@@ -944,6 +1308,12 @@
       "Club africain",
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Tunisie",
+      "Émirats arabes unis",
+      "Allemagne",
+      "Arabie saoudite"
+    ],
     "poste": "Milieu",
     "trophees": [
       "Championnat de Tunisie"
@@ -958,6 +1328,12 @@
       "Étoile sportive du Sahel",
       "Espérance sportive de Tunis",
       "Club athlétique bizertin"
+    ],
+    "ligues": [
+      "Tunisie",
+      "Turquie",
+      "Émirats arabes unis",
+      "Koweït"
     ],
     "poste": "Défenseur",
     "trophees": [
@@ -975,6 +1351,9 @@
       "Espérance sportive de Tunis",
       "Avenir sportif de La Marsa"
     ],
+    "ligues": [
+      "Tunisie"
+    ],
     "poste": "Milieu",
     "trophees": [
       "Championnat de Tunisie",
@@ -991,6 +1370,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Côte d'Ivoire",
+      "Tunisie",
+      "Émirats arabes unis"
+    ],
     "poste": "Milieu",
     "trophees": [
       "Championnat de Tunisie"
@@ -1005,6 +1389,11 @@
       "Stade tunisien",
       "Espérance sportive de Tunis",
       "Club africain"
+    ],
+    "ligues": [
+      "Tunisie",
+      "Qatar",
+      "Maroc"
     ],
     "poste": "Milieu",
     "trophees": [
@@ -1025,6 +1414,12 @@
       "Avenir sportif de La Marsa",
       "Stade tunisien"
     ],
+    "ligues": [
+      "Tunisie",
+      "Russie",
+      "Libye",
+      "Maroc"
+    ],
     "poste": "Défenseur",
     "trophees": [
       "Ligue des champions CAF",
@@ -1039,6 +1434,9 @@
     ],
     "clubs": [
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "Tunisie"
     ],
     "poste": "Défenseur",
     "trophees": [
@@ -1058,6 +1456,9 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Tunisie"
+    ],
     "poste": "Milieu",
     "trophees": [
       "Coupe des vainqueurs de coupe CAF",
@@ -1076,7 +1477,14 @@
       "Club africain",
       "Espérance sportive de Tunis"
     ],
-    "poste": "Défenseur"
+    "ligues": [
+      "Tunisie",
+      "Turquie",
+      "Arabie saoudite",
+      "Maroc"
+    ],
+    "poste": "Défenseur",
+    "trophees": []
   },
   {
     "nom": "Franck Kom",
@@ -1086,6 +1494,13 @@
     "clubs": [
       "Étoile sportive du Sahel",
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "Cameroun",
+      "Tunisie",
+      "Allemagne",
+      "Qatar",
+      "Émirats arabes unis"
     ],
     "poste": "Milieu",
     "trophees": [
@@ -1104,6 +1519,10 @@
       "Club sportif sfaxien",
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Tunisie",
+      "Égypte"
+    ],
     "poste": "Défenseur",
     "trophees": [
       "Coupe arabe des clubs",
@@ -1119,6 +1538,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Maroc",
+      "Tunisie",
+      "Turquie"
+    ],
     "poste": "Attaquant",
     "trophees": [
       "Championnat de Tunisie",
@@ -1132,6 +1556,13 @@
     ],
     "clubs": [
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "Nigeria",
+      "Tunisie",
+      "Afrique du Sud",
+      "Israël",
+      "Zambie"
     ],
     "poste": "Défenseur",
     "trophees": [
@@ -1149,6 +1580,9 @@
       "Club athlétique bizertin",
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Tunisie"
+    ],
     "poste": "Milieu",
     "trophees": [
       "Coupe de Tunisie"
@@ -1161,6 +1595,15 @@
     ],
     "clubs": [
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "Mali",
+      "Algérie",
+      "Libye",
+      "Tunisie",
+      "Qatar",
+      "Maroc",
+      "Portugal"
     ],
     "poste": "Défenseur",
     "trophees": [
@@ -1177,6 +1620,13 @@
     "clubs": [
       "Espérance sportive de Tunis",
       "Étoile sportive du Sahel"
+    ],
+    "ligues": [
+      "Côte d'Ivoire",
+      "Tunisie",
+      "Émirats arabes unis",
+      "France",
+      "Hongrie"
     ],
     "poste": "Attaquant",
     "trophees": [
@@ -1195,7 +1645,11 @@
       "Étoile sportive du Sahel",
       "Stade tunisien"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Souheil Ben Radhia",
@@ -1206,6 +1660,10 @@
       "Club athlétique bizertin",
       "Espérance sportive de Tunis",
       "Étoile sportive du Sahel"
+    ],
+    "ligues": [
+      "Tunisie",
+      "Pologne"
     ],
     "poste": "Défenseur",
     "trophees": [
@@ -1224,6 +1682,10 @@
       "Avenir sportif de La Marsa",
       "Étoile sportive du Sahel"
     ],
+    "ligues": [
+      "Tunisie",
+      "France"
+    ],
     "poste": "Attaquant",
     "trophees": [
       "Coupe arabe des clubs",
@@ -1239,6 +1701,11 @@
     "clubs": [
       "Espérance sportive de Tunis",
       "Club sportif de Hammam Lif"
+    ],
+    "ligues": [
+      "Tunisie",
+      "Turquie",
+      "Arabie saoudite"
     ],
     "poste": "Défenseur",
     "trophees": [
@@ -1256,6 +1723,12 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Zambie",
+      "Afrique du Sud",
+      "Suisse",
+      "Tunisie"
+    ],
     "poste": "Attaquant",
     "trophees": [
       "Championnat de Tunisie"
@@ -1272,6 +1745,9 @@
       "Stade tunisien",
       "Club sportif sfaxien"
     ],
+    "ligues": [
+      "Tunisie"
+    ],
     "poste": "Gardien",
     "trophees": [
       "Championnat de Tunisie",
@@ -1287,7 +1763,13 @@
       "Étoile sportive du Sahel",
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Tunisie",
+      "Lettonie",
+      "Égypte"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Marcos dos Santos",
@@ -1297,6 +1779,13 @@
     "clubs": [
       "Club athlétique bizertin",
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "Brésil",
+      "Tunisie",
+      "Suisse",
+      "France",
+      "Chine"
     ],
     "poste": "Attaquant",
     "trophees": [
@@ -1314,6 +1803,12 @@
       "Club sportif sfaxien",
       "Club athlétique bizertin"
     ],
+    "ligues": [
+      "Tunisie",
+      "Serbie",
+      "Qatar",
+      "Égypte"
+    ],
     "poste": "Milieu",
     "trophees": [
       "Championnat de Tunisie",
@@ -1330,6 +1825,10 @@
       "Espérance sportive de Tunis",
       "Club sportif de Hammam Lif"
     ],
+    "ligues": [
+      "France",
+      "Tunisie"
+    ],
     "poste": "Défenseur",
     "trophees": [
       "Coupe arabe des clubs",
@@ -1345,6 +1844,10 @@
     "clubs": [
       "Avenir sportif de La Marsa",
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "Tunisie",
+      "Allemagne"
     ],
     "poste": "Défenseur",
     "trophees": [
@@ -1364,7 +1867,16 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Belgique",
+      "France",
+      "Luxembourg",
+      "Azerbaïdjan",
+      "Tunisie",
+      "Maroc"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Jean David Beauguel",
@@ -1374,7 +1886,16 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "France",
+      "Tunisie",
+      "Pays-Bas",
+      "République tchèque",
+      "Arabie saoudite",
+      "Pologne"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Ganiyu Bolaji Oseni",
@@ -1383,6 +1904,13 @@
     ],
     "clubs": [
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "Nigeria",
+      "Russie",
+      "Tunisie",
+      "Vietnam",
+      "Arménie"
     ],
     "poste": "Attaquant",
     "trophees": [
@@ -1398,6 +1926,10 @@
     ],
     "clubs": [
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "Tunisie",
+      "Arabie saoudite"
     ],
     "poste": "Milieu",
     "trophees": [
@@ -1416,7 +1948,13 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "Algérie",
+      "Émirats arabes unis",
+      "Tunisie"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Sameh Derbali",
@@ -1426,6 +1964,10 @@
     "clubs": [
       "Espérance sportive de Tunis",
       "Olympique de Béja"
+    ],
+    "ligues": [
+      "Tunisie",
+      "Libye"
     ],
     "poste": "Défenseur",
     "trophees": [
@@ -1444,6 +1986,13 @@
       "Avenir sportif de La Marsa",
       "Étoile sportive du Sahel"
     ],
+    "ligues": [
+      "Tunisie",
+      "Suisse",
+      "Finlande",
+      "Suède",
+      "Émirats arabes unis"
+    ],
     "poste": "Défenseur",
     "trophees": [
       "Coupe des vainqueurs de coupe CAF"
@@ -1457,6 +2006,13 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "France",
+      "Belgique",
+      "Algérie",
+      "Tunisie",
+      "Portugal"
+    ],
     "poste": "Attaquant",
     "trophees": [
       "Championnat de Tunisie"
@@ -1469,6 +2025,11 @@
     ],
     "clubs": [
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "Zambie",
+      "Tunisie",
+      "Arabie saoudite"
     ],
     "poste": "Attaquant",
     "trophees": [
@@ -1488,6 +2049,11 @@
       "Club athlétique bizertin",
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Tunisie",
+      "France",
+      "Égypte"
+    ],
     "poste": "Défenseur",
     "trophees": [
       "Ligue des champions CAF",
@@ -1505,6 +2071,14 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Brésil",
+      "Tunisie",
+      "Portugal",
+      "Turquie",
+      "Chypre",
+      "Arabie saoudite"
+    ],
     "poste": "Attaquant",
     "trophees": [
       "Coupe de Tunisie"
@@ -1517,6 +2091,11 @@
     ],
     "clubs": [
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "Algérie",
+      "Tunisie",
+      "Arabie saoudite"
     ],
     "poste": "Défenseur",
     "trophees": [
@@ -1532,7 +2111,16 @@
       "Espérance sportive de Tunis",
       "Club sportif de Hammam Lif"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "Nigeria",
+      "Algérie",
+      "Tunisie",
+      "Kazakhstan",
+      "Malaisie",
+      "Turquie"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Khaled Ben Yahia",
@@ -1541,6 +2129,9 @@
     ],
     "clubs": [
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "Tunisie"
     ],
     "poste": "Défenseur",
     "trophees": [
@@ -1558,6 +2149,10 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Tunisie",
+      "Portugal"
+    ],
     "poste": "Défenseur",
     "trophees": [
       "Coupe des vainqueurs de coupe CAF",
@@ -1573,6 +2168,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Sénégal",
+      "France",
+      "Tunisie"
+    ],
     "poste": "Attaquant",
     "trophees": [
       "Coupe arabe des clubs",
@@ -1586,6 +2186,15 @@
     ],
     "clubs": [
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "Côte d'Ivoire",
+      "Maroc",
+      "Belgique",
+      "Tunisie",
+      "France",
+      "Israël",
+      "Turquie"
     ],
     "poste": "Attaquant",
     "trophees": [
@@ -1602,6 +2211,17 @@
       "Club sportif sfaxien",
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "République démocratique du Congo",
+      "Afrique du Sud",
+      "Tunisie",
+      "Arabie saoudite",
+      "Turquie",
+      "Libye",
+      "Chypre",
+      "Malaisie",
+      "Angola"
+    ],
     "poste": "Attaquant",
     "trophees": [
       "Coupe de la Confédération CAF",
@@ -1616,6 +2236,14 @@
     ],
     "clubs": [
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "Ghana",
+      "Autriche",
+      "Danemark",
+      "Tunisie",
+      "Émirats arabes unis",
+      "Niger"
     ],
     "poste": "Attaquant",
     "trophees": [
@@ -1633,6 +2261,11 @@
       "Espérance sportive de Tunis",
       "Stade tunisien"
     ],
+    "ligues": [
+      "Tunisie",
+      "Bulgarie",
+      "Qatar"
+    ],
     "poste": "Milieu",
     "trophees": [
       "Coupe de Tunisie"
@@ -1645,6 +2278,14 @@
     ],
     "clubs": [
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "Cameroun",
+      "Algérie",
+      "Tunisie",
+      "Suisse",
+      "Malaisie",
+      "Koweït"
     ],
     "poste": "Attaquant",
     "trophees": [
@@ -1661,6 +2302,16 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Liberia",
+      "Hongrie",
+      "Suède",
+      "Tunisie",
+      "Qatar",
+      "Émirats arabes unis",
+      "Indonésie",
+      "Arabie saoudite"
+    ],
     "poste": "Attaquant",
     "trophees": [
       "Championnat de Tunisie"
@@ -1673,6 +2324,10 @@
     ],
     "clubs": [
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "Tunisie",
+      "France"
     ],
     "poste": "Attaquant",
     "trophees": [
@@ -1687,6 +2342,12 @@
     ],
     "clubs": [
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "Tunisie",
+      "France",
+      "Bulgarie",
+      "Arabie saoudite"
     ],
     "poste": "Attaquant",
     "trophees": [
@@ -1704,6 +2365,13 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Brésil",
+      "Tunisie",
+      "Libye",
+      "Turquie",
+      "Chine"
+    ],
     "poste": "Milieu",
     "trophees": [
       "Championnat de Tunisie",
@@ -1719,6 +2387,9 @@
       "Club sportif de Hammam Lif",
       "Espérance sportive de Tunis",
       "Club africain"
+    ],
+    "ligues": [
+      "Tunisie"
     ],
     "poste": "Défenseur",
     "trophees": [
@@ -1738,6 +2409,10 @@
       "Club athlétique bizertin",
       "Union sportive monastirienne"
     ],
+    "ligues": [
+      "Tunisie",
+      "Oman"
+    ],
     "poste": "Défenseur",
     "trophees": [
       "Championnat de Tunisie",
@@ -1754,6 +2429,16 @@
       "Espérance sportive de Tunis",
       "Avenir sportif de La Marsa"
     ],
+    "ligues": [
+      "Côte d'Ivoire",
+      "Tunisie",
+      "Égypte",
+      "Turquie",
+      "Finlande",
+      "Suisse",
+      "Arabie saoudite",
+      "Vietnam"
+    ],
     "poste": "Attaquant",
     "trophees": [
       "Coupe arabe des clubs",
@@ -1768,6 +2453,9 @@
     "clubs": [
       "Stade tunisien",
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "Tunisie"
     ],
     "poste": "Attaquant",
     "trophees": [
@@ -1784,6 +2472,10 @@
       "Club athlétique bizertin",
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Tunisie",
+      "Koweït"
+    ],
     "poste": "Défenseur",
     "trophees": [
       "Coupe de Tunisie"
@@ -1797,7 +2489,13 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "Burkina Faso",
+      "Tunisie",
+      "Allemagne"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Franck Oliver Ongfiang",
@@ -1806,6 +2504,12 @@
     ],
     "clubs": [
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "Cameroun",
+      "Italie",
+      "Tunisie",
+      "Émirats arabes unis"
     ],
     "poste": "Milieu",
     "trophees": [
@@ -1825,6 +2529,11 @@
       "Club sportif sfaxien",
       "Club africain"
     ],
+    "ligues": [
+      "Tunisie",
+      "Émirats arabes unis",
+      "Arabie saoudite"
+    ],
     "poste": "Attaquant",
     "trophees": [
       "Championnat de Tunisie",
@@ -1841,6 +2550,12 @@
       "Stade tunisien",
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Tunisie",
+      "Liban",
+      "Émirats arabes unis",
+      "Bahreïn"
+    ],
     "poste": "Milieu",
     "trophees": [
       "Championnat de Tunisie"
@@ -1854,6 +2569,9 @@
     "clubs": [
       "Espérance sportive de Tunis",
       "Club athlétique bizertin"
+    ],
+    "ligues": [
+      "Tunisie"
     ],
     "poste": "Défenseur",
     "trophees": [
@@ -1873,6 +2591,12 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Nigeria",
+      "Tunisie",
+      "Suisse",
+      "Égypte"
+    ],
     "poste": "Milieu",
     "trophees": [
       "Championnat de Tunisie"
@@ -1887,6 +2611,10 @@
       "Club sportif sfaxien",
       "Stade tunisien",
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "Tunisie",
+      "Suisse"
     ],
     "poste": "Milieu",
     "trophees": [
@@ -1906,6 +2634,10 @@
       "Espérance sportive de Tunis",
       "Espoir sportif de Hammam Sousse"
     ],
+    "ligues": [
+      "Tunisie",
+      "Azerbaïdjan"
+    ],
     "poste": "Milieu",
     "trophees": [
       "Championnat de Tunisie"
@@ -1921,7 +2653,13 @@
       "Espérance sportive de Tunis",
       "Stade tunisien"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Côte d'Ivoire",
+      "Tunisie",
+      "Libye"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Marouane Bokri",
@@ -1931,7 +2669,12 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Tunisie",
+      "Égypte"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Abdelkader Ben Hassen",
@@ -1941,7 +2684,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Haythem Jouini",
@@ -1951,7 +2698,14 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "Tunisie",
+      "Espagne",
+      "Arabie saoudite",
+      "Égypte"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Karim Ghazi",
@@ -1961,7 +2715,12 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Algérie",
+      "Tunisie"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Ilyes Chetti",
@@ -1970,6 +2729,12 @@
     ],
     "clubs": [
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "Algérie",
+      "Tunisie",
+      "France",
+      "Maroc"
     ],
     "poste": "Défenseur",
     "trophees": [
@@ -1984,6 +2749,9 @@
     "clubs": [
       "Espérance sportive de Tunis",
       "Espérance sportive de Zarzis"
+    ],
+    "ligues": [
+      "Tunisie"
     ],
     "poste": "Gardien",
     "trophees": [
@@ -2001,6 +2769,9 @@
       "Espérance sportive de Tunis",
       "Club africain",
       "Olympique de Béja"
+    ],
+    "ligues": [
+      "Tunisie"
     ],
     "poste": "Milieu",
     "trophees": [
@@ -2023,22 +2794,16 @@
       "Étoile sportive du Sahel",
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Tunisie",
+      "Arabie saoudite"
+    ],
     "poste": "Défenseur",
     "trophees": [
       "Championnat de Tunisie",
       "Coupe de Tunisie",
       "Supercoupe de Tunisie"
     ]
-  },
-  {
-    "nom": "Rachid Turki",
-    "nationalites": [
-      "Tunisie"
-    ],
-    "clubs": [
-      "Espérance sportive de Tunis"
-    ],
-    "poste": null
   },
   {
     "nom": "Larbi Jabeur",
@@ -2048,6 +2813,10 @@
     "clubs": [
       "Espérance sportive de Tunis",
       "Club athlétique bizertin"
+    ],
+    "ligues": [
+      "Tunisie",
+      "Libye"
     ],
     "poste": "Défenseur",
     "trophees": [
@@ -2065,6 +2834,10 @@
       "Stade tunisien",
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Sénégal",
+      "Tunisie"
+    ],
     "poste": "Gardien",
     "trophees": [
       "Championnat de Tunisie",
@@ -2080,6 +2853,9 @@
       "Avenir sportif de La Marsa",
       "Espérance sportive de Tunis",
       "Club sportif sfaxien"
+    ],
+    "ligues": [
+      "Tunisie"
     ],
     "poste": "Gardien",
     "trophees": [
@@ -2098,7 +2874,12 @@
       "Stade tunisien",
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "Tunisie",
+      "France"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Aminou Bouba",
@@ -2108,7 +2889,14 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Défenseur"
+    "ligues": [
+      "Cameroun",
+      "Tunisie",
+      "Algérie",
+      "Arabie saoudite"
+    ],
+    "poste": "Défenseur",
+    "trophees": []
   },
   {
     "nom": "Rached Meddeb",
@@ -2118,7 +2906,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Janvier Besala Bokungu",
@@ -2127,6 +2919,11 @@
     ],
     "clubs": [
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "République démocratique du Congo",
+      "Tunisie",
+      "Koweït"
     ],
     "poste": "Défenseur",
     "trophees": [
@@ -2142,6 +2939,12 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Cameroun",
+      "Tunisie",
+      "Norvège",
+      "Turquie"
+    ],
     "poste": "Milieu",
     "trophees": [
       "Championnat de Tunisie",
@@ -2156,6 +2959,12 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Nigeria",
+      "Tunisie",
+      "Turquie",
+      "Croatie"
+    ],
     "poste": "Milieu",
     "trophees": [
       "Coupe de Tunisie"
@@ -2168,6 +2977,12 @@
     ],
     "clubs": [
       "Espérance sportive de Tunis"
+    ],
+    "ligues": [
+      "Nigeria",
+      "Tunisie",
+      "Croatie",
+      "Turquie"
     ],
     "poste": "Attaquant",
     "trophees": [
@@ -2182,6 +2997,12 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Mali",
+      "Tunisie",
+      "Qatar",
+      "Maroc"
+    ],
     "poste": "Milieu",
     "trophees": [
       "Coupe de Tunisie"
@@ -2195,7 +3016,15 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "Nigeria",
+      "Tunisie",
+      "Algérie",
+      "Émirats arabes unis",
+      "Koweït"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Aymen Ben Amor",
@@ -2207,6 +3036,9 @@
       "Espérance sportive de Tunis",
       "Union sportive monastirienne",
       "Étoile olympique de Sidi Bouzid"
+    ],
+    "ligues": [
+      "Tunisie"
     ],
     "poste": "Défenseur",
     "trophees": [
@@ -2224,7 +3056,12 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "Algérie",
+      "Tunisie"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Edorisi Master Ekhosuehi",
@@ -2235,7 +3072,13 @@
       "Espérance sportive de Tunis",
       "Club sportif de Hammam Lif"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "Nigeria",
+      "Tunisie",
+      "Émirats arabes unis"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Ali Jemal",
@@ -2246,6 +3089,9 @@
       "Espérance sportive de Tunis",
       "Stade tunisien",
       "Étoile sportive du Sahel"
+    ],
+    "ligues": [
+      "Tunisie"
     ],
     "poste": "Gardien",
     "trophees": [
@@ -2264,6 +3110,12 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "France",
+      "Belgique",
+      "Tunisie",
+      "Arabie saoudite"
+    ],
     "poste": "Attaquant",
     "trophees": [
       "Ligue des champions CAF",
@@ -2281,6 +3133,13 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Algérie",
+      "Tunisie",
+      "France",
+      "Arabie saoudite",
+      "Qatar"
+    ],
     "poste": "Attaquant",
     "trophees": [
       "Ligue des champions CAF",
@@ -2297,6 +3156,12 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
+    "ligues": [
+      "Libye",
+      "Portugal",
+      "Tunisie",
+      "Maroc"
+    ],
     "poste": "Attaquant",
     "trophees": [
       "Ligue des champions CAF",
@@ -2312,15 +3177,12 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Gardien"
-  },
-  {
-    "nom": "Valéry Ondo",
-    "nationalites": [],
-    "clubs": [
-      "Espérance sportive de Tunis"
+    "ligues": [
+      "Angola",
+      "Tunisie"
     ],
-    "poste": "Milieu"
+    "poste": "Gardien",
+    "trophees": []
   },
   {
     "nom": "Vanyo Shishkov",
@@ -2330,7 +3192,12 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "Bulgarie",
+      "Tunisie"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Abdeljabar Machouche",
@@ -2340,7 +3207,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Abdelmajid Tlemçani",
@@ -2350,7 +3221,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Abderrahmane Ben Ezzedine",
@@ -2360,7 +3235,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Abderraouf Ratouli",
@@ -2370,17 +3249,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Gardien"
-  },
-  {
-    "nom": "Abderrazak Kilani",
-    "nationalites": [
+    "ligues": [
       "Tunisie"
     ],
-    "clubs": [
-      "Espérance sportive de Tunis"
-    ],
-    "poste": null
+    "poste": "Gardien",
+    "trophees": []
   },
   {
     "nom": "Abdramane Konaté",
@@ -2390,7 +3263,12 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": null
+    "ligues": [
+      "Côte d'Ivoire",
+      "Tunisie"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Achref Jabri",
@@ -2400,7 +3278,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Adel Bettaïeb",
@@ -2412,7 +3294,15 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "France",
+      "Luxembourg",
+      "Tunisie",
+      "Turquie",
+      "Chypre"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Afif Jebali",
@@ -2422,7 +3312,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Défenseur"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Défenseur",
+    "trophees": []
   },
   {
     "nom": "Ahmed Ben Yahia",
@@ -2432,7 +3326,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Ahmed Hammami",
@@ -2442,7 +3340,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Défenseur"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Défenseur",
+    "trophees": []
   },
   {
     "nom": "Ahmed Sassi",
@@ -2452,7 +3354,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Ali Ben Néji",
@@ -2462,7 +3368,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Ali Larbi Hannachi",
@@ -2472,7 +3382,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Ameur Derbal",
@@ -2482,7 +3396,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Défenseur"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Défenseur",
+    "trophees": []
   },
   {
     "nom": "Arbi Mejri",
@@ -2492,17 +3410,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Gardien"
-  },
-  {
-    "nom": "Arbi Sadok",
-    "nationalites": [
+    "ligues": [
       "Tunisie"
     ],
-    "clubs": [
-      "Espérance sportive de Tunis"
-    ],
-    "poste": null
+    "poste": "Gardien",
+    "trophees": []
   },
   {
     "nom": "Ayadi Hamrouni",
@@ -2512,7 +3424,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Aymen Bouchhioua",
@@ -2522,7 +3438,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Belhassen Aloui",
@@ -2533,7 +3453,11 @@
       "Club africain",
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Bilel Ben Brahim",
@@ -2543,7 +3467,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Défenseur"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Défenseur",
+    "trophees": []
   },
   {
     "nom": "Bilel Mejri",
@@ -2553,7 +3481,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Bilel Yaken",
@@ -2563,7 +3495,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Défenseur"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Défenseur",
+    "trophees": []
   },
   {
     "nom": "Billel Bensaha",
@@ -2573,7 +3509,13 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "Algérie",
+      "Tunisie",
+      "Arabie saoudite"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Borhene Ghannem",
@@ -2583,7 +3525,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Chaker Rguiî",
@@ -2593,7 +3539,12 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Tunisie",
+      "Arabie saoudite"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Chakib Lachkham",
@@ -2603,17 +3554,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
-  },
-  {
-    "nom": "Chedly Laaouini",
-    "nationalites": [
+    "ligues": [
       "Tunisie"
     ],
-    "clubs": [
-      "Espérance sportive de Tunis"
-    ],
-    "poste": null
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Damien Udeh",
@@ -2623,7 +3568,12 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Nigeria",
+      "Tunisie"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Daouda Camara",
@@ -2633,7 +3583,12 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Guinée",
+      "Tunisie"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Didier Lebri",
@@ -2643,7 +3598,12 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "Côte d'Ivoire",
+      "Tunisie"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Edgar Gnoleba Loué",
@@ -2653,7 +3613,13 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Côte d'Ivoire",
+      "Tunisie",
+      "Maroc"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Elyès Jlassi",
@@ -2663,7 +3629,12 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Tunisie",
+      "Égypte"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Emeka Emerun",
@@ -2673,7 +3644,13 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "Nigeria",
+      "Allemagne",
+      "Tunisie"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Ernest Thierry Anang",
@@ -2683,7 +3660,12 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "Cameroun",
+      "Tunisie"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Gabriel Agu",
@@ -2693,7 +3675,12 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "Nigeria",
+      "Tunisie"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "George Timiș",
@@ -2703,15 +3690,12 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
-  },
-  {
-    "nom": "Gheorghe Biță",
-    "nationalites": [],
-    "clubs": [
-      "Espérance sportive de Tunis"
+    "ligues": [
+      "Roumanie",
+      "Tunisie"
     ],
-    "poste": "Défenseur"
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Gibby Mbasela",
@@ -2721,7 +3705,12 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "Zambie",
+      "Tunisie"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Habib Draoua",
@@ -2732,7 +3721,13 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Algérie",
+      "France",
+      "Tunisie"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Haithem Abid",
@@ -2742,7 +3737,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Hakim Nouira",
@@ -2752,7 +3751,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Défenseur"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Défenseur",
+    "trophees": []
   },
   {
     "nom": "Hamza Baghouli",
@@ -2762,7 +3765,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Hamza Ben Abda",
@@ -2772,7 +3779,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Défenseur"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Défenseur",
+    "trophees": []
   },
   {
     "nom": "Hamza Hadda",
@@ -2782,7 +3793,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Hamza Tlili",
@@ -2792,7 +3807,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Défenseur"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Défenseur",
+    "trophees": []
   },
   {
     "nom": "Hamza Zakkar",
@@ -2802,7 +3821,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Défenseur"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Défenseur",
+    "trophees": []
   },
   {
     "nom": "Hassen Harbaoui",
@@ -2812,7 +3835,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Hatem Bejaoui",
@@ -2822,7 +3849,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Défenseur"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Défenseur",
+    "trophees": []
   },
   {
     "nom": "Ichaka Diarra",
@@ -2832,7 +3863,13 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Défenseur"
+    "ligues": [
+      "Mali",
+      "Tunisie",
+      "Arabie saoudite"
+    ],
+    "poste": "Défenseur",
+    "trophees": []
   },
   {
     "nom": "Jean-Jules Bapidi Fils",
@@ -2842,7 +3879,12 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Cameroun",
+      "Tunisie"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Jean-Marc Benie",
@@ -2852,7 +3894,12 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "Côte d'Ivoire",
+      "Tunisie"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Jerry Adriano",
@@ -2862,7 +3909,14 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "Cap-Vert",
+      "Portugal",
+      "Tunisie",
+      "Algérie"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Jose Eduardo Mendez",
@@ -2872,7 +3926,12 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "Brésil",
+      "Tunisie"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Juma Saeed",
@@ -2882,7 +3941,14 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "Côte d'Ivoire",
+      "Tunisie",
+      "Koweït",
+      "Oman"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Karim Touati",
@@ -2892,7 +3958,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Défenseur"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Défenseur",
+    "trophees": []
   },
   {
     "nom": "Khaled Gharsellaoui",
@@ -2902,7 +3972,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Khalil Guenichi",
@@ -2912,17 +3986,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
-  },
-  {
-    "nom": "Lotfi Belhaj",
-    "nationalites": [
-      "France"
+    "ligues": [
+      "Tunisie"
     ],
-    "clubs": [
-      "Espérance sportive de Tunis"
-    ],
-    "poste": null
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Lotfi Laâroussi",
@@ -2932,7 +4000,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Maher Ben Sghaïer",
@@ -2942,7 +4014,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Maher Magri",
@@ -2952,7 +4028,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Makaya Nsilulu",
@@ -2962,7 +4042,12 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "République démocratique du Congo",
+      "Tunisie"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Marouene Guezmir",
@@ -2972,7 +4057,12 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Tunisie",
+      "Allemagne"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Mohamed Ali Ben Hammouda",
@@ -2982,7 +4072,12 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "Tunisie",
+      "Libye"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Mohamed Ali Mhadhbi",
@@ -2992,7 +4087,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Mohamed Ali Slama",
@@ -3002,7 +4101,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Mohamed Amine Meskini",
@@ -3012,7 +4115,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Mohamed Amine Nefzi",
@@ -3022,7 +4129,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Mohamed Bachtobji",
@@ -3033,7 +4144,13 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Défenseur"
+    "ligues": [
+      "France",
+      "Tunisie",
+      "Suisse"
+    ],
+    "poste": "Défenseur",
+    "trophees": []
   },
   {
     "nom": "Mohamed Ben Mansour",
@@ -3043,17 +4160,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Défenseur"
-  },
-  {
-    "nom": "Mohamed Hosni",
-    "nationalites": [
+    "ligues": [
       "Tunisie"
     ],
-    "clubs": [
-      "Espérance sportive de Tunis"
-    ],
-    "poste": null
+    "poste": "Défenseur",
+    "trophees": []
   },
   {
     "nom": "Mohamed Zouabi",
@@ -3063,27 +4174,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Gardien"
-  },
-  {
-    "nom": "Moncef Klibi",
-    "nationalites": [
+    "ligues": [
       "Tunisie"
     ],
-    "clubs": [
-      "Espérance sportive de Tunis"
-    ],
-    "poste": null
-  },
-  {
-    "nom": "Moncef Zouhir",
-    "nationalites": [
-      "Tunisie"
-    ],
-    "clubs": [
-      "Espérance sportive de Tunis"
-    ],
-    "poste": null
+    "poste": "Gardien",
+    "trophees": []
   },
   {
     "nom": "Mourad Chebbi",
@@ -3093,7 +4188,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Naceur Chouchane",
@@ -3103,7 +4202,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Gardien"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Gardien",
+    "trophees": []
   },
   {
     "nom": "Naoufel Youssefi",
@@ -3113,7 +4216,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Nidhal Laifi",
@@ -3123,7 +4230,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Défenseur"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Défenseur",
+    "trophees": []
   },
   {
     "nom": "Oumar Sané",
@@ -3133,7 +4244,12 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Sénégal",
+      "Tunisie"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Oussama Boughanmi",
@@ -3143,7 +4259,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Raed Fedaa",
@@ -3153,7 +4273,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Ramzi Ben Younès",
@@ -3163,7 +4287,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Défenseur"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Défenseur",
+    "trophees": []
   },
   {
     "nom": "Riadh El Fahem",
@@ -3173,7 +4301,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Rodrigo Rodrigues",
@@ -3183,7 +4315,12 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "Brésil",
+      "Tunisie"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Saafi Boulbaba",
@@ -3193,7 +4330,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Défenseur"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Défenseur",
+    "trophees": []
   },
   {
     "nom": "Safouane Ben Salem",
@@ -3203,7 +4344,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Saifallah Mahjoubi",
@@ -3213,7 +4358,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Défenseur"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Défenseur",
+    "trophees": []
   },
   {
     "nom": "Salah Mzali",
@@ -3223,7 +4372,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Défenseur"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Défenseur",
+    "trophees": []
   },
   {
     "nom": "Sami Hlel",
@@ -3233,7 +4386,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Gardien"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Gardien",
+    "trophees": []
   },
   {
     "nom": "Sami Laaroussi",
@@ -3243,7 +4400,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Seifallah Hosni",
@@ -3253,7 +4414,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Défenseur"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Défenseur",
+    "trophees": []
   },
   {
     "nom": "Skander Cheikh",
@@ -3263,17 +4428,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
-  },
-  {
-    "nom": "Slaheddine Guiza",
-    "nationalites": [
+    "ligues": [
       "Tunisie"
     ],
-    "clubs": [
-      "Espérance sportive de Tunis"
-    ],
-    "poste": null
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Stephen Owusu",
@@ -3283,7 +4442,14 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "Ghana",
+      "Tunisie",
+      "Afrique du Sud",
+      "Égypte"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Tarak Achour",
@@ -3293,7 +4459,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Défenseur"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Défenseur",
+    "trophees": []
   },
   {
     "nom": "Thierry Makon",
@@ -3303,7 +4473,12 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Cameroun",
+      "Tunisie"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Timité Sekou",
@@ -3313,7 +4488,12 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "Côte d'Ivoire",
+      "Tunisie"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Valantine Nwabili",
@@ -3323,7 +4503,12 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Défenseur"
+    "ligues": [
+      "Nigeria",
+      "Tunisie"
+    ],
+    "poste": "Défenseur",
+    "trophees": []
   },
   {
     "nom": "Walid Tayeb",
@@ -3333,7 +4518,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Wassim Naghmouchi",
@@ -3343,7 +4532,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Wassim Naouara",
@@ -3353,7 +4546,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Gardien"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Gardien",
+    "trophees": []
   },
   {
     "nom": "Wissem Naouali",
@@ -3363,7 +4560,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Gardien"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Gardien",
+    "trophees": []
   },
   {
     "nom": "Youssef Mosraty",
@@ -3373,7 +4574,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Zied Berrima",
@@ -3383,7 +4588,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   },
   {
     "nom": "Zied Derbali",
@@ -3393,7 +4602,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Défenseur"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Défenseur",
+    "trophees": []
   },
   {
     "nom": "Zied Ounalli",
@@ -3403,7 +4616,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Zine el-Abidine Souissi",
@@ -3413,7 +4630,11 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Milieu"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Milieu",
+    "trophees": []
   },
   {
     "nom": "Zoubeir Boughnia",
@@ -3423,6 +4644,10 @@
     "clubs": [
       "Espérance sportive de Tunis"
     ],
-    "poste": "Attaquant"
+    "ligues": [
+      "Tunisie"
+    ],
+    "poste": "Attaquant",
+    "trophees": []
   }
 ]

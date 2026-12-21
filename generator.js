@@ -61,7 +61,7 @@
   }
 
   // ---------- Règles des critères ----------
-  // Exemples : "club=Club africain", "nat=Nigeria", "poste=Gardien",
+  // Exemples : "club=Club africain", "nat=Nigeria", "ligue=France", "poste=Gardien",
   // "trophee=Coupe de Tunisie", "clubs>=2", "etranger",
   // et les combinés : "club=Club africain & poste=Défenseur"
   function parseCondition(cond) {
@@ -69,6 +69,7 @@
     let m;
     if ((m = cond.match(/^club=(.+)$/))) return (p) => p.clubs.includes(m[1]);
     if ((m = cond.match(/^nat=(.+)$/))) return (p) => p.nationalites.includes(m[1]);
+    if ((m = cond.match(/^ligue=(.+)$/))) return (p) => (p.ligues || []).includes(m[1]);
     if ((m = cond.match(/^poste=(.+)$/))) return (p) => p.poste === m[1];
     if ((m = cond.match(/^trophee=(.+)$/))) return (p) => (p.trophees || []).includes(m[1]);
     if ((m = cond.match(/^clubs>=(\d+)$/))) return (p) => p.clubs.length >= +m[1];
