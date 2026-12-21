@@ -2,22 +2,652 @@
   "players": [
     {
       "id": "player1",
-      "name": "Player 1",
+      "name": "Ferjani Sassi",
       "status": "active",
       "career": [
-        { "club": "First Club", "start": "2000", "end": "2003" },
-        { "club": "Club 2", "start": "2003", "end": "2006" },
-        { "club": "Club 3", "start": "2006", "end": "2010" }
+        {
+          "club": "CS Sfaxien",
+          "start": "2011",
+          "end": "2014"
+        },
+        {
+          "club": "Metz",
+          "start": "2015",
+          "end": "2016"
+        },
+        {
+          "club": "Espérance de Tunis",
+          "start": "2016",
+          "end": "2018"
+        },
+        {
+          "club": "Al-Nassr",
+          "start": "2018",
+          "end": "2018"
+        },
+        {
+          "club": "Zamalek",
+          "start": "2018",
+          "end": "2021"
+        },
+        {
+          "club": "Al-Duhail",
+          "start": "2021",
+          "end": "2023"
+        },
+        {
+          "club": "Al-Gharafa",
+          "start": "2023",
+          "end": "present"
+        }
       ]
     },
     {
       "id": "player2",
-      "name": "Player 2",
+      "name": "Youssef Msakni",
       "status": "retired",
       "career": [
-        { "club": "First Club", "start": "1998", "end": "2001" },
-        { "club": "Club 2", "start": "2001", "end": "2005" },
-        { "club": "Club 3", "start": "2005", "end": "2009" }
+        {
+          "club": "Stade Tunisien",
+          "start": "2006",
+          "end": "2007"
+        },
+        {
+          "club": "Espérance de Tunis",
+          "start": "2008",
+          "end": "2013"
+        },
+        {
+          "club": "Al-Duhail",
+          "start": "2013",
+          "end": "2023"
+        },
+        {
+          "club": "Eupen (Loan)",
+          "start": "2019",
+          "end": "2019"
+        },
+        {
+          "club": "Al-Arabi (Loan)",
+          "start": "2021",
+          "end": "2023"
+        },
+        {
+          "club": "Al-Arabi",
+          "start": "2023",
+          "end": "2025"
+        },
+        {
+          "club": "Espérance de Tunis",
+          "start": "2025",
+          "end": "2026"
+        }
+      ]
+    },
+    {
+      "id": "player3",
+      "name": "Meriah",
+      "status": "retired",
+      "career": [
+        {
+          "club": "ES Métlaoui",
+          "start": "2013",
+          "end": "2015"
+        },
+        {
+          "club": "CS Sfaxien",
+          "start": "2015",
+          "end": "2018"
+        },
+        {
+          "club": "Olympiacos",
+          "start": "2018",
+          "end": "2021"
+        },
+        {
+          "club": "Kasımpaşa (Loan)",
+          "start": "2020",
+          "end": "2020"
+        },
+        {
+          "club": "Çaykur Rizespor (Loan)",
+          "start": "2020",
+          "end": "2021"
+        },
+        {
+          "club": "Al Ain",
+          "start": "2021",
+          "end": "2022"
+        },
+        {
+          "club": "Espérance de Tunis",
+          "start": "2022",
+          "end": "2026"
+        },
+        {
+          "club": "Club Africain",
+          "start": "2026",
+          "end": "-"
+        }
+      ]
+    },
+    {
+      "id": "player4",
+      "name": "Jaidi",
+      "status": "retired",
+      "career": [
+        {
+          "club": "Espérance de Tunis",
+          "start": "1993",
+          "end": "2004"
+        },
+        {
+          "club": "Bolton Wanderers",
+          "start": "2004",
+          "end": "2006"
+        },
+        {
+          "club": "Birmingham City",
+          "start": "2006",
+          "end": "2009"
+        },
+        {
+          "club": "Southampton",
+          "start": "2009",
+          "end": "2012"
+        }
+      ]
+    },
+    {
+      "id": "player7",
+      "name": "Fakhreddine Ben Youssef",
+      "status": "active",
+      "career": [
+        {
+          "club": "CS Sfaxien",
+          "start": "2011",
+          "end": "2015"
+        },
+        {
+          "club": "Metz (Loan)",
+          "start": "2015",
+          "end": "2015"
+        },
+        {
+          "club": "Espérance de Tunis",
+          "start": "2015",
+          "end": "2018"
+        },
+        {
+          "club": "Al-Ettifaq",
+          "start": "2018",
+          "end": "2020"
+        },
+        {
+          "club": "Al-Ismaily",
+          "start": "2020",
+          "end": "2021"
+        },
+        {
+          "club": "Pyramids FC",
+          "start": "2021",
+          "end": "2023"
+        },
+        {
+          "club": "Al-Masry",
+          "start": "2023",
+          "end": "2025"
+        },
+        {
+          "club": "US Monastir",
+          "start": "2025",
+          "end": "2026"
+        },
+        {
+          "club": "Stade Tunisien",
+          "start": "2026",
+          "end": "present"
+        }
+      ]
+    },
+    {
+      "id": "player9",
+      "name": "Saber Khalifa",
+      "status": "retired",
+      "career": [
+        {
+          "club": "Stade Gabèsien",
+          "start": "2005",
+          "end": "2006"
+        },
+        {
+          "club": "Espérance de Tunis",
+          "start": "2006",
+          "end": "2008"
+        },
+        {
+          "club": "CS Hammam-Lif",
+          "start": "2008",
+          "end": "2010"
+        },
+        {
+          "club": "Espérance de Tunis",
+          "start": "2010",
+          "end": "2011"
+        },
+        {
+          "club": "Al-Ahli Benghazi",
+          "start": "2011",
+          "end": "2011"
+        },
+        {
+          "club": "Évian Thonon Gaillard",
+          "start": "2011",
+          "end": "2013"
+        },
+        {
+          "club": "Marseille",
+          "start": "2013",
+          "end": "2016"
+        },
+        {
+          "club": "Club Africain (Loan)",
+          "start": "2014",
+          "end": "2016"
+        },
+        {
+          "club": "Club Africain",
+          "start": "2016",
+          "end": "2019"
+        },
+        {
+          "club": "Kuwait SC (Loan)",
+          "start": "2018",
+          "end": "2018"
+        },
+        {
+          "club": "Emirates Club",
+          "start": "2019",
+          "end": "2019"
+        },
+        {
+          "club": "Club Africain",
+          "start": "2019",
+          "end": "2023"
+        }
+      ]
+    },
+    {
+      "id": "player10",
+      "name": "Syam Ben Youssef",
+      "status": "retired",
+      "career": [
+        {
+          "club": "Bastia",
+          "start": "2008",
+          "end": "2009"
+        },
+        {
+          "club": "Espérance de Tunis",
+          "start": "2009",
+          "end": "2011"
+        },
+        {
+          "club": "Leyton Orient",
+          "start": "2011",
+          "end": "2012"
+        },
+        {
+          "club": "Astra Giurgiu",
+          "start": "2012",
+          "end": "2015"
+        },
+        {
+          "club": "Caen",
+          "start": "2015",
+          "end": "2017"
+        },
+        {
+          "club": "Kasımpaşa",
+          "start": "2017",
+          "end": "2019"
+        },
+        {
+          "club": "Denizlispor",
+          "start": "2020",
+          "end": "2020"
+        },
+        {
+          "club": "CFR Cluj",
+          "start": "2020",
+          "end": "2021"
+        },
+        {
+          "club": "Beroe",
+          "start": "2022",
+          "end": "2022"
+        },
+        {
+          "club": "Quevilly-Rouen",
+          "start": "2022",
+          "end": "2023"
+        }
+      ]
+    },
+    {
+      "id": "player11",
+      "name": "Ali Abdi",
+      "status": "active",
+      "career": [
+        {
+          "club": "JS Kairouan",
+          "start": "2011",
+          "end": "2012"
+        },
+        {
+          "club": "Espérance de Tunis",
+          "start": "2012",
+          "end": "2016"
+        },
+        {
+          "club": "Stade Tunisien (Loan)",
+          "start": "2014",
+          "end": "2014"
+        },
+        {
+          "club": "Club Africain",
+          "start": "2016",
+          "end": "2019"
+        },
+        {
+          "club": "Paris FC",
+          "start": "2019",
+          "end": "2021"
+        },
+        {
+          "club": "Caen",
+          "start": "2021",
+          "end": "2024"
+        },
+        {
+          "club": "Nice",
+          "start": "2024",
+          "end": "present"
+        }
+      ]
+    },
+    {
+      "id": "player14",
+      "name": "Chaalali",
+      "status": "active",
+      "career": [
+        {
+          "club": "Espérance de Tunis",
+          "start": "2014",
+          "end": "2019"
+        },
+        {
+          "club": "Yeni Malatyaspor",
+          "start": "2019",
+          "end": "2020"
+        },
+        {
+          "club": "Espérance de Tunis",
+          "start": "2020",
+          "end": "2024"
+        },
+        {
+          "club": "Al Ahli Tripoli",
+          "start": "2024",
+          "end": "present"
+        }
+      ]
+    },
+    {
+      "id": "player18",
+      "name": "Issam Jemaa",
+      "status": "retired",
+      "career": [
+        {
+          "club": "Espérance de Tunis",
+          "start": "2003",
+          "end": "2005"
+        },
+        {
+          "club": "Lens",
+          "start": "2005",
+          "end": "2011"
+        },
+        {
+          "club": "Caen (Loan)",
+          "start": "2007",
+          "end": "2008"
+        },
+        {
+          "club": "Auxerre",
+          "start": "2011",
+          "end": "2012"
+        },
+        {
+          "club": "Brest (Loan)",
+          "start": "2012",
+          "end": "2012"
+        },
+        {
+          "club": "Kuwait SC",
+          "start": "2012",
+          "end": "2014"
+        },
+        {
+          "club": "Al-Sailiya",
+          "start": "2014",
+          "end": "2015"
+        },
+        {
+          "club": "Dubai CSC",
+          "start": "2016",
+          "end": "2017"
+        }
+      ]
+    },
+    {
+      "id": "player26",
+      "name": "Hamza Rafia",
+      "status": "active",
+      "career": [
+        {
+          "club": "Lyon B",
+          "start": "2016",
+          "end": "2019"
+        },
+        {
+          "club": "Juventus",
+          "start": "2019",
+          "end": "2023"
+        },
+        {
+          "club": "Juventus Next Gen",
+          "start": "2019",
+          "end": "2023"
+        },
+        {
+          "club": "Standard Liège (Loan)",
+          "start": "2021",
+          "end": "2022"
+        },
+        {
+          "club": "Cremonese (Loan)",
+          "start": "2022",
+          "end": "2022"
+        },
+        {
+          "club": "Pescara",
+          "start": "2023",
+          "end": "2023"
+        },
+        {
+          "club": "Lecce",
+          "start": "2023",
+          "end": "2026"
+        },
+        {
+          "club": "Espérance de Tunis",
+          "start": "2026",
+          "end": "present"
+        }
+      ]
+    },
+    {
+      "id": "player32",
+      "name": "Chokri El Ouaer",
+      "status": "retired",
+      "career": [
+        {
+          "club": "Espérance de Tunis",
+          "start": "1983",
+          "end": "2001"
+        },
+        {
+          "club": "Genoa",
+          "start": "2001",
+          "end": "2002"
+        },
+        {
+          "club": "Espérance de Tunis",
+          "start": "2002",
+          "end": "2002"
+        }
+      ]
+    },
+    {
+      "id": "player48",
+      "name": "Walid Hichri",
+      "status": "retired",
+      "career": [
+        {
+          "club": "Club Africain",
+          "start": "2004",
+          "end": "2008"
+        },
+        {
+          "club": "Saturn Ramenskoye",
+          "start": "2008",
+          "end": "2008"
+        },
+        {
+          "club": "CA Bizertin",
+          "start": "2008",
+          "end": "2010"
+        },
+        {
+          "club": "Espérance de Tunis",
+          "start": "2010",
+          "end": "2013"
+        },
+        {
+          "club": "Avenir de La Marsa",
+          "start": "2013",
+          "end": "2015"
+        },
+        {
+          "club": "Al Ahli Tripoli (Loan)",
+          "start": "2014",
+          "end": "2015"
+        },
+        {
+          "club": "Stade Tunisien",
+          "start": "2015",
+          "end": "2016"
+        },
+        {
+          "club": "FC Kyzylzhar",
+          "start": "2016",
+          "end": "2016"
+        },
+        {
+          "club": "US Monastir",
+          "start": "2016",
+          "end": "2019"
+        }
+      ]
+    },
+    {
+      "id": "player75",
+      "name": "Ali Machani",
+      "status": "retired",
+      "career": [
+        {
+          "club": "CA Bizertin",
+          "start": "2010",
+          "end": "2015"
+        },
+        {
+          "club": "Espérance de Tunis",
+          "start": "2015",
+          "end": "2019"
+        },
+        {
+          "club": "CA Bizertin",
+          "start": "2019",
+          "end": "2020"
+        },
+        {
+          "club": "Al-Shahania",
+          "start": "2020",
+          "end": "2021"
+        },
+        {
+          "club": "Olympique Béja",
+          "start": "2022",
+          "end": "2022"
+        }
+      ]
+    },
+    {
+      "id": "player79",
+      "name": "Haythem Jouini",
+      "status": "active",
+      "career": [
+        {
+          "club": "Espérance de Tunis",
+          "start": "2012",
+          "end": "2020"
+        },
+        {
+          "club": "Tenerife (Loan)",
+          "start": "2016",
+          "end": "2017"
+        },
+        {
+          "club": "Al-Ain",
+          "start": "2020",
+          "end": "2020"
+        },
+        {
+          "club": "Al Mokawloon Al Arab",
+          "start": "2020",
+          "end": "2021"
+        },
+        {
+          "club": "Al Ahly Benghazi",
+          "start": "2021",
+          "end": "2022"
+        },
+        {
+          "club": "Stade Tunisien",
+          "start": "2022",
+          "end": "2024"
+        },
+        {
+          "club": "Dibba Al-Hisn",
+          "start": "2024",
+          "end": "2025"
+        },
+        {
+          "club": "Al-Quwa Al-Jawiya",
+          "start": "2025",
+          "end": "present"
+        }
       ]
     }
   ]
