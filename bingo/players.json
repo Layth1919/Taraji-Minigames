@@ -681,7 +681,8 @@
     "poste": "Milieu",
     "trophees": [
       "Championnat de Tunisie",
-      "Coupe de Tunisie"
+      "Coupe de Tunisie",
+      "Coupe du Roi d’Arabie saoudite"
     ]
   },
   {
@@ -899,7 +900,8 @@
       "Coupe des vainqueurs de coupe CAF",
       "Coupe arabe des clubs",
       "Championnat de Tunisie",
-      "Coupe de Tunisie"
+      "Coupe de Tunisie",
+      "Coupe de la Confédération CAF"
     ]
   },
   {
@@ -971,13 +973,16 @@
     "ligues": [
       "Tunisie",
       "Hongrie",
-      "Égypte"
+      "Égypte",
+      "Qatar"
     ],
     "poste": "Milieu",
     "trophees": [
       "Ligue des champions CAF",
       "Championnat de Tunisie",
-      "Supercoupe de Tunisie"
+      "Supercoupe de Tunisie",
+      "Championnat de Hongrie",
+      "Supercoupe d’Égypte"
     ]
   },
   {
@@ -1001,7 +1006,9 @@
       "Coupe arabe des clubs",
       "Championnat de Tunisie",
       "Coupe de Tunisie",
-      "Supercoupe de Tunisie"
+      "Supercoupe de Tunisie",
+      "Coupe afro-asiatique",
+      "Coupe de la Confédération CAF"
     ]
   },
   {
@@ -1140,7 +1147,8 @@
     "poste": "Milieu",
     "trophees": [
       "Ligue des champions CAF",
-      "Championnat de Tunisie"
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
     ]
   },
   {
@@ -1453,7 +1461,11 @@
       "Supercoupe CAF",
       "Championnat de Tunisie",
       "Coupe de Tunisie",
-      "Supercoupe de Tunisie"
+      "Supercoupe de Tunisie",
+      "Coupe de la Confédération CAF",
+      "Coupe afro-asiatique",
+      "Coupe arabe des clubs",
+      "Supercoupe arabe"
     ]
   },
   {
@@ -1503,7 +1515,10 @@
       "Supercoupe CAF",
       "Championnat de Tunisie",
       "Coupe de Tunisie",
-      "Supercoupe de Tunisie"
+      "Supercoupe de Tunisie",
+      "Coupe arabe des clubs",
+      "Coupe afro-asiatique",
+      "Coupe de la Confédération CAF"
     ]
   },
   {
@@ -1657,7 +1672,9 @@
       "Coupe arabe des clubs",
       "Championnat de Tunisie",
       "Coupe de Tunisie",
-      "Supercoupe de Tunisie"
+      "Supercoupe de Tunisie",
+      "Coupe afro-asiatique",
+      "Supercoupe arabe"
     ]
   },
   {
@@ -2199,11 +2216,13 @@
       "Espérance sportive de Tunis",
       "Stade Gabésien",
       "Abha Club",
-      "Al-Wehda FC"
+      "Al-Wehda FC",
+      "Al-Nasr SC Benghazi"
     ],
     "ligues": [
       "Tunisie",
-      "Arabie saoudite"
+      "Arabie saoudite",
+      "Libye"
     ],
     "poste": "Milieu",
     "trophees": [
@@ -3920,13 +3939,29 @@
       "Tunisie"
     ],
     "clubs": [
-      "Espérance sportive de Tunis"
+      "Espérance sportive de Tunis",
+      "Stade Gabésien",
+      "Al-Hilal SFC",
+      "Club Olympique des Transports",
+      "AS Djerba",
+      "ES Zarzis"
     ],
     "ligues": [
-      "Tunisie"
+      "Tunisie",
+      "Arabie saoudite"
     ],
     "poste": "Attaquant",
-    "trophees": []
+    "trophees": [
+      "Ligue des champions CAF",
+      "Coupe de la Confédération CAF",
+      "Coupe des vainqueurs de coupe CAF",
+      "Supercoupe CAF",
+      "Coupe afro-asiatique",
+      "Supercoupe arabe",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie",
+      "Championnat d’Arabie saoudite"
+    ]
   },
   {
     "nom": "Aymen Bouchhioua",
