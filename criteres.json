@@ -1,0 +1,1457 @@
+[
+ {
+  "id": 1,
+  "texte": "A joué à l'Espérance de Tunis",
+  "regle": "club=Espérance sportive de Tunis",
+  "type": "club",
+  "images": [
+   "images/criteres/club-esperance-sportive-de-tunis.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "facile",
+  "nb_joueurs": 150,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 2,
+  "texte": "A joué au Club Africain",
+  "regle": "club=Club africain",
+  "type": "club",
+  "images": [
+   "images/criteres/club-club-africain.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "facile",
+  "nb_joueurs": 131,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 3,
+  "texte": "A joué à l'Étoile du Sahel",
+  "regle": "club=Étoile sportive du Sahel",
+  "type": "club",
+  "images": [
+   "images/criteres/club-etoile-sportive-du-sahel.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "facile",
+  "nb_joueurs": 129,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 4,
+  "texte": "A joué au CS Sfaxien",
+  "regle": "club=Club sportif sfaxien",
+  "type": "club",
+  "images": [
+   "images/criteres/club-club-sportif-sfaxien.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "facile",
+  "nb_joueurs": 98,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 5,
+  "texte": "A joué au Stade Tunisien",
+  "regle": "club=Stade tunisien",
+  "type": "club",
+  "images": [
+   "images/criteres/club-stade-tunisien.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "facile",
+  "nb_joueurs": 65,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 6,
+  "texte": "A joué à l'US Monastir",
+  "regle": "club=Union sportive monastirienne",
+  "type": "club",
+  "images": [
+   "images/criteres/club-union-sportive-monastirienne.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "moyen",
+  "nb_joueurs": 31,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 7,
+  "texte": "A joué au CA Bizertin",
+  "regle": "club=Club athlétique bizertin",
+  "type": "club",
+  "images": [
+   "images/criteres/club-club-athletique-bizertin.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "moyen",
+  "nb_joueurs": 45,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 8,
+  "texte": "A joué au CS Hammam-Lif",
+  "regle": "club=Club sportif de Hammam Lif",
+  "type": "club",
+  "images": [
+   "images/criteres/club-club-sportif-de-hammam-lif.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "moyen",
+  "nb_joueurs": 27,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 9,
+  "texte": "A joué à la JS Kairouanaise",
+  "regle": "club=Jeunesse sportive kairouanaise",
+  "type": "club",
+  "images": [
+   "images/criteres/club-jeunesse-sportive-kairouanaise.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "difficile",
+  "nb_joueurs": 12,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 10,
+  "texte": "A joué à l'ES Zarzis",
+  "regle": "club=Espérance sportive de Zarzis",
+  "type": "club",
+  "images": [
+   "images/criteres/club-esperance-sportive-de-zarzis.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "difficile",
+  "nb_joueurs": 19,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 11,
+  "texte": "A joué à l'AS Marsa",
+  "regle": "club=Avenir sportif de La Marsa",
+  "type": "club",
+  "images": [
+   "images/criteres/club-avenir-sportif-de-la-marsa.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "difficile",
+  "nb_joueurs": 23,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 12,
+  "texte": "A joué à l'Olympique de Béja",
+  "regle": "club=Olympique de Béja",
+  "type": "club",
+  "images": [
+   "images/criteres/club-olympique-de-beja.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "difficile",
+  "nb_joueurs": 20,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 13,
+  "texte": "A joué à l'AS Gabès",
+  "regle": "club=Avenir sportif de Gabès",
+  "type": "club",
+  "images": [
+   "images/criteres/club-avenir-sportif-de-gabes.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "difficile",
+  "nb_joueurs": 11,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 14,
+  "texte": "Tunisien",
+  "regle": "nat=Tunisie",
+  "type": "nationalite",
+  "images": [
+   "images/criteres/nationalite-tunisie.png"
+  ],
+  "couleur": "#2b6cb0",
+  "difficulte": "facile",
+  "nb_joueurs": 265,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 15,
+  "texte": "Marocain",
+  "regle": "nat=Maroc",
+  "type": "nationalite",
+  "images": [
+   "images/criteres/nationalite-maroc.png"
+  ],
+  "couleur": "#2b6cb0",
+  "difficulte": "difficile",
+  "nb_joueurs": 9,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 16,
+  "texte": "Nigérian",
+  "regle": "nat=Nigeria",
+  "type": "nationalite",
+  "images": [
+   "images/criteres/nationalite-nigeria.png"
+  ],
+  "couleur": "#2b6cb0",
+  "difficulte": "moyen",
+  "nb_joueurs": 35,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 17,
+  "texte": "Français",
+  "regle": "nat=France",
+  "type": "nationalite",
+  "images": [
+   "images/criteres/nationalite-france.png"
+  ],
+  "couleur": "#2b6cb0",
+  "difficulte": "moyen",
+  "nb_joueurs": 43,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 18,
+  "texte": "Ivoirien",
+  "regle": "nat=Côte d'Ivoire",
+  "type": "nationalite",
+  "images": [
+   "images/criteres/nationalite-cote-d-ivoire.png"
+  ],
+  "couleur": "#2b6cb0",
+  "difficulte": "difficile",
+  "nb_joueurs": 16,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 19,
+  "texte": "Algérien",
+  "regle": "nat=Algérie",
+  "type": "nationalite",
+  "images": [
+   "images/criteres/nationalite-algerie.png"
+  ],
+  "couleur": "#2b6cb0",
+  "difficulte": "moyen",
+  "nb_joueurs": 31,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 20,
+  "texte": "Ghanéen",
+  "regle": "nat=Ghana",
+  "type": "nationalite",
+  "images": [
+   "images/criteres/nationalite-ghana.png"
+  ],
+  "couleur": "#2b6cb0",
+  "difficulte": "difficile",
+  "nb_joueurs": 18,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 21,
+  "texte": "Togolais",
+  "regle": "nat=Togo",
+  "type": "nationalite",
+  "images": [
+   "images/criteres/nationalite-togo.png"
+  ],
+  "couleur": "#2b6cb0",
+  "difficulte": "difficile",
+  "nb_joueurs": 8,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 22,
+  "texte": "Brésilien",
+  "regle": "nat=Brésil",
+  "type": "nationalite",
+  "images": [
+   "images/criteres/nationalite-bresil.png"
+  ],
+  "couleur": "#2b6cb0",
+  "difficulte": "difficile",
+  "nb_joueurs": 13,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 23,
+  "texte": "Malien",
+  "regle": "nat=Mali",
+  "type": "nationalite",
+  "images": [
+   "images/criteres/nationalite-mali.png"
+  ],
+  "couleur": "#2b6cb0",
+  "difficulte": "difficile",
+  "nb_joueurs": 9,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 24,
+  "texte": "Sénégalais",
+  "regle": "nat=Sénégal",
+  "type": "nationalite",
+  "images": [
+   "images/criteres/nationalite-senegal.png"
+  ],
+  "couleur": "#2b6cb0",
+  "difficulte": "difficile",
+  "nb_joueurs": 13,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 25,
+  "texte": "Camerounais",
+  "regle": "nat=Cameroun",
+  "type": "nationalite",
+  "images": [
+   "images/criteres/nationalite-cameroun.png"
+  ],
+  "couleur": "#2b6cb0",
+  "difficulte": "difficile",
+  "nb_joueurs": 12,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 26,
+  "texte": "Congolais (RDC)",
+  "regle": "nat=République démocratique du Congo",
+  "type": "nationalite",
+  "images": [
+   "images/criteres/nationalite-republique-democratique-du-congo.png"
+  ],
+  "couleur": "#2b6cb0",
+  "difficulte": "difficile",
+  "nb_joueurs": 9,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 27,
+  "texte": "Gardien",
+  "regle": "poste=Gardien",
+  "type": "poste",
+  "images": [
+   "images/criteres/poste-gardien.png"
+  ],
+  "couleur": "#b7791f",
+  "difficulte": "moyen",
+  "nb_joueurs": 31,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 28,
+  "texte": "Défenseur",
+  "regle": "poste=Défenseur",
+  "type": "poste",
+  "images": [
+   "images/criteres/poste-defenseur.png"
+  ],
+  "couleur": "#b7791f",
+  "difficulte": "facile",
+  "nb_joueurs": 131,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 29,
+  "texte": "Milieu",
+  "regle": "poste=Milieu",
+  "type": "poste",
+  "images": [
+   "images/criteres/poste-milieu.png"
+  ],
+  "couleur": "#b7791f",
+  "difficulte": "facile",
+  "nb_joueurs": 169,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 30,
+  "texte": "Attaquant",
+  "regle": "poste=Attaquant",
+  "type": "poste",
+  "images": [
+   "images/criteres/poste-attaquant.png"
+  ],
+  "couleur": "#b7791f",
+  "difficulte": "facile",
+  "nb_joueurs": 178,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 31,
+  "texte": "A gagné la Ligue des champions CAF",
+  "regle": "trophee=Ligue des champions CAF",
+  "type": "trophee",
+  "images": [
+   "images/criteres/trophee-ligue-des-champions-caf.png"
+  ],
+  "couleur": "#9b2c2c",
+  "difficulte": "moyen",
+  "nb_joueurs": 54,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 32,
+  "texte": "A gagné la Coupe de la Confédération CAF",
+  "regle": "trophee=Coupe de la Confédération CAF",
+  "type": "trophee",
+  "images": [
+   "images/criteres/trophee-coupe-de-la-confederation-caf.png"
+  ],
+  "couleur": "#9b2c2c",
+  "difficulte": "moyen",
+  "nb_joueurs": 54,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 33,
+  "texte": "A gagné la Coupe des vainqueurs de coupe CAF",
+  "regle": "trophee=Coupe des vainqueurs de coupe CAF",
+  "type": "trophee",
+  "images": [
+   "images/criteres/trophee-coupe-des-vainqueurs-de-coupe-caf.png"
+  ],
+  "couleur": "#9b2c2c",
+  "difficulte": "moyen",
+  "nb_joueurs": 41,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 34,
+  "texte": "A gagné la Supercoupe CAF",
+  "regle": "trophee=Supercoupe CAF",
+  "type": "trophee",
+  "images": [
+   "images/criteres/trophee-supercoupe-caf.png"
+  ],
+  "couleur": "#9b2c2c",
+  "difficulte": "moyen",
+  "nb_joueurs": 40,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 35,
+  "texte": "A gagné la Coupe arabe des clubs",
+  "regle": "trophee=Coupe arabe des clubs",
+  "type": "trophee",
+  "images": [
+   "images/criteres/trophee-coupe-arabe-des-clubs.png"
+  ],
+  "couleur": "#9b2c2c",
+  "difficulte": "facile",
+  "nb_joueurs": 62,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 36,
+  "texte": "A gagné le Championnat de Tunisie",
+  "regle": "trophee=Championnat de Tunisie",
+  "type": "trophee",
+  "images": [
+   "images/criteres/trophee-championnat-de-tunisie.png"
+  ],
+  "couleur": "#9b2c2c",
+  "difficulte": "facile",
+  "nb_joueurs": 185,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 37,
+  "texte": "A gagné la Coupe de Tunisie",
+  "regle": "trophee=Coupe de Tunisie",
+  "type": "trophee",
+  "images": [
+   "images/criteres/trophee-coupe-de-tunisie.png"
+  ],
+  "couleur": "#9b2c2c",
+  "difficulte": "facile",
+  "nb_joueurs": 178,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 38,
+  "texte": "A gagné la Supercoupe de Tunisie",
+  "regle": "trophee=Supercoupe de Tunisie",
+  "type": "trophee",
+  "images": [
+   "images/criteres/trophee-supercoupe-de-tunisie.png"
+  ],
+  "couleur": "#9b2c2c",
+  "difficulte": "moyen",
+  "nb_joueurs": 29,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 39,
+  "texte": "A joué dans 2 clubs ou plus",
+  "regle": "clubs>=2",
+  "type": "autre",
+  "images": [
+   "images/criteres/autre-clubs-2.png"
+  ],
+  "couleur": "#553c9a",
+  "difficulte": "facile",
+  "nb_joueurs": 156,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 40,
+  "texte": "A joué dans 3 clubs ou plus",
+  "regle": "clubs>=3",
+  "type": "autre",
+  "images": [
+   "images/criteres/autre-clubs-3.png"
+  ],
+  "couleur": "#553c9a",
+  "difficulte": "facile",
+  "nb_joueurs": 66,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 41,
+  "texte": "Double nationalité",
+  "regle": "nats>=2",
+  "type": "autre",
+  "images": [
+   "images/criteres/autre-nats-2.png"
+  ],
+  "couleur": "#553c9a",
+  "difficulte": "moyen",
+  "nb_joueurs": 45,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 42,
+  "texte": "Joueur étranger (non tunisien)",
+  "regle": "etranger",
+  "type": "autre",
+  "images": [
+   "images/criteres/autre-etranger.png"
+  ],
+  "couleur": "#553c9a",
+  "difficulte": "facile",
+  "nb_joueurs": 247,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 43,
+  "texte": "A gagné au moins 2 trophées",
+  "regle": "trophees>=2",
+  "type": "autre",
+  "images": [
+   "images/criteres/autre-trophees-2.png"
+  ],
+  "couleur": "#553c9a",
+  "difficulte": "facile",
+  "nb_joueurs": 170,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 44,
+  "texte": "A gagné au moins 3 trophées",
+  "regle": "trophees>=3",
+  "type": "autre",
+  "images": [
+   "images/criteres/autre-trophees-3.png"
+  ],
+  "couleur": "#553c9a",
+  "difficulte": "facile",
+  "nb_joueurs": 105,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 45,
+  "texte": "N'a joué que dans un seul club",
+  "regle": "clubs==1",
+  "type": "autre",
+  "images": [
+   "images/criteres/autre-clubs-1.png"
+  ],
+  "couleur": "#553c9a",
+  "difficulte": "facile",
+  "nb_joueurs": 358,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 46,
+  "texte": "CS Sfaxien + Défenseur",
+  "regle": "club=Club sportif sfaxien & poste=Défenseur",
+  "type": "combine",
+  "images": [
+   "images/criteres/club-club-sportif-sfaxien.png",
+   "images/criteres/poste-defenseur.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "difficile",
+  "nb_joueurs": 24,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 47,
+  "texte": "Stade Tunisien + Milieu",
+  "regle": "club=Stade tunisien & poste=Milieu",
+  "type": "combine",
+  "images": [
+   "images/criteres/club-stade-tunisien.png",
+   "images/criteres/poste-milieu.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "difficile",
+  "nb_joueurs": 23,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 48,
+  "texte": "Stade Tunisien + Attaquant",
+  "regle": "club=Stade tunisien & poste=Attaquant",
+  "type": "combine",
+  "images": [
+   "images/criteres/club-stade-tunisien.png",
+   "images/criteres/poste-attaquant.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "difficile",
+  "nb_joueurs": 22,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 49,
+  "texte": "CS Sfaxien + Attaquant",
+  "regle": "club=Club sportif sfaxien & poste=Attaquant",
+  "type": "combine",
+  "images": [
+   "images/criteres/club-club-sportif-sfaxien.png",
+   "images/criteres/poste-attaquant.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "moyen",
+  "nb_joueurs": 30,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 50,
+  "texte": "Étoile du Sahel + Défenseur",
+  "regle": "club=Étoile sportive du Sahel & poste=Défenseur",
+  "type": "combine",
+  "images": [
+   "images/criteres/club-etoile-sportive-du-sahel.png",
+   "images/criteres/poste-defenseur.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "moyen",
+  "nb_joueurs": 33,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 51,
+  "texte": "CA Bizertin + Défenseur",
+  "regle": "club=Club athlétique bizertin & poste=Défenseur",
+  "type": "combine",
+  "images": [
+   "images/criteres/club-club-athletique-bizertin.png",
+   "images/criteres/poste-defenseur.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "difficile",
+  "nb_joueurs": 16,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 52,
+  "texte": "Club Africain + Défenseur",
+  "regle": "club=Club africain & poste=Défenseur",
+  "type": "combine",
+  "images": [
+   "images/criteres/club-club-africain.png",
+   "images/criteres/poste-defenseur.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "moyen",
+  "nb_joueurs": 35,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 53,
+  "texte": "CS Sfaxien + Milieu",
+  "regle": "club=Club sportif sfaxien & poste=Milieu",
+  "type": "combine",
+  "images": [
+   "images/criteres/club-club-sportif-sfaxien.png",
+   "images/criteres/poste-milieu.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "moyen",
+  "nb_joueurs": 35,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 54,
+  "texte": "CA Bizertin + Attaquant",
+  "regle": "club=Club athlétique bizertin & poste=Attaquant",
+  "type": "combine",
+  "images": [
+   "images/criteres/club-club-athletique-bizertin.png",
+   "images/criteres/poste-attaquant.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "difficile",
+  "nb_joueurs": 14,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 55,
+  "texte": "Stade Tunisien + Défenseur",
+  "regle": "club=Stade tunisien & poste=Défenseur",
+  "type": "combine",
+  "images": [
+   "images/criteres/club-stade-tunisien.png",
+   "images/criteres/poste-defenseur.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "difficile",
+  "nb_joueurs": 14,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 56,
+  "texte": "CA Bizertin + Milieu",
+  "regle": "club=Club athlétique bizertin & poste=Milieu",
+  "type": "combine",
+  "images": [
+   "images/criteres/club-club-athletique-bizertin.png",
+   "images/criteres/poste-milieu.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "difficile",
+  "nb_joueurs": 12,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 57,
+  "texte": "Club Africain + Gardien",
+  "regle": "club=Club africain & poste=Gardien",
+  "type": "combine",
+  "images": [
+   "images/criteres/club-club-africain.png",
+   "images/criteres/poste-gardien.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "difficile",
+  "nb_joueurs": 11,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 58,
+  "texte": "CA Bizertin + Coupe de Tunisie",
+  "regle": "club=Club athlétique bizertin & trophee=Coupe de Tunisie",
+  "type": "combine",
+  "images": [
+   "images/criteres/club-club-athletique-bizertin.png",
+   "images/criteres/trophee-coupe-de-tunisie.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "moyen",
+  "nb_joueurs": 25,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 59,
+  "texte": "CS Sfaxien + Coupe arabe",
+  "regle": "club=Club sportif sfaxien & trophee=Coupe arabe des clubs",
+  "type": "combine",
+  "images": [
+   "images/criteres/club-club-sportif-sfaxien.png",
+   "images/criteres/trophee-coupe-arabe-des-clubs.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "moyen",
+  "nb_joueurs": 26,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 60,
+  "texte": "Stade Tunisien + Championnat",
+  "regle": "club=Stade tunisien & trophee=Championnat de Tunisie",
+  "type": "combine",
+  "images": [
+   "images/criteres/club-stade-tunisien.png",
+   "images/criteres/trophee-championnat-de-tunisie.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "moyen",
+  "nb_joueurs": 27,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 61,
+  "texte": "Étoile du Sahel + Coupe des vainqueurs de coupe",
+  "regle": "club=Étoile sportive du Sahel & trophee=Coupe des vainqueurs de coupe CAF",
+  "type": "combine",
+  "images": [
+   "images/criteres/club-etoile-sportive-du-sahel.png",
+   "images/criteres/trophee-coupe-des-vainqueurs-de-coupe-caf.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "moyen",
+  "nb_joueurs": 27,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 62,
+  "texte": "Espérance + Supercoupe de Tunisie",
+  "regle": "club=Espérance sportive de Tunis & trophee=Supercoupe de Tunisie",
+  "type": "combine",
+  "images": [
+   "images/criteres/club-esperance-sportive-de-tunis.png",
+   "images/criteres/trophee-supercoupe-de-tunisie.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "moyen",
+  "nb_joueurs": 28,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 63,
+  "texte": "Étoile du Sahel + Coupe de la Confédération",
+  "regle": "club=Étoile sportive du Sahel & trophee=Coupe de la Confédération CAF",
+  "type": "combine",
+  "images": [
+   "images/criteres/club-etoile-sportive-du-sahel.png",
+   "images/criteres/trophee-coupe-de-la-confederation-caf.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "moyen",
+  "nb_joueurs": 28,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 64,
+  "texte": "Étoile du Sahel + Ligue des champions CAF",
+  "regle": "club=Étoile sportive du Sahel & trophee=Ligue des champions CAF",
+  "type": "combine",
+  "images": [
+   "images/criteres/club-etoile-sportive-du-sahel.png",
+   "images/criteres/trophee-ligue-des-champions-caf.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "difficile",
+  "nb_joueurs": 21,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 65,
+  "texte": "CS Sfaxien + Coupe de la Confédération",
+  "regle": "club=Club sportif sfaxien & trophee=Coupe de la Confédération CAF",
+  "type": "combine",
+  "images": [
+   "images/criteres/club-club-sportif-sfaxien.png",
+   "images/criteres/trophee-coupe-de-la-confederation-caf.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "moyen",
+  "nb_joueurs": 30,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 66,
+  "texte": "Espérance + Coupe des vainqueurs de coupe",
+  "regle": "club=Espérance sportive de Tunis & trophee=Coupe des vainqueurs de coupe CAF",
+  "type": "combine",
+  "images": [
+   "images/criteres/club-esperance-sportive-de-tunis.png",
+   "images/criteres/trophee-coupe-des-vainqueurs-de-coupe-caf.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "difficile",
+  "nb_joueurs": 20,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 67,
+  "texte": "Stade Tunisien + Coupe de Tunisie",
+  "regle": "club=Stade tunisien & trophee=Coupe de Tunisie",
+  "type": "combine",
+  "images": [
+   "images/criteres/club-stade-tunisien.png",
+   "images/criteres/trophee-coupe-de-tunisie.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "moyen",
+  "nb_joueurs": 30,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 68,
+  "texte": "Club Africain + Français",
+  "regle": "club=Club africain & nat=France",
+  "type": "combine",
+  "images": [
+   "images/criteres/club-club-africain.png",
+   "images/criteres/nationalite-france.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "difficile",
+  "nb_joueurs": 16,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 69,
+  "texte": "Espérance + Nigérian",
+  "regle": "club=Espérance sportive de Tunis & nat=Nigeria",
+  "type": "combine",
+  "images": [
+   "images/criteres/club-esperance-sportive-de-tunis.png",
+   "images/criteres/nationalite-nigeria.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "difficile",
+  "nb_joueurs": 13,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 70,
+  "texte": "Étoile du Sahel + Français",
+  "regle": "club=Étoile sportive du Sahel & nat=France",
+  "type": "combine",
+  "images": [
+   "images/criteres/club-etoile-sportive-du-sahel.png",
+   "images/criteres/nationalite-france.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "difficile",
+  "nb_joueurs": 12,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 71,
+  "texte": "Défenseur + Coupe arabe",
+  "regle": "poste=Défenseur & trophee=Coupe arabe des clubs",
+  "type": "combine",
+  "images": [
+   "images/criteres/poste-defenseur.png",
+   "images/criteres/trophee-coupe-arabe-des-clubs.png"
+  ],
+  "couleur": "#b7791f",
+  "difficulte": "difficile",
+  "nb_joueurs": 22,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 72,
+  "texte": "Milieu + Coupe de la Confédération",
+  "regle": "poste=Milieu & trophee=Coupe de la Confédération CAF",
+  "type": "combine",
+  "images": [
+   "images/criteres/poste-milieu.png",
+   "images/criteres/trophee-coupe-de-la-confederation-caf.png"
+  ],
+  "couleur": "#b7791f",
+  "difficulte": "difficile",
+  "nb_joueurs": 22,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 73,
+  "texte": "Milieu + Coupe arabe",
+  "regle": "poste=Milieu & trophee=Coupe arabe des clubs",
+  "type": "combine",
+  "images": [
+   "images/criteres/poste-milieu.png",
+   "images/criteres/trophee-coupe-arabe-des-clubs.png"
+  ],
+  "couleur": "#b7791f",
+  "difficulte": "difficile",
+  "nb_joueurs": 20,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 74,
+  "texte": "Défenseur + Ligue des champions CAF",
+  "regle": "poste=Défenseur & trophee=Ligue des champions CAF",
+  "type": "combine",
+  "images": [
+   "images/criteres/poste-defenseur.png",
+   "images/criteres/trophee-ligue-des-champions-caf.png"
+  ],
+  "couleur": "#b7791f",
+  "difficulte": "difficile",
+  "nb_joueurs": 19,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 75,
+  "texte": "Attaquant + Coupe de la Confédération",
+  "regle": "poste=Attaquant & trophee=Coupe de la Confédération CAF",
+  "type": "combine",
+  "images": [
+   "images/criteres/poste-attaquant.png",
+   "images/criteres/trophee-coupe-de-la-confederation-caf.png"
+  ],
+  "couleur": "#b7791f",
+  "difficulte": "difficile",
+  "nb_joueurs": 16,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 76,
+  "texte": "Attaquant + Ligue des champions CAF",
+  "regle": "poste=Attaquant & trophee=Ligue des champions CAF",
+  "type": "combine",
+  "images": [
+   "images/criteres/poste-attaquant.png",
+   "images/criteres/trophee-ligue-des-champions-caf.png"
+  ],
+  "couleur": "#b7791f",
+  "difficulte": "difficile",
+  "nb_joueurs": 16,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 77,
+  "texte": "Défenseur + Coupe des vainqueurs de coupe",
+  "regle": "poste=Défenseur & trophee=Coupe des vainqueurs de coupe CAF",
+  "type": "combine",
+  "images": [
+   "images/criteres/poste-defenseur.png",
+   "images/criteres/trophee-coupe-des-vainqueurs-de-coupe-caf.png"
+  ],
+  "couleur": "#b7791f",
+  "difficulte": "difficile",
+  "nb_joueurs": 16,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 78,
+  "texte": "Défenseur + Supercoupe CAF",
+  "regle": "poste=Défenseur & trophee=Supercoupe CAF",
+  "type": "combine",
+  "images": [
+   "images/criteres/poste-defenseur.png",
+   "images/criteres/trophee-supercoupe-caf.png"
+  ],
+  "couleur": "#b7791f",
+  "difficulte": "difficile",
+  "nb_joueurs": 15,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 79,
+  "texte": "Tunisien + Gardien",
+  "regle": "nat=Tunisie & poste=Gardien",
+  "type": "combine",
+  "images": [
+   "images/criteres/nationalite-tunisie.png",
+   "images/criteres/poste-gardien.png"
+  ],
+  "couleur": "#2b6cb0",
+  "difficulte": "moyen",
+  "nb_joueurs": 25,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 80,
+  "texte": "Nigérian + Attaquant",
+  "regle": "nat=Nigeria & poste=Attaquant",
+  "type": "combine",
+  "images": [
+   "images/criteres/nationalite-nigeria.png",
+   "images/criteres/poste-attaquant.png"
+  ],
+  "couleur": "#2b6cb0",
+  "difficulte": "difficile",
+  "nb_joueurs": 21,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 81,
+  "texte": "Français + Milieu",
+  "regle": "nat=France & poste=Milieu",
+  "type": "combine",
+  "images": [
+   "images/criteres/nationalite-france.png",
+   "images/criteres/poste-milieu.png"
+  ],
+  "couleur": "#2b6cb0",
+  "difficulte": "difficile",
+  "nb_joueurs": 18,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 82,
+  "texte": "Algérien + Milieu",
+  "regle": "nat=Algérie & poste=Milieu",
+  "type": "combine",
+  "images": [
+   "images/criteres/nationalite-algerie.png",
+   "images/criteres/poste-milieu.png"
+  ],
+  "couleur": "#2b6cb0",
+  "difficulte": "difficile",
+  "nb_joueurs": 12,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 83,
+  "texte": "Français + Attaquant",
+  "regle": "nat=France & poste=Attaquant",
+  "type": "combine",
+  "images": [
+   "images/criteres/nationalite-france.png",
+   "images/criteres/poste-attaquant.png"
+  ],
+  "couleur": "#2b6cb0",
+  "difficulte": "difficile",
+  "nb_joueurs": 12,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 84,
+  "texte": "Français + Défenseur",
+  "regle": "nat=France & poste=Défenseur",
+  "type": "combine",
+  "images": [
+   "images/criteres/nationalite-france.png",
+   "images/criteres/poste-defenseur.png"
+  ],
+  "couleur": "#2b6cb0",
+  "difficulte": "difficile",
+  "nb_joueurs": 12,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 85,
+  "texte": "Tunisien + Supercoupe de Tunisie",
+  "regle": "nat=Tunisie & trophee=Supercoupe de Tunisie",
+  "type": "combine",
+  "images": [
+   "images/criteres/nationalite-tunisie.png",
+   "images/criteres/trophee-supercoupe-de-tunisie.png"
+  ],
+  "couleur": "#2b6cb0",
+  "difficulte": "difficile",
+  "nb_joueurs": 23,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 86,
+  "texte": "Tunisien + Supercoupe CAF",
+  "regle": "nat=Tunisie & trophee=Supercoupe CAF",
+  "type": "combine",
+  "images": [
+   "images/criteres/nationalite-tunisie.png",
+   "images/criteres/trophee-supercoupe-caf.png"
+  ],
+  "couleur": "#2b6cb0",
+  "difficulte": "moyen",
+  "nb_joueurs": 31,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 87,
+  "texte": "Tunisien + Coupe des vainqueurs de coupe",
+  "regle": "nat=Tunisie & trophee=Coupe des vainqueurs de coupe CAF",
+  "type": "combine",
+  "images": [
+   "images/criteres/nationalite-tunisie.png",
+   "images/criteres/trophee-coupe-des-vainqueurs-de-coupe-caf.png"
+  ],
+  "couleur": "#2b6cb0",
+  "difficulte": "moyen",
+  "nb_joueurs": 35,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 88,
+  "texte": "Tunisien + Coupe de la Confédération",
+  "regle": "nat=Tunisie & trophee=Coupe de la Confédération CAF",
+  "type": "combine",
+  "images": [
+   "images/criteres/nationalite-tunisie.png",
+   "images/criteres/trophee-coupe-de-la-confederation-caf.png"
+  ],
+  "couleur": "#2b6cb0",
+  "difficulte": "moyen",
+  "nb_joueurs": 37,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 89,
+  "texte": "Espérance + Stade Tunisien",
+  "regle": "club=Espérance sportive de Tunis & club=Stade tunisien",
+  "type": "combine",
+  "images": [
+   "images/criteres/club-esperance-sportive-de-tunis.png",
+   "images/criteres/club-stade-tunisien.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "difficile",
+  "nb_joueurs": 20,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 90,
+  "texte": "Espérance + Étoile du Sahel",
+  "regle": "club=Espérance sportive de Tunis & club=Étoile sportive du Sahel",
+  "type": "combine",
+  "images": [
+   "images/criteres/club-esperance-sportive-de-tunis.png",
+   "images/criteres/club-etoile-sportive-du-sahel.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "difficile",
+  "nb_joueurs": 20,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 91,
+  "texte": "CS Sfaxien + Stade Tunisien",
+  "regle": "club=Club sportif sfaxien & club=Stade tunisien",
+  "type": "combine",
+  "images": [
+   "images/criteres/club-club-sportif-sfaxien.png",
+   "images/criteres/club-stade-tunisien.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "difficile",
+  "nb_joueurs": 19,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 92,
+  "texte": "Club Africain + Stade Tunisien",
+  "regle": "club=Club africain & club=Stade tunisien",
+  "type": "combine",
+  "images": [
+   "images/criteres/club-club-africain.png",
+   "images/criteres/club-stade-tunisien.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "difficile",
+  "nb_joueurs": 18,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 93,
+  "texte": "Espérance + CA Bizertin",
+  "regle": "club=Espérance sportive de Tunis & club=Club athlétique bizertin",
+  "type": "combine",
+  "images": [
+   "images/criteres/club-esperance-sportive-de-tunis.png",
+   "images/criteres/club-club-athletique-bizertin.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "difficile",
+  "nb_joueurs": 17,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 94,
+  "texte": "Espérance + Club Africain",
+  "regle": "club=Espérance sportive de Tunis & club=Club africain",
+  "type": "combine",
+  "images": [
+   "images/criteres/club-esperance-sportive-de-tunis.png",
+   "images/criteres/club-club-africain.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "difficile",
+  "nb_joueurs": 15,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 95,
+  "texte": "Espérance + Ligue des champions CAF",
+  "regle": "club=Espérance sportive de Tunis & trophee=Ligue des champions CAF",
+  "type": "combine",
+  "images": [
+   "images/criteres/club-esperance-sportive-de-tunis.png",
+   "images/criteres/trophee-ligue-des-champions-caf.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "moyen",
+  "nb_joueurs": 31,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 96,
+  "texte": "Étoile du Sahel + Supercoupe CAF",
+  "regle": "club=Étoile sportive du Sahel & trophee=Supercoupe CAF",
+  "type": "combine",
+  "images": [
+   "images/criteres/club-etoile-sportive-du-sahel.png",
+   "images/criteres/trophee-supercoupe-caf.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "moyen",
+  "nb_joueurs": 31,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 97,
+  "texte": "CA Bizertin + Championnat",
+  "regle": "club=Club athlétique bizertin & trophee=Championnat de Tunisie",
+  "type": "combine",
+  "images": [
+   "images/criteres/club-club-athletique-bizertin.png",
+   "images/criteres/trophee-championnat-de-tunisie.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "difficile",
+  "nb_joueurs": 17,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 98,
+  "texte": "Espérance + CS Sfaxien",
+  "regle": "club=Espérance sportive de Tunis & club=Club sportif sfaxien",
+  "type": "combine",
+  "images": [
+   "images/criteres/club-esperance-sportive-de-tunis.png",
+   "images/criteres/club-club-sportif-sfaxien.png"
+  ],
+  "couleur": "#1f7a4d",
+  "difficulte": "difficile",
+  "nb_joueurs": 15,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 99,
+  "texte": "Gardien + Championnat",
+  "regle": "poste=Gardien & trophee=Championnat de Tunisie",
+  "type": "combine",
+  "images": [
+   "images/criteres/poste-gardien.png",
+   "images/criteres/trophee-championnat-de-tunisie.png"
+  ],
+  "couleur": "#b7791f",
+  "difficulte": "difficile",
+  "nb_joueurs": 15,
+  "actif": true,
+  "poids": 1
+ },
+ {
+  "id": 100,
+  "texte": "Gardien + Coupe de Tunisie",
+  "regle": "poste=Gardien & trophee=Coupe de Tunisie",
+  "type": "combine",
+  "images": [
+   "images/criteres/poste-gardien.png",
+   "images/criteres/trophee-coupe-de-tunisie.png"
+  ],
+  "couleur": "#b7791f",
+  "difficulte": "difficile",
+  "nb_joueurs": 15,
+  "actif": true,
+  "poids": 1
+ }
+]

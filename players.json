@@ -1,0 +1,3428 @@
+[
+  {
+    "nom": "Zied Tlemçani",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant",
+    "trophees": [
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Ferjani Sassi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Club sportif sfaxien",
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu",
+    "trophees": [
+      "Coupe de la Confédération CAF",
+      "Coupe arabe des clubs",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Youssef Msakni",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Stade tunisien",
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu",
+    "trophees": [
+      "Championnat de Tunisie",
+      "Coupe de Tunisie",
+      "Ligue des champions CAF",
+      "Coupe arabe des clubs",
+      "Coupe nord-africaine des vainqueurs de coupe"
+    ]
+  },
+  {
+    "nom": "Yassine Meriah",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Étoile sportive de Métlaoui",
+      "Club sportif sfaxien",
+      "Espérance sportive de Tunis",
+      "Club africain"
+    ],
+    "poste": "Défenseur",
+    "trophees": [
+      "Championnat de Tunisie",
+      "Coupe de Tunisie",
+      "Supercoupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Garba Lawal",
+    "nationalites": [
+      "Nigeria"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Radhi Jaïdi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur",
+    "trophees": [
+      "Ligue des champions CAF",
+      "Coupe des vainqueurs de coupe CAF",
+      "Supercoupe CAF",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie",
+      "Supercoupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Antar Yahia",
+    "nationalites": [
+      "France",
+      "Algérie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur"
+  },
+  {
+    "nom": "Harrison Afful",
+    "nationalites": [
+      "Ghana"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur",
+    "trophees": [
+      "Ligue des champions CAF",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Fakhreddine Ben Youssef",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Club sportif sfaxien",
+      "Espérance sportive de Tunis",
+      "Union sportive monastirienne",
+      "Stade tunisien"
+    ],
+    "poste": "Milieu",
+    "trophees": [
+      "Coupe de la Confédération CAF",
+      "Coupe arabe des clubs",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Julius Aghahowa",
+    "nationalites": [
+      "Nigeria"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant",
+    "trophees": [
+      "Championnat de Tunisie"
+    ]
+  },
+  {
+    "nom": "Montassar Talbi",
+    "nationalites": [
+      "France",
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur",
+    "trophees": [
+      "Coupe arabe des clubs",
+      "Championnat de Tunisie"
+    ]
+  },
+  {
+    "nom": "Saber Khalifa",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis",
+      "Club sportif de Hammam Lif",
+      "Club africain"
+    ],
+    "poste": "Milieu",
+    "trophees": [
+      "Coupe arabe des clubs",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Boubacar Sanogo",
+    "nationalites": [
+      "Côte d'Ivoire"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant",
+    "trophees": [
+      "Championnat de Tunisie",
+      "Supercoupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Syam Ben Youssef",
+    "nationalites": [
+      "France",
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur",
+    "trophees": [
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Ali Abdi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Jeunesse sportive kairouanaise",
+      "Espérance sportive de Tunis",
+      "Stade tunisien",
+      "Club africain"
+    ],
+    "poste": "Défenseur",
+    "trophees": [
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Moussa Marega",
+    "nationalites": [
+      "Mali"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant",
+    "trophees": [
+      "Championnat de Tunisie"
+    ]
+  },
+  {
+    "nom": "Nabil Maâloul",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis",
+      "Club athlétique bizertin",
+      "Club africain"
+    ],
+    "poste": "Milieu",
+    "trophees": [
+      "Coupe arabe des clubs",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie",
+      "Supercoupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Ghailene Chaalali",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu",
+    "trophees": [
+      "Ligue des champions CAF",
+      "Championnat de Tunisie",
+      "Coupe arabe des clubs"
+    ]
+  },
+  {
+    "nom": "Jawhar Mnari",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Union sportive monastirienne",
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu",
+    "trophees": [
+      "Championnat de Tunisie"
+    ]
+  },
+  {
+    "nom": "Michael Eneramo",
+    "nationalites": [
+      "Nigeria"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant",
+    "trophees": [
+      "Coupe arabe des clubs",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie",
+      "Supercoupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Ahmed Akaichi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Club africain",
+      "Étoile sportive du Sahel",
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant",
+    "trophees": [
+      "Coupe de la Confédération CAF",
+      "Championnat de Tunisie"
+    ]
+  },
+  {
+    "nom": "Taha Yassine Khenissi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis",
+      "Club sportif sfaxien"
+    ],
+    "poste": "Attaquant",
+    "trophees": [
+      "Ligue des champions CAF",
+      "Coupe de la Confédération CAF",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Issam Jemâa",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant",
+    "trophees": [
+      "Championnat de Tunisie"
+    ]
+  },
+  {
+    "nom": "Magno Damasceno Santos da Cruz",
+    "nationalites": [
+      "Brésil"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Yaya Banana",
+    "nationalites": [
+      "Cameroun"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur",
+    "trophees": [
+      "Ligue des champions CAF",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Hamdi Kasraoui",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis",
+      "Club sportif sfaxien",
+      "Stade tunisien",
+      "Club athlétique bizertin"
+    ],
+    "poste": "Gardien",
+    "trophees": [
+      "Coupe de la Confédération CAF",
+      "Coupe arabe des clubs",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Tarak Dhiab",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu",
+    "trophees": [
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Jean-Jacques Tizié",
+    "nationalites": [
+      "Côte d'Ivoire"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Gardien",
+    "trophees": [
+      "Championnat de Tunisie",
+      "Coupe de Tunisie",
+      "Supercoupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Hicham Aboucherouane",
+    "nationalites": [
+      "Maroc"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant",
+    "trophees": [
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Hamdi Harbaoui",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant",
+    "trophees": [
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Moez Ben Cherifia",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Gardien",
+    "trophees": [
+      "Championnat de Tunisie",
+      "Ligue des champions CAF",
+      "Coupe de Tunisie",
+      "Coupe arabe des clubs",
+      "Supercoupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Skander Souayah",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Club sportif sfaxien",
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu",
+    "trophees": [
+      "Coupe arabe des clubs",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Ali Zitouni",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis",
+      "Club sportif de Hammam Lif"
+    ],
+    "poste": "Milieu",
+    "trophees": [
+      "Coupe des vainqueurs de coupe CAF",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie",
+      "Supercoupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Hamza Rafia",
+    "nationalites": [
+      "France",
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Khalil Chemmam",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur",
+    "trophees": [
+      "Ligue des champions CAF",
+      "Coupe arabe des clubs",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Khaled Badra",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Jeunesse sportive kairouanaise",
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur",
+    "trophees": [
+      "Coupe des vainqueurs de coupe CAF",
+      "Coupe arabe des clubs",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Dramane Traoré",
+    "nationalites": [
+      "Mali"
+    ],
+    "clubs": [
+      "Club africain",
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant",
+    "trophees": [
+      "Ligue des champions CAF",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Mejdi Traoui",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Étoile sportive du Sahel",
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu",
+    "trophees": [
+      "Ligue des champions CAF",
+      "Coupe de la Confédération CAF",
+      "Coupe des vainqueurs de coupe CAF",
+      "Supercoupe CAF",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Mohamed Ali Ben Romdhane",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu",
+    "trophees": [
+      "Ligue des champions CAF",
+      "Championnat de Tunisie",
+      "Supercoupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Chokri El Ouaer",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Gardien",
+    "trophees": [
+      "Ligue des champions CAF",
+      "Coupe des vainqueurs de coupe CAF",
+      "Supercoupe CAF",
+      "Coupe arabe des clubs",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie",
+      "Supercoupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Mohamed Amine Tougai",
+    "nationalites": [
+      "Algérie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur",
+    "trophees": [
+      "Championnat de Tunisie"
+    ]
+  },
+  {
+    "nom": "Sofiène Melliti",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis",
+      "Olympique de Béja",
+      "Club sportif de Hammam Lif"
+    ],
+    "poste": "Milieu",
+    "trophees": [
+      "Coupe des vainqueurs de coupe CAF",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie",
+      "Supercoupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "José Clayton",
+    "nationalites": [
+      "Brésil",
+      "Tunisie"
+    ],
+    "clubs": [
+      "Étoile sportive du Sahel",
+      "Espérance sportive de Tunis",
+      "Stade tunisien"
+    ],
+    "poste": "Défenseur",
+    "trophees": [
+      "Coupe des vainqueurs de coupe CAF",
+      "Supercoupe CAF",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Abdelaziz Ben Tifour",
+    "nationalites": [
+      "France",
+      "Algérie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis",
+      "Club sportif de Hammam Lif"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Oussama Darragi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis",
+      "Club africain"
+    ],
+    "poste": "Milieu",
+    "trophees": [
+      "Ligue des champions CAF",
+      "Coupe arabe des clubs",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Khaled Mouelhi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Club africain",
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu",
+    "trophees": [
+      "Ligue des champions CAF",
+      "Championnat de Tunisie"
+    ]
+  },
+  {
+    "nom": "Imed Ben Younes",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Étoile sportive du Sahel",
+      "Club sportif sfaxien",
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant",
+    "trophees": [
+      "Coupe des vainqueurs de coupe CAF",
+      "Supercoupe CAF",
+      "Coupe arabe des clubs",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Teslim Fatusi",
+    "nationalites": [
+      "Nigeria"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu",
+    "trophees": [
+      "Championnat de Tunisie"
+    ]
+  },
+  {
+    "nom": "Temime Lahzami",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Club sportif de Hammam Lif",
+      "Espérance sportive de Tunis",
+      "Club athlétique bizertin"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Hocine Ragued",
+    "nationalites": [
+      "France",
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Mohammad Abu Zrayq",
+    "nationalites": [
+      "Jordanie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Mohamed Amine Ben Hmida",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis",
+      "Olympique de Béja"
+    ],
+    "poste": "Défenseur",
+    "trophees": [
+      "Championnat de Tunisie"
+    ]
+  },
+  {
+    "nom": "Riadh Jelassi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Club africain",
+      "Étoile sportive du Sahel",
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant",
+    "trophees": [
+      "Coupe des vainqueurs de coupe CAF",
+      "Supercoupe CAF",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Chamseddine Dhaouadi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Club sportif de Hammam Lif",
+      "Étoile sportive du Sahel",
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur",
+    "trophees": [
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Hassen Gabsi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant",
+    "trophees": [
+      "Ligue des champions CAF",
+      "Coupe des vainqueurs de coupe CAF",
+      "Supercoupe CAF",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie",
+      "Supercoupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Mahatma Osemanu Otoo",
+    "nationalites": [
+      "Ghana"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant",
+    "trophees": [
+      "Championnat de Tunisie"
+    ]
+  },
+  {
+    "nom": "Chaker Zouaghi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Étoile sportive du Sahel",
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu",
+    "trophees": [
+      "Coupe des vainqueurs de coupe CAF"
+    ]
+  },
+  {
+    "nom": "Henri Bienvenu Ntsama",
+    "nationalites": [
+      "Cameroun"
+    ],
+    "clubs": [
+      "Club athlétique bizertin",
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant",
+    "trophees": [
+      "Coupe arabe des clubs",
+      "Championnat de Tunisie"
+    ]
+  },
+  {
+    "nom": "Sirajeddine Chihi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Club sportif de Hammam Lif",
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu",
+    "trophees": [
+      "Ligue des champions CAF",
+      "Coupe des vainqueurs de coupe CAF",
+      "Supercoupe CAF",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie",
+      "Supercoupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Obinna Nwaneri",
+    "nationalites": [
+      "Nigeria"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur",
+    "trophees": [
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Tarek Thabet",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur",
+    "trophees": [
+      "Ligue des champions CAF",
+      "Coupe des vainqueurs de coupe CAF",
+      "Supercoupe CAF",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie",
+      "Supercoupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Karim Aouadhi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Étoile sportive du Sahel",
+      "Stade tunisien",
+      "Club africain",
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu",
+    "trophees": [
+      "Championnat de Tunisie"
+    ]
+  },
+  {
+    "nom": "Amir Mkadmi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Étoile sportive du Sahel",
+      "Espérance sportive de Tunis",
+      "Club athlétique bizertin"
+    ],
+    "poste": "Défenseur",
+    "trophees": [
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Mourad Melki",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Olympique de Béja",
+      "Espérance sportive de Tunis",
+      "Avenir sportif de La Marsa"
+    ],
+    "poste": "Milieu",
+    "trophees": [
+      "Championnat de Tunisie",
+      "Coupe de Tunisie",
+      "Supercoupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Ibrahim Diaky",
+    "nationalites": [
+      "Émirats arabes unis",
+      "Côte d'Ivoire"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu",
+    "trophees": [
+      "Championnat de Tunisie"
+    ]
+  },
+  {
+    "nom": "Khaled Korbi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Stade tunisien",
+      "Espérance sportive de Tunis",
+      "Club africain"
+    ],
+    "poste": "Milieu",
+    "trophees": [
+      "Ligue des champions CAF",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Walid Hichri",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Club africain",
+      "Club athlétique bizertin",
+      "Espérance sportive de Tunis",
+      "Avenir sportif de La Marsa",
+      "Stade tunisien"
+    ],
+    "poste": "Défenseur",
+    "trophees": [
+      "Ligue des champions CAF",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Hédi Berrekhissa",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur",
+    "trophees": [
+      "Ligue des champions CAF",
+      "Supercoupe CAF",
+      "Coupe arabe des clubs",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie",
+      "Supercoupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Faysal Ben Ahmed",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu",
+    "trophees": [
+      "Coupe des vainqueurs de coupe CAF",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie",
+      "Supercoupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Mohamed Ali Yaakoubi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Jeunesse sportive kairouanaise",
+      "Club africain",
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur"
+  },
+  {
+    "nom": "Franck Kom",
+    "nationalites": [
+      "Cameroun"
+    ],
+    "clubs": [
+      "Étoile sportive du Sahel",
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu",
+    "trophees": [
+      "Coupe de Tunisie",
+      "Ligue des champions CAF",
+      "Championnat de Tunisie",
+      "Coupe arabe des clubs"
+    ]
+  },
+  {
+    "nom": "Wissem Abdi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Club sportif sfaxien",
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur",
+    "trophees": [
+      "Coupe arabe des clubs",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Mohamed El Badraoui",
+    "nationalites": [
+      "Maroc"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant",
+    "trophees": [
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Emmanuel Mathias",
+    "nationalites": [
+      "Nigeria"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur",
+    "trophees": [
+      "Coupe arabe des clubs",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Adem Rejaibi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Club athlétique bizertin",
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu",
+    "trophees": [
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Idrissa Coulibaly",
+    "nationalites": [
+      "Mali"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur",
+    "trophees": [
+      "Ligue des champions CAF",
+      "Championnat de Tunisie"
+    ]
+  },
+  {
+    "nom": "Kandia Traoré",
+    "nationalites": [
+      "France",
+      "Côte d'Ivoire"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis",
+      "Étoile sportive du Sahel"
+    ],
+    "poste": "Attaquant",
+    "trophees": [
+      "Championnat de Tunisie"
+    ]
+  },
+  {
+    "nom": "Mohamed Jdidi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis",
+      "Espérance sportive de Zarzis",
+      "Union sportive monastirienne",
+      "Étoile sportive du Sahel",
+      "Stade tunisien"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Souheil Ben Radhia",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Club athlétique bizertin",
+      "Espérance sportive de Tunis",
+      "Étoile sportive du Sahel"
+    ],
+    "poste": "Défenseur",
+    "trophees": [
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Amine Ltaïef",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis",
+      "Club sportif de Hammam Lif",
+      "Avenir sportif de La Marsa",
+      "Étoile sportive du Sahel"
+    ],
+    "poste": "Attaquant",
+    "trophees": [
+      "Coupe arabe des clubs",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Mouine Chaabani",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis",
+      "Club sportif de Hammam Lif"
+    ],
+    "poste": "Défenseur",
+    "trophees": [
+      "Coupe des vainqueurs de coupe CAF",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie",
+      "Supercoupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Dennis Lota",
+    "nationalites": [
+      "Zambie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant",
+    "trophees": [
+      "Championnat de Tunisie"
+    ]
+  },
+  {
+    "nom": "Rami Jridi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis",
+      "Espérance sportive de Zarzis",
+      "Stade tunisien",
+      "Club sportif sfaxien"
+    ],
+    "poste": "Gardien",
+    "trophees": [
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Mootez Zaddem",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Étoile sportive du Sahel",
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Marcos dos Santos",
+    "nationalites": [
+      "Brésil"
+    ],
+    "clubs": [
+      "Club athlétique bizertin",
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant",
+    "trophees": [
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Kamel Zaiem",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis",
+      "Club sportif sfaxien",
+      "Club athlétique bizertin"
+    ],
+    "poste": "Milieu",
+    "trophees": [
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Wissam El Bekri",
+    "nationalites": [
+      "France",
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis",
+      "Club sportif de Hammam Lif"
+    ],
+    "poste": "Défenseur",
+    "trophees": [
+      "Coupe arabe des clubs",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Mohamed Ali Mahjoubi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Avenir sportif de La Marsa",
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur",
+    "trophees": [
+      "Ligue des champions CAF",
+      "Supercoupe CAF",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie",
+      "Supercoupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Sabir Bougrine",
+    "nationalites": [
+      "Belgique",
+      "Maroc"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Jean David Beauguel",
+    "nationalites": [
+      "France"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Ganiyu Bolaji Oseni",
+    "nationalites": [
+      "Nigeria"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant",
+    "trophees": [
+      "Ligue des champions CAF",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Saad Bguir",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu",
+    "trophees": [
+      "Ligue des champions CAF",
+      "Coupe arabe des clubs",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie",
+      "Supercoupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Abderrahmane Meziane",
+    "nationalites": [
+      "Algérie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Sameh Derbali",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis",
+      "Olympique de Béja"
+    ],
+    "poste": "Défenseur",
+    "trophees": [
+      "Coupe arabe des clubs",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Mohamed Larbi Arouri",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis",
+      "Avenir sportif de La Marsa",
+      "Étoile sportive du Sahel"
+    ],
+    "poste": "Défenseur",
+    "trophees": [
+      "Coupe des vainqueurs de coupe CAF"
+    ]
+  },
+  {
+    "nom": "Abdelmalek Cherrad",
+    "nationalites": [
+      "Algérie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant",
+    "trophees": [
+      "Championnat de Tunisie"
+    ]
+  },
+  {
+    "nom": "Kenneth Malitoli",
+    "nationalites": [
+      "Zambie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant",
+    "trophees": [
+      "Ligue des champions CAF",
+      "Supercoupe CAF",
+      "Coupe arabe des clubs",
+      "Championnat de Tunisie",
+      "Supercoupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Iheb Mbarki",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Club athlétique bizertin",
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur",
+    "trophees": [
+      "Ligue des champions CAF",
+      "Coupe arabe des clubs",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie",
+      "Supercoupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Carlos Eduardo Ferrari",
+    "nationalites": [
+      "Brésil"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant",
+    "trophees": [
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Abdelkader Bedrane",
+    "nationalites": [
+      "Algérie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur",
+    "trophees": [
+      "Championnat de Tunisie"
+    ]
+  },
+  {
+    "nom": "Izu Azuka",
+    "nationalites": [
+      "Nigeria"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis",
+      "Club sportif de Hammam Lif"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Khaled Ben Yahia",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur",
+    "trophees": [
+      "Coupe arabe des clubs",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie",
+      "Supercoupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Taoufik Hicheri",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur",
+    "trophees": [
+      "Coupe des vainqueurs de coupe CAF",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Thierno Youm",
+    "nationalites": [
+      "Sénégal"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant",
+    "trophees": [
+      "Coupe arabe des clubs",
+      "Championnat de Tunisie"
+    ]
+  },
+  {
+    "nom": "William Togui",
+    "nationalites": [
+      "Côte d'Ivoire"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant",
+    "trophees": [
+      "Championnat de Tunisie",
+      "Supercoupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Lelo Mbele",
+    "nationalites": [
+      "République démocratique du Congo"
+    ],
+    "clubs": [
+      "Club sportif sfaxien",
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant",
+    "trophees": [
+      "Coupe de la Confédération CAF",
+      "Coupe arabe des clubs",
+      "Championnat de Tunisie"
+    ]
+  },
+  {
+    "nom": "Emmanuel Clottey",
+    "nationalites": [
+      "Ghana"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant",
+    "trophees": [
+      "Championnat de Tunisie"
+    ]
+  },
+  {
+    "nom": "Lamjed Chehoudi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Club athlétique bizertin",
+      "Étoile sportive du Sahel",
+      "Espérance sportive de Tunis",
+      "Stade tunisien"
+    ],
+    "poste": "Milieu",
+    "trophees": [
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Joseph Yannick N'Djeng",
+    "nationalites": [
+      "Cameroun"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant",
+    "trophees": [
+      "Ligue des champions CAF",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Frank Seator",
+    "nationalites": [
+      "Liberia"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant",
+    "trophees": [
+      "Championnat de Tunisie"
+    ]
+  },
+  {
+    "nom": "Idriss Mhirsi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant",
+    "trophees": [
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Khaled Ayari",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant",
+    "trophees": [
+      "Ligue des champions CAF",
+      "Coupe arabe des clubs",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Ady",
+    "nationalites": [
+      "Brésil"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu",
+    "trophees": [
+      "Championnat de Tunisie",
+      "Supercoupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Walid Azaiez",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Club sportif de Hammam Lif",
+      "Espérance sportive de Tunis",
+      "Club africain"
+    ],
+    "poste": "Défenseur",
+    "trophees": [
+      "Coupe des vainqueurs de coupe CAF",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie",
+      "Supercoupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Zied Bhairi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis",
+      "Club athlétique bizertin",
+      "Union sportive monastirienne"
+    ],
+    "poste": "Défenseur",
+    "trophees": [
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Oussou Konan",
+    "nationalites": [
+      "Côte d'Ivoire"
+    ],
+    "clubs": [
+      "Stade tunisien",
+      "Espérance sportive de Tunis",
+      "Avenir sportif de La Marsa"
+    ],
+    "poste": "Attaquant",
+    "trophees": [
+      "Coupe arabe des clubs",
+      "Championnat de Tunisie"
+    ]
+  },
+  {
+    "nom": "Abdelhamid Hergal",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Stade tunisien",
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant",
+    "trophees": [
+      "Coupe arabe des clubs",
+      "Championnat de Tunisie"
+    ]
+  },
+  {
+    "nom": "Ali Machani",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Club athlétique bizertin",
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur",
+    "trophees": [
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Kassoum Ouédraogo",
+    "nationalites": [
+      "Burkina Faso"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Franck Oliver Ongfiang",
+    "nationalites": [
+      "Cameroun"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu",
+    "trophees": [
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Slama Kasdaoui",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis",
+      "Stade tunisien",
+      "Jeunesse sportive kairouanaise",
+      "Club sportif sfaxien",
+      "Club africain"
+    ],
+    "poste": "Attaquant",
+    "trophees": [
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Iheb Msakni",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Étoile sportive du Sahel",
+      "Stade tunisien",
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu",
+    "trophees": [
+      "Championnat de Tunisie"
+    ]
+  },
+  {
+    "nom": "Bechir Sahbani",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis",
+      "Club athlétique bizertin"
+    ],
+    "poste": "Défenseur",
+    "trophees": [
+      "Ligue des champions CAF",
+      "Coupe des vainqueurs de coupe CAF",
+      "Supercoupe CAF",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie",
+      "Supercoupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Edith Agoye",
+    "nationalites": [
+      "Nigeria"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu",
+    "trophees": [
+      "Championnat de Tunisie"
+    ]
+  },
+  {
+    "nom": "Wajdi Bouazzi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Club sportif sfaxien",
+      "Stade tunisien",
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu",
+    "trophees": [
+      "Ligue des champions CAF",
+      "Coupe arabe des clubs",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Bechir Mogaadi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Étoile sportive du Sahel",
+      "Espérance sportive de Tunis",
+      "Espoir sportif de Hammam Sousse"
+    ],
+    "poste": "Milieu",
+    "trophees": [
+      "Championnat de Tunisie"
+    ]
+  },
+  {
+    "nom": "Fousseny Coulibaly",
+    "nationalites": [
+      "Côte d'Ivoire"
+    ],
+    "clubs": [
+      "Union sportive monastirienne",
+      "Espérance sportive de Tunis",
+      "Stade tunisien"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Marouane Bokri",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Abdelkader Ben Hassen",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Haythem Jouini",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Karim Ghazi",
+    "nationalites": [
+      "Algérie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Ilyes Chetti",
+    "nationalites": [
+      "Algérie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur",
+    "trophees": [
+      "Championnat de Tunisie"
+    ]
+  },
+  {
+    "nom": "Makram Daboub",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis",
+      "Espérance sportive de Zarzis"
+    ],
+    "poste": "Gardien",
+    "trophees": [
+      "Coupe arabe des clubs",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Maher Zdiri",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis",
+      "Club africain",
+      "Olympique de Béja"
+    ],
+    "poste": "Milieu",
+    "trophees": [
+      "Ligue des champions CAF",
+      "Coupe arabe des clubs",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Hamza Jelassi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Olympique de Béja",
+      "Club athlétique bizertin",
+      "Club sportif sfaxien",
+      "Union sportive monastirienne",
+      "Étoile sportive du Sahel",
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur",
+    "trophees": [
+      "Championnat de Tunisie",
+      "Coupe de Tunisie",
+      "Supercoupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Rachid Turki",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": null
+  },
+  {
+    "nom": "Larbi Jabeur",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis",
+      "Club athlétique bizertin"
+    ],
+    "poste": "Défenseur",
+    "trophees": [
+      "Coupe arabe des clubs",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Cheikh Seck",
+    "nationalites": [
+      "Sénégal"
+    ],
+    "clubs": [
+      "Stade tunisien",
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Gardien",
+    "trophees": [
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Naceur Bedoui",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Avenir sportif de La Marsa",
+      "Espérance sportive de Tunis",
+      "Club sportif sfaxien"
+    ],
+    "poste": "Gardien",
+    "trophees": [
+      "Coupe arabe des clubs",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie",
+      "Supercoupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Noureddine Diwa",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Stade tunisien",
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Aminou Bouba",
+    "nationalites": [
+      "Cameroun"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur"
+  },
+  {
+    "nom": "Rached Meddeb",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Janvier Besala Bokungu",
+    "nationalites": [
+      "République démocratique du Congo"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur",
+    "trophees": [
+      "Coupe arabe des clubs",
+      "Championnat de Tunisie"
+    ]
+  },
+  {
+    "nom": "Guy Roger Toindouba",
+    "nationalites": [
+      "Cameroun"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu",
+    "trophees": [
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Emem Eduok",
+    "nationalites": [
+      "Nigeria"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu",
+    "trophees": [
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Bernard Bulbwa",
+    "nationalites": [
+      "Nigeria"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant",
+    "trophees": [
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Abdoulaye Sissoko",
+    "nationalites": [
+      "Mali"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu",
+    "trophees": [
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Anayo Iwuala",
+    "nationalites": [
+      "Nigeria"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Aymen Ben Amor",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Club sportif sfaxien",
+      "Espérance sportive de Tunis",
+      "Union sportive monastirienne",
+      "Étoile olympique de Sidi Bouzid"
+    ],
+    "poste": "Défenseur",
+    "trophees": [
+      "Ligue des champions CAF",
+      "Coupe de la Confédération CAF",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Bouabdellah Daoud",
+    "nationalites": [
+      "Algérie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Edorisi Master Ekhosuehi",
+    "nationalites": [
+      "Nigeria"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis",
+      "Club sportif de Hammam Lif"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Ali Jemal",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis",
+      "Stade tunisien",
+      "Étoile sportive du Sahel"
+    ],
+    "poste": "Gardien",
+    "trophees": [
+      "Ligue des champions CAF",
+      "Coupe arabe des clubs",
+      "Championnat de Tunisie",
+      "Supercoupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Anice Badri",
+    "nationalites": [
+      "France",
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant",
+    "trophees": [
+      "Ligue des champions CAF",
+      "Coupe arabe des clubs",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie",
+      "Supercoupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Youcef Belaïli",
+    "nationalites": [
+      "Algérie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant",
+    "trophees": [
+      "Ligue des champions CAF",
+      "Championnat de Tunisie",
+      "Coupe de Tunisie",
+      "Supercoupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Hamdou Elhouni",
+    "nationalites": [
+      "Libye"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant",
+    "trophees": [
+      "Ligue des champions CAF",
+      "Championnat de Tunisie",
+      "Supercoupe de Tunisie"
+    ]
+  },
+  {
+    "nom": "Orlando",
+    "nationalites": [
+      "Angola"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Gardien"
+  },
+  {
+    "nom": "Valéry Ondo",
+    "nationalites": [],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Vanyo Shishkov",
+    "nationalites": [
+      "Bulgarie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Abdeljabar Machouche",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Abdelmajid Tlemçani",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Abderrahmane Ben Ezzedine",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Abderraouf Ratouli",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Gardien"
+  },
+  {
+    "nom": "Abderrazak Kilani",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": null
+  },
+  {
+    "nom": "Abdramane Konaté",
+    "nationalites": [
+      "Côte d'Ivoire"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": null
+  },
+  {
+    "nom": "Achref Jabri",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Adel Bettaïeb",
+    "nationalites": [
+      "Maroc",
+      "Tunisie",
+      "France"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Afif Jebali",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur"
+  },
+  {
+    "nom": "Ahmed Ben Yahia",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Ahmed Hammami",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur"
+  },
+  {
+    "nom": "Ahmed Sassi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Ali Ben Néji",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Ali Larbi Hannachi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Ameur Derbal",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur"
+  },
+  {
+    "nom": "Arbi Mejri",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Gardien"
+  },
+  {
+    "nom": "Arbi Sadok",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": null
+  },
+  {
+    "nom": "Ayadi Hamrouni",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Aymen Bouchhioua",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Belhassen Aloui",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Club africain",
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Bilel Ben Brahim",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur"
+  },
+  {
+    "nom": "Bilel Mejri",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Bilel Yaken",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur"
+  },
+  {
+    "nom": "Billel Bensaha",
+    "nationalites": [
+      "Algérie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Borhene Ghannem",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Chaker Rguiî",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Chakib Lachkham",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Chedly Laaouini",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": null
+  },
+  {
+    "nom": "Damien Udeh",
+    "nationalites": [
+      "Nigeria"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Daouda Camara",
+    "nationalites": [
+      "Guinée"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Didier Lebri",
+    "nationalites": [
+      "Côte d'Ivoire"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Edgar Gnoleba Loué",
+    "nationalites": [
+      "Côte d'Ivoire"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Elyès Jlassi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Emeka Emerun",
+    "nationalites": [
+      "Nigeria"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Ernest Thierry Anang",
+    "nationalites": [
+      "Cameroun"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Gabriel Agu",
+    "nationalites": [
+      "Nigeria"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "George Timiș",
+    "nationalites": [
+      "Roumanie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Gheorghe Biță",
+    "nationalites": [],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur"
+  },
+  {
+    "nom": "Gibby Mbasela",
+    "nationalites": [
+      "Zambie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Habib Draoua",
+    "nationalites": [
+      "Algérie",
+      "France"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Haithem Abid",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Hakim Nouira",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur"
+  },
+  {
+    "nom": "Hamza Baghouli",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Hamza Ben Abda",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur"
+  },
+  {
+    "nom": "Hamza Hadda",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Hamza Tlili",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur"
+  },
+  {
+    "nom": "Hamza Zakkar",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur"
+  },
+  {
+    "nom": "Hassen Harbaoui",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Hatem Bejaoui",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur"
+  },
+  {
+    "nom": "Ichaka Diarra",
+    "nationalites": [
+      "Mali"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur"
+  },
+  {
+    "nom": "Jean-Jules Bapidi Fils",
+    "nationalites": [
+      "Cameroun"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Jean-Marc Benie",
+    "nationalites": [
+      "Côte d'Ivoire"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Jerry Adriano",
+    "nationalites": [
+      "Cap-Vert"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Jose Eduardo Mendez",
+    "nationalites": [
+      "Brésil"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Juma Saeed",
+    "nationalites": [
+      "Côte d'Ivoire"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Karim Touati",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur"
+  },
+  {
+    "nom": "Khaled Gharsellaoui",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Khalil Guenichi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Lotfi Belhaj",
+    "nationalites": [
+      "France"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": null
+  },
+  {
+    "nom": "Lotfi Laâroussi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Maher Ben Sghaïer",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Maher Magri",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Makaya Nsilulu",
+    "nationalites": [
+      "République démocratique du Congo"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Marouene Guezmir",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Mohamed Ali Ben Hammouda",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Mohamed Ali Mhadhbi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Mohamed Ali Slama",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Mohamed Amine Meskini",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Mohamed Amine Nefzi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Mohamed Bachtobji",
+    "nationalites": [
+      "Tunisie",
+      "France"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur"
+  },
+  {
+    "nom": "Mohamed Ben Mansour",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur"
+  },
+  {
+    "nom": "Mohamed Hosni",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": null
+  },
+  {
+    "nom": "Mohamed Zouabi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Gardien"
+  },
+  {
+    "nom": "Moncef Klibi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": null
+  },
+  {
+    "nom": "Moncef Zouhir",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": null
+  },
+  {
+    "nom": "Mourad Chebbi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Naceur Chouchane",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Gardien"
+  },
+  {
+    "nom": "Naoufel Youssefi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Nidhal Laifi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur"
+  },
+  {
+    "nom": "Oumar Sané",
+    "nationalites": [
+      "Sénégal"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Oussama Boughanmi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Raed Fedaa",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Ramzi Ben Younès",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur"
+  },
+  {
+    "nom": "Riadh El Fahem",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Rodrigo Rodrigues",
+    "nationalites": [
+      "Brésil"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Saafi Boulbaba",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur"
+  },
+  {
+    "nom": "Safouane Ben Salem",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Saifallah Mahjoubi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur"
+  },
+  {
+    "nom": "Salah Mzali",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur"
+  },
+  {
+    "nom": "Sami Hlel",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Gardien"
+  },
+  {
+    "nom": "Sami Laaroussi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Seifallah Hosni",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur"
+  },
+  {
+    "nom": "Skander Cheikh",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Slaheddine Guiza",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": null
+  },
+  {
+    "nom": "Stephen Owusu",
+    "nationalites": [
+      "Ghana"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Tarak Achour",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur"
+  },
+  {
+    "nom": "Thierry Makon",
+    "nationalites": [
+      "Cameroun"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Timité Sekou",
+    "nationalites": [
+      "Côte d'Ivoire"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Valantine Nwabili",
+    "nationalites": [
+      "Nigeria"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur"
+  },
+  {
+    "nom": "Walid Tayeb",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Wassim Naghmouchi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Wassim Naouara",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Gardien"
+  },
+  {
+    "nom": "Wissem Naouali",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Gardien"
+  },
+  {
+    "nom": "Youssef Mosraty",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Zied Berrima",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  },
+  {
+    "nom": "Zied Derbali",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Défenseur"
+  },
+  {
+    "nom": "Zied Ounalli",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Zine el-Abidine Souissi",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Milieu"
+  },
+  {
+    "nom": "Zoubeir Boughnia",
+    "nationalites": [
+      "Tunisie"
+    ],
+    "clubs": [
+      "Espérance sportive de Tunis"
+    ],
+    "poste": "Attaquant"
+  }
+]
