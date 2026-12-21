@@ -3544,49 +3544,32 @@
       ]
     },
     {
-      "id": "player90",
-      "name": "Ahmed Hammami",
-      "status": "active",
-      "career": [
-        {
-          "club": "US Tataouine",
-          "start": "2022",
-          "end": "2023"
-        },
-        {
-          "club": "Abu Salim",
-          "start": "2022",
-          "end": "2023"
-        },
-        {
-          "club": "Club Africain",
-          "start": "2023",
-          "end": "2024"
-        },
-        {
-          "club": "(Loan) Al-Madina Tripoli",
-          "start": "2024",
-          "end": "2024"
-        },
-        {
-          "club": "Al-Watan",
-          "start": "2024",
-          "end": "present"
-        }
-      ]
+  "id": "player90",
+  "name": "Ahmed Hammami",
+  "status": "retired",
+  "career": [
+    {
+      "club": "Club Africain",
+      "start": "1958",
+      "end": "1962"
     },
     {
-      "id": "player91",
-      "name": "Ali Ben Néji",
-      "status": "retired",
-      "career": [
-        {
-          "club": "Espérance de Tunis",
-          "start": "1982",
-          "end": "1996"
-        }
-      ]
+      "club": "Espérance de Tunis",
+      "start": "1962",
+      "end": "1966"
     },
+    {
+      "club": "Sportfreunde Siegen",
+      "start": "1966",
+      "end": "1969"
+    },
+    {
+      "club": "Espérance de Tunis",
+      "start": "1969",
+      "end": "1972"
+    }
+  ]
+},
     {
       "id": "player92",
       "name": "Ameur Derbal",
@@ -3672,42 +3655,47 @@
       ]
     },
     {
-      "id": "player94",
-      "name": "Bilel Mejri",
-      "status": "active",
-      "career": [
-        {
-          "club": "Étoile du Sahel",
-          "start": "2019",
-          "end": "2020"
-        },
-        {
-          "club": "Stade Tunisien",
-          "start": "2020",
-          "end": "2021"
-        },
-        {
-          "club": "Olympique Béja",
-          "start": "2022",
-          "end": "2022"
-        },
-        {
-          "club": "Stade Tunisien",
-          "start": "2022",
-          "end": "2025"
-        },
-        {
-          "club": "Al-Akhdar SC",
-          "start": "2025",
-          "end": "2026"
-        },
-        {
-          "club": "CA Bizertin",
-          "start": "2026",
-          "end": "present"
-        }
-      ]
+  "id": "player94",
+  "name": "Bilel Mejri",
+  "status": "active",
+  "career": [
+    {
+      "club": "Espérance de Tunis",
+      "start": "2016",
+      "end": "2019"
     },
+    {
+      "club": "Étoile du Sahel",
+      "start": "2019",
+      "end": "2020"
+    },
+    {
+      "club": "Stade Tunisien",
+      "start": "2020",
+      "end": "2021"
+    },
+    {
+      "club": "Olympique Béja",
+      "start": "2022",
+      "end": "2022"
+    },
+    {
+      "club": "Stade Tunisien",
+      "start": "2022",
+      "end": "2025"
+    },
+    {
+      "club": "Al-Akhdar SC",
+      "start": "2025",
+      "end": "2026"
+    },
+    {
+      "club": "CA Bizertin",
+      "start": "2026",
+      "end": "present"
+    }
+  ]
+},
     {
       "id": "player95",
       "name": "Billel Bensaha",
@@ -4143,87 +4131,102 @@
       ]
     },
     {
-      "id": "player107",
-      "name": "Oussama Boughanmi",
-      "status": "retired",
-      "career": [
-        {
-          "club": "Ittihad Alexandria",
-          "start": "2014",
-          "end": "2015"
-        },
-        {
-          "club": "Stade Tunisien",
-          "start": "2015",
-          "end": "2016"
-        },
-        {
-          "club": "Al-Ahli Manama",
-          "start": "2016",
-          "end": "2017"
-        },
-        {
-          "club": "Al-Riffa",
-          "start": "2017",
-          "end": "2018"
-        },
-        {
-          "club": "Al-Ahli Tripoli",
-          "start": "2019",
-          "end": "2019"
-        },
-        {
-          "club": "ES Métlaoui",
-          "start": "2020",
-          "end": "2020"
-        },
-        {
-          "club": "Hajer",
-          "start": "2020",
-          "end": "2021"
-        },
-        {
-          "club": "CS Chebba",
-          "start": "2021",
-          "end": "2021"
-        },
-        {
-          "club": "Najran",
-          "start": "2021",
-          "end": "2022"
-        },
-        {
-          "club": "CS Saint-Laurent",
-          "start": "2023",
-          "end": "2023"
-        },
-        {
-          "club": "Mudhar",
-          "start": "2023",
-          "end": "2024"
-        },
-        {
-          "club": "Al-Entesar",
-          "start": "2024",
-          "end": "2024"
-        },
-        {
-          "club": "CS Saint-Laurent",
-          "start": "2024",
-          "end": "2025"
-        },
-        {
-          "club": "Lakeshore SC",
-          "start": "2025",
-          "end": "2025"
-        },
-        {
-          "club": "FC Supra du Québec",
-          "start": "2026",
-          "end": "2026"
-        }
-      ]
+  "id": "player107",
+  "name": "Oussama Boughanmi",
+  "status": "retired",
+  "career": [
+    {
+      "club": "Espérance de Tunis",
+      "start": "2009",
+      "end": "2013"
     },
+    {
+      "club": "Étoile du Sahel",
+      "start": "2013",
+      "end": "2013"
+    },
+    {
+      "club": "Al-Madina",
+      "start": "2013",
+      "end": "2014"
+    },
+    {
+      "club": "Al Ittihad Alexandria",
+      "start": "2014",
+      "end": "2015"
+    },
+    {
+      "club": "Stade Tunisien",
+      "start": "2015",
+      "end": "2016"
+    },
+    {
+      "club": "Al-Ahli Manama",
+      "start": "2016",
+      "end": "2017"
+    },
+    {
+      "club": "Al-Riffa",
+      "start": "2017",
+      "end": "2018"
+    },
+    {
+      "club": "Al-Ahli Tripoli",
+      "start": "2019",
+      "end": "2019"
+    },
+    {
+      "club": "ES Métlaoui",
+      "start": "2020",
+      "end": "2020"
+    },
+    {
+      "club": "Hajer",
+      "start": "2020",
+      "end": "2021"
+    },
+    {
+      "club": "CS Chebba",
+      "start": "2021",
+      "end": "2021"
+    },
+    {
+      "club": "Najran",
+      "start": "2021",
+      "end": "2022"
+    },
+    {
+      "club": "CS Saint-Laurent",
+      "start": "2023",
+      "end": "2023"
+    },
+    {
+      "club": "Mudhar",
+      "start": "2023",
+      "end": "2024"
+    },
+    {
+      "club": "Al-Entesar",
+      "start": "2024",
+      "end": "2024"
+    },
+    {
+      "club": "CS Saint-Laurent",
+      "start": "2024",
+      "end": "2025"
+    },
+    {
+      "club": "Lakeshore SC",
+      "start": "2025",
+      "end": "2025"
+    },
+    {
+      "club": "FC Supra du Québec",
+      "start": "2026",
+      "end": "2026"
+    }
+  ]
+},
     {
       "id": "player108",
       "name": "Raed Fedaa",
