@@ -1,0 +1,14 @@
+{
+  "rules": {
+    "wordleRooms": {
+      "$code": {
+        ".read": "auth != null",
+        ".write": "auth != null && (!data.exists() || data.child('host').val() === auth.uid)",
+        "players": { "$uid": { ".write": "auth != null && auth.uid === $uid" } },
+        "results": { "$uid": { ".write": "auth != null && auth.uid === $uid" } },
+        "seed": { ".write": "data.parent().child('players').child(auth.uid).exists() && !data.parent().child('players').child(data.parent().child('host').val()).exists()" },
+        "startedAt": { ".write": "data.parent().child('players').child(auth.uid).exists() && !data.parent().child('players').child(data.parent().child('host').val()).exists()" }
+      }
+    }
+  }
+}
