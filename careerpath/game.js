@@ -62,20 +62,84 @@ window.Game = {
     input.required = true;
     input.setAttribute("aria-label", "Footballer's name");
 
-    // Suggestions are loaded from players.json, so adding players there
-    // automatically updates the autocomplete list in every game mode.
-    const suggestions = el("datalist");
+    // Themed autocomplete, fed by players.json (so new players show up in every mode).
+    // Nothing is shown while the field is empty; once the player types, only the first 5 matches appear.
+    const MAX_SUGGESTIONS = 5;
+    const fold = (text) => String(text).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLocaleLowerCase().replace(/\s+/g, " ").trim();
+    const names = players.map((entry) => ({ name: entry.name, key: fold(entry.name) }));
+    const field = el("div", "career-autocomplete");
+    const suggestions = el("div", "career-suggestions");
     suggestions.id = "career-player-suggestions";
-    players.forEach((entry) => {
-      const option = el("option");
-      option.value = entry.name;
-      suggestions.append(option);
+    suggestions.hidden = true;
+    suggestions.setAttribute("role", "listbox");
+    input.setAttribute("role", "combobox");
+    input.setAttribute("aria-autocomplete", "list");
+    input.setAttribute("aria-controls", suggestions.id);
+    input.setAttribute("aria-expanded", "false");
+    field.append(input, suggestions);
+    let matches = [];
+    let active = -1;
+
+    function closeSuggestions() {
+      suggestions.hidden = true;
+      active = -1;
+      input.setAttribute("aria-expanded", "false");
+    }
+
+    function setActive(index) {
+      active = index;
+      suggestions.querySelectorAll(".career-suggestion").forEach((button, i) => {
+        button.classList.toggle("is-active", i === index);
+        button.setAttribute("aria-selected", i === index ? "true" : "false");
+        if (i === index) button.scrollIntoView({ block: "nearest" });
+      });
+    }
+
+    function pickSuggestion(name) {
+      input.value = name;
+      closeSuggestions();
+      input.focus();
+    }
+
+    function refreshSuggestions() {
+      const query = fold(input.value);
+      if (!query || over) { closeSuggestions(); return; }
+      const found = names
+        .filter((entry) => entry.key.includes(query))
+        .sort((a, b) => (b.key.startsWith(query) - a.key.startsWith(query)) || a.name.localeCompare(b.name));
+      matches = found.slice(0, MAX_SUGGESTIONS);
+      suggestions.textContent = "";
+      if (!matches.length) suggestions.append(el("p", "career-suggestions__empty", "No player matches."));
+      matches.forEach((match) => {
+        const button = el("button", "career-suggestion", match.name);
+        button.type = "button";
+        button.setAttribute("role", "option");
+        button.addEventListener("mousedown", (event) => event.preventDefault()); // keep the focus in the field
+        button.addEventListener("click", () => pickSuggestion(match.name));
+        suggestions.append(button);
+      });
+      if (found.length > MAX_SUGGESTIONS) {
+        suggestions.append(el("p", "career-suggestions__meta", "Showing " + MAX_SUGGESTIONS + " of " + found.length + " players. Keep typing to narrow it down."));
+      }
+      active = -1;
+      suggestions.hidden = false;
+      input.setAttribute("aria-expanded", "true");
+    }
+
+    input.addEventListener("input", refreshSuggestions);
+    input.addEventListener("focus", refreshSuggestions);
+    input.addEventListener("blur", () => setTimeout(closeSuggestions, 150));
+    input.addEventListener("keydown", (event) => {
+      if (suggestions.hidden || !matches.length) return;
+      if (event.key === "ArrowDown") { event.preventDefault(); setActive((active + 1) % matches.length); }
+      else if (event.key === "ArrowUp") { event.preventDefault(); setActive((active - 1 + matches.length) % matches.length); }
+      else if (event.key === "Enter" && active >= 0) { event.preventDefault(); pickSuggestion(matches[active].name); }
+      else if (event.key === "Escape") closeSuggestions();
     });
-    input.setAttribute("list", suggestions.id);
 
     const submit = el("button", "btn btn--red", "GUESS PLAYER");
     submit.type = "submit";
-    form.append(input, suggestions, submit);
+    form.append(field, submit);
 
     const actions = el("div", "career-actions");
     const skip = el("button", "btn btn--ghost", "SKIP CLUB  →");
@@ -119,6 +183,7 @@ window.Game = {
       if (over) return;
       over = true;
       input.disabled = submit.disabled = skip.disabled = giveUp.disabled = true;
+      closeSuggestions();
       if (solved) {
         const hiddenCount = career.length - revealed;
         points += 50 + hiddenCount * 10;
@@ -185,6 +250,7 @@ window.Game = {
       const value = input.value.trim();
       if (!value || over) return;
       input.value = "";
+      closeSuggestions();
       dispatch({ type: "guess", value });
     });
     skip.addEventListener("click", () => dispatch({ type: "skip" }));
