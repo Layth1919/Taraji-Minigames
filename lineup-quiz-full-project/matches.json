@@ -1,25 +1,6182 @@
 [
   {
-    "id": "world-cup-2022-final",
-    "competition": "Finale de la Coupe du Monde 2022",
-    "date": "18/12/2022",
-    "stade": "Lusail Stadium",
-    "equipes": ["Argentine", "France"],
-    "score": "3-3",
-    "equipe_affichee": "Argentine",
-    "formation": "4-3-3",
+    "id": "1994-11-20-esperance-de-tunis-club-africain",
+    "competition": "Ligue 1 tunisienne",
+    "date": "1994-11-20",
+    "stade": "Stade Olympique d'El Menzah",
+    "equipes": [
+      "Espérance de Tunis",
+      "Club Africain"
+    ],
+    "score": "4-0",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
     "joueurs": [
-      { "nom": "E. Martínez", "poste": "GK" },
-      { "nom": "Molina", "poste": "RB" },
-      { "nom": "Romero", "poste": "RCB" },
-      { "nom": "Otamendi", "poste": "LCB" },
-      { "nom": "Tagliafico", "poste": "LB" },
-      { "nom": "De Paul", "poste": "RCM" },
-      { "nom": "Enzo Fernández", "poste": "CM" },
-      { "nom": "Mac Allister", "poste": "LCM" },
-      { "nom": "Messi", "poste": "RW" },
-      { "nom": "Julián Álvarez", "poste": "ST" },
-      { "nom": "Di María", "poste": "LW" }
-    ]
+      {
+        "nom": "Chokri El Ouaer",
+        "poste": null
+      },
+      {
+        "nom": "Tarek Thabet",
+        "poste": null
+      },
+      {
+        "nom": "Hédi Berrekhissa",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ali Mahjoubi",
+        "poste": null
+      },
+      {
+        "nom": "Taoufik Hichri",
+        "poste": null
+      },
+      {
+        "nom": "Ali Ben Néji",
+        "poste": null
+      },
+      {
+        "nom": "Sirajeddine Chihi",
+        "poste": null
+      },
+      {
+        "nom": "Haythem Abid",
+        "poste": null
+      },
+      {
+        "nom": "Abdelkader Belhassen",
+        "poste": null
+      },
+      {
+        "nom": "Ayadi Hamrouni",
+        "poste": null
+      },
+      {
+        "nom": "Garba Lawal",
+        "poste": null
+      }
+    ],
+    "source_url": "https://www.youtube.com/watch?v=tJABmpPcGe4"
+  },
+  {
+    "id": "1994-12-04-zamalek-esperance-de-tunis",
+    "competition": "Coupe des clubs champions africains — finale aller",
+    "date": "1994-12-04",
+    "stade": "Cairo International Stadium",
+    "equipes": [
+      "Zamalek",
+      "Espérance de Tunis"
+    ],
+    "score": "0-0",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Chokri El Ouaer",
+        "poste": null
+      },
+      {
+        "nom": "Tarek Thabet",
+        "poste": null
+      },
+      {
+        "nom": "Hédi Berrekhissa",
+        "poste": null
+      },
+      {
+        "nom": "Noureddine Bousnina",
+        "poste": null
+      },
+      {
+        "nom": "Hakim Nouira",
+        "poste": null
+      },
+      {
+        "nom": "Ali Ben Néji",
+        "poste": null
+      },
+      {
+        "nom": "Sirajeddine Chihi",
+        "poste": null
+      },
+      {
+        "nom": "Ali Mahjoubi",
+        "poste": null
+      },
+      {
+        "nom": "Ayadi Hamrouni",
+        "poste": null
+      },
+      {
+        "nom": "Abdelkader Ben Hassen",
+        "poste": null
+      },
+      {
+        "nom": "Kenneth Malitoli",
+        "poste": null
+      }
+    ],
+    "source_url": "https://tarajiarchives.com/joueurs-esperance.html"
+  },
+  {
+    "id": "1994-12-17-esperance-de-tunis-zamalek",
+    "competition": "Coupe des clubs champions africains — finale retour",
+    "date": "1994-12-17",
+    "stade": "Stade Olympique d'El Menzah",
+    "equipes": [
+      "Espérance de Tunis",
+      "Zamalek"
+    ],
+    "score": "3-1",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Chokri El Ouaer",
+        "poste": null
+      },
+      {
+        "nom": "Tarek Thabet",
+        "poste": null
+      },
+      {
+        "nom": "Hakim Nouira",
+        "poste": null
+      },
+      {
+        "nom": "Noureddine Bousnina",
+        "poste": null
+      },
+      {
+        "nom": "Ali Mahjoubi",
+        "poste": null
+      },
+      {
+        "nom": "Ali Ben Néji",
+        "poste": null
+      },
+      {
+        "nom": "Sirajeddine Chihi",
+        "poste": null
+      },
+      {
+        "nom": "Hédi Berrekhissa",
+        "poste": null
+      },
+      {
+        "nom": "Kenneth Malitoli",
+        "poste": null
+      },
+      {
+        "nom": "Abdelkader Belhassen",
+        "poste": null
+      },
+      {
+        "nom": "Ayadi Hamrouni",
+        "poste": null
+      }
+    ],
+    "source_url": "https://www.youtube.com/watch?v=Gk7tPJZuAgU"
+  },
+  {
+    "id": "1999-07-01-esperance-de-tunis-club-africain",
+    "competition": "Coupe de Tunisie — finale",
+    "date": "1999-07-01",
+    "stade": "Stade Olympique d'El Menzah",
+    "equipes": [
+      "Espérance de Tunis",
+      "Club Africain"
+    ],
+    "score": "2-1 a.p.",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Chokri El Ouaer",
+        "poste": null
+      },
+      {
+        "nom": "Tarek Thabet",
+        "poste": null
+      },
+      {
+        "nom": "Walid Azaïez",
+        "poste": null
+      },
+      {
+        "nom": "Radhi Jaïdi",
+        "poste": null
+      },
+      {
+        "nom": "Khaled Badra",
+        "poste": null
+      },
+      {
+        "nom": "Sirajeddine Chihi",
+        "poste": null
+      },
+      {
+        "nom": "Hassen Gabsi",
+        "poste": null
+      },
+      {
+        "nom": "Maher Kanzari",
+        "poste": null
+      },
+      {
+        "nom": "Makaya Nsilulu",
+        "poste": null
+      },
+      {
+        "nom": "Edith Agoye",
+        "poste": null
+      },
+      {
+        "nom": "Ali Zitouni",
+        "poste": null
+      }
+    ],
+    "source_url": "https://www.esperance-de-tunis.net/1-jour-1-cetait-1er-juillet-1999-lesperance-remporte-troisieme-double/"
+  },
+  {
+    "id": "1999-11-27-raja-casablanca-esperance-de-tunis",
+    "competition": "Ligue des champions CAF — finale aller",
+    "date": "1999-11-27",
+    "stade": "Stade Mohammed V",
+    "equipes": [
+      "Raja Casablanca",
+      "Espérance de Tunis"
+    ],
+    "score": "0-0",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Chokri El Ouaer",
+        "poste": null
+      },
+      {
+        "nom": "Tarek Thabet",
+        "poste": null
+      },
+      {
+        "nom": "Khaled Badra",
+        "poste": null
+      },
+      {
+        "nom": "Radhi Jaïdi",
+        "poste": null
+      },
+      {
+        "nom": "Sirajeddine Chihi",
+        "poste": null
+      },
+      {
+        "nom": "Guenzari",
+        "poste": null
+      },
+      {
+        "nom": "Hassen Gabsi",
+        "poste": null
+      },
+      {
+        "nom": "Agoué",
+        "poste": null
+      },
+      {
+        "nom": "Zouloulou",
+        "poste": null
+      },
+      {
+        "nom": "Fayçal",
+        "poste": null
+      },
+      {
+        "nom": "Ben Hamed",
+        "poste": null
+      }
+    ],
+    "source_url": "https://www.calciopedia.org/competizioni/competizioni-per-club/360-competizioni-club-africa/coppa-dei-campioni-caf-champions-league/1269-1999"
+  },
+  {
+    "id": "1999-12-12-esperance-de-tunis-raja-casablanca",
+    "competition": "Ligue des champions CAF — finale retour",
+    "date": "1999-12-12",
+    "stade": "Stade El Menzah",
+    "equipes": [
+      "Espérance de Tunis",
+      "Raja Casablanca"
+    ],
+    "score": "0-0 (t.a.b. 3-4)",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Chokri El Ouaer",
+        "poste": null
+      },
+      {
+        "nom": "Sahbani",
+        "poste": null
+      },
+      {
+        "nom": "Walid Azaïez",
+        "poste": null
+      },
+      {
+        "nom": "Khaled Badra",
+        "poste": null
+      },
+      {
+        "nom": "Radhi Jaïdi",
+        "poste": null
+      },
+      {
+        "nom": "Sirajeddine Chihi",
+        "poste": null
+      },
+      {
+        "nom": "Hassen Gabsi",
+        "poste": null
+      },
+      {
+        "nom": "Maher Kanzari",
+        "poste": null
+      },
+      {
+        "nom": "Ben Hamed",
+        "poste": null
+      },
+      {
+        "nom": "Agoué",
+        "poste": null
+      },
+      {
+        "nom": "Ali Zitouni",
+        "poste": null
+      }
+    ],
+    "source_url": "https://www.calciopedia.org/competizioni/competizioni-per-club/360-competizioni-club-africa/coppa-dei-campioni-caf-champions-league/1269-1999"
+  },
+  {
+    "id": "2000-12-02-esperance-de-tunis-hearts-of-oak",
+    "competition": "Ligue des champions CAF — finale aller",
+    "date": "2000-12-02",
+    "stade": "Stade Olympique de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "Hearts of Oak"
+    ],
+    "score": "1-2",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Chokri El Ouaer",
+        "poste": null
+      },
+      {
+        "nom": "Tarek Thabet",
+        "poste": null
+      },
+      {
+        "nom": "Fayçal Ben Ahmed",
+        "poste": null
+      },
+      {
+        "nom": "Radhi Jaïdi",
+        "poste": null
+      },
+      {
+        "nom": "Hakim Nouira",
+        "poste": null
+      },
+      {
+        "nom": "Sirajeddine Chihi",
+        "poste": null
+      },
+      {
+        "nom": "Hassen Gabsi",
+        "poste": null
+      },
+      {
+        "nom": "Maher Kanzari",
+        "poste": null
+      },
+      {
+        "nom": "Taoufik Hammami",
+        "poste": null
+      },
+      {
+        "nom": "Ali Zitouni",
+        "poste": null
+      },
+      {
+        "nom": "Reinaldo Aleluia",
+        "poste": null
+      }
+    ],
+    "source_url": "https://www.modernghana.com/news/11214/e.html"
+  },
+  {
+    "id": "2000-12-17-hearts-of-oak-esperance-de-tunis",
+    "competition": "Ligue des champions CAF — finale retour",
+    "date": "2000-12-17",
+    "stade": "Accra Sports Stadium",
+    "equipes": [
+      "Hearts of Oak",
+      "Espérance de Tunis"
+    ],
+    "score": "3-1",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Chokri El Ouaer",
+        "poste": null
+      },
+      {
+        "nom": "Walid Azaïez",
+        "poste": null
+      },
+      {
+        "nom": "Radhi Jaïdi",
+        "poste": null
+      },
+      {
+        "nom": "Hakim Nouira",
+        "poste": null
+      },
+      {
+        "nom": "Tarek Thabet",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Bedhiafi",
+        "poste": null
+      },
+      {
+        "nom": "Mourad Melki",
+        "poste": null
+      },
+      {
+        "nom": "Ady",
+        "poste": null
+      },
+      {
+        "nom": "Hassen Gabsi",
+        "poste": null
+      },
+      {
+        "nom": "Ali Zitouni",
+        "poste": null
+      },
+      {
+        "nom": "Reinaldo Aleluia",
+        "poste": null
+      }
+    ],
+    "source_url": "https://www.modernghana.com/news/11548/e.html"
+  },
+  {
+    "id": "2006-05-12-club-africain-esperance-de-tunis",
+    "competition": "Coupe de Tunisie — finale",
+    "date": "2006-05-12",
+    "stade": "Stade du 7 Novembre, Radès",
+    "equipes": [
+      "Club Africain",
+      "Espérance de Tunis"
+    ],
+    "score": "2-2 (t.a.b. 4-5)",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Jean-Jacques Tizié",
+        "poste": null
+      },
+      {
+        "nom": "Souheil Ben Radhia",
+        "poste": null
+      },
+      {
+        "nom": "Wissem El Bekri",
+        "poste": null
+      },
+      {
+        "nom": "Larbi Jabeur",
+        "poste": null
+      },
+      {
+        "nom": "Obinna Nwaneri",
+        "poste": null
+      },
+      {
+        "nom": "Saifallah Mahjoubi",
+        "poste": null
+      },
+      {
+        "nom": "Kamel Zaïem",
+        "poste": null
+      },
+      {
+        "nom": "Mourad Melki",
+        "poste": null
+      },
+      {
+        "nom": "Walid Tayeb",
+        "poste": null
+      },
+      {
+        "nom": "Radhouane Ben Ouanès",
+        "poste": null
+      },
+      {
+        "nom": "Michael Eneramo",
+        "poste": null
+      }
+    ],
+    "source_url": "https://www.babnet.net/rttdetail-8177.asp"
+  },
+  {
+    "id": "2009-08-09-esperance-de-tunis-as-kasserine",
+    "competition": "Ligue 1 tunisienne",
+    "date": "2009-08-09",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "AS Kasserine"
+    ],
+    "score": "4-0",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Arbi Mejri",
+        "poste": null
+      },
+      {
+        "nom": "Bokungu",
+        "poste": null
+      },
+      {
+        "nom": "Khalil Chammam",
+        "poste": null
+      },
+      {
+        "nom": "Abdi",
+        "poste": null
+      },
+      {
+        "nom": "Zied Derbali",
+        "poste": null
+      },
+      {
+        "nom": "Khaled Korbi",
+        "poste": null
+      },
+      {
+        "nom": "Zine Souissi",
+        "poste": null
+      },
+      {
+        "nom": "Youssef Msakni",
+        "poste": null
+      },
+      {
+        "nom": "Angeloh Bienvenu",
+        "poste": null
+      },
+      {
+        "nom": "Oussama Darragi",
+        "poste": null
+      },
+      {
+        "nom": "Michael Eneramo",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2009/08/09/905-est-ask-4-0"
+  },
+  {
+    "id": "2009-10-18-cs-hammam-lif-esperance-de-tunis",
+    "competition": "Ligue 1 tunisienne",
+    "date": "2009-10-18",
+    "stade": "Stade municipal d'Hammam-Lif",
+    "equipes": [
+      "CS Hammam-Lif",
+      "Espérance de Tunis"
+    ],
+    "score": "1-3",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Wissem Naouara",
+        "poste": null
+      },
+      {
+        "nom": "Harrison Afful",
+        "poste": null
+      },
+      {
+        "nom": "Khalil Chammam",
+        "poste": null
+      },
+      {
+        "nom": "Abdi",
+        "poste": null
+      },
+      {
+        "nom": "Zied Derbali",
+        "poste": null
+      },
+      {
+        "nom": "Zine Souissi",
+        "poste": null
+      },
+      {
+        "nom": "Khaled Korbi",
+        "poste": null
+      },
+      {
+        "nom": "Youssef Msakni",
+        "poste": null
+      },
+      {
+        "nom": "Oussama Darragi",
+        "poste": null
+      },
+      {
+        "nom": "Angeloh Bienvenu",
+        "poste": null
+      },
+      {
+        "nom": "Michael Eneramo",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2009/10/18/989-cshl-est-1-3"
+  },
+  {
+    "id": "2009-12-12-es-setif-esperance-de-tunis",
+    "competition": "Ligue des champions arabes",
+    "date": "2009-12-12",
+    "stade": "Stade du 8 Mai 1945",
+    "equipes": [
+      "ES Sétif",
+      "Espérance de Tunis"
+    ],
+    "score": "1-1",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Arbi Mejri",
+        "poste": null
+      },
+      {
+        "nom": "Harrison Afful",
+        "poste": null
+      },
+      {
+        "nom": "Khalil Chammam",
+        "poste": null
+      },
+      {
+        "nom": "Zied Derbali",
+        "poste": null
+      },
+      {
+        "nom": "Syam Ben Youssef",
+        "poste": null
+      },
+      {
+        "nom": "Zine Abidine Souissi",
+        "poste": null
+      },
+      {
+        "nom": "Oussama Boughanmi",
+        "poste": null
+      },
+      {
+        "nom": "Wajdi Bouazzi",
+        "poste": null
+      },
+      {
+        "nom": "Youssef Msakni",
+        "poste": null
+      },
+      {
+        "nom": "Angeloh Bienvenu",
+        "poste": null
+      },
+      {
+        "nom": "Khaled Ayari",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2009/12/12/1073-es-s%C3%A9tif-est-1-1-une-parit%C3%A9-bonne-%C3%A0-prendre"
+  },
+  {
+    "id": "2010-02-26-esperance-de-tunis-east-end-lions",
+    "competition": "Ligue des champions CAF — tour préliminaire",
+    "date": "2010-02-26",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "East End Lions"
+    ],
+    "score": "3-2",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Wissem Naouali",
+        "poste": null
+      },
+      {
+        "nom": "Aymen Ben Amor",
+        "poste": null
+      },
+      {
+        "nom": "Khalil Chammam",
+        "poste": null
+      },
+      {
+        "nom": "Zied Derbali",
+        "poste": null
+      },
+      {
+        "nom": "Syam Ben Youssef",
+        "poste": null
+      },
+      {
+        "nom": "Janvier Bessala",
+        "poste": null
+      },
+      {
+        "nom": "Guy Roger",
+        "poste": null
+      },
+      {
+        "nom": "Khaled Korbi",
+        "poste": null
+      },
+      {
+        "nom": "Wajdi Bouazzi",
+        "poste": null
+      },
+      {
+        "nom": "Khaled Ayari",
+        "poste": null
+      },
+      {
+        "nom": "Michael Eneramo",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2010/02/26/1136-est-eel-fc-3-2"
+  },
+  {
+    "id": "2010-03-07-cs-sfaxien-esperance-de-tunis",
+    "competition": "Ligue 1 tunisienne",
+    "date": "2010-03-07",
+    "stade": "Stade Taïeb-Mhiri",
+    "equipes": [
+      "CS Sfaxien",
+      "Espérance de Tunis"
+    ],
+    "score": "1-3",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Moez Ben Chérifia",
+        "poste": null
+      },
+      {
+        "nom": "Aymen Ben Amor",
+        "poste": null
+      },
+      {
+        "nom": "Khalil Chammam",
+        "poste": null
+      },
+      {
+        "nom": "Zied Derbali",
+        "poste": null
+      },
+      {
+        "nom": "Syam Ben Youssef",
+        "poste": null
+      },
+      {
+        "nom": "Guy Roger",
+        "poste": null
+      },
+      {
+        "nom": "Khaled Korbi",
+        "poste": null
+      },
+      {
+        "nom": "Youssef Msakni",
+        "poste": null
+      },
+      {
+        "nom": "Wajdi Bouazzi",
+        "poste": null
+      },
+      {
+        "nom": "Michael Eneramo",
+        "poste": null
+      },
+      {
+        "nom": "Khaled Ayari",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2010/03/11/1148-retour-sur-la-rencontre-de-la-ligue1-18%C3%A8-journ%C3%A9e-css-est"
+  },
+  {
+    "id": "2010-03-13-esperance-de-tunis-etoile-du-sahel",
+    "competition": "Ligue 1 tunisienne",
+    "date": "2010-03-13",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "Étoile du Sahel"
+    ],
+    "score": "0-0",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Moez Ben Chérifia",
+        "poste": null
+      },
+      {
+        "nom": "Aymen Ben Amor",
+        "poste": null
+      },
+      {
+        "nom": "Khalil Chammam",
+        "poste": null
+      },
+      {
+        "nom": "Zied Derbali",
+        "poste": null
+      },
+      {
+        "nom": "Syam Ben Youssef",
+        "poste": null
+      },
+      {
+        "nom": "Guy Roger",
+        "poste": null
+      },
+      {
+        "nom": "Khaled Korbi",
+        "poste": null
+      },
+      {
+        "nom": "Youssef Msakni",
+        "poste": null
+      },
+      {
+        "nom": "Oussama Darragi",
+        "poste": null
+      },
+      {
+        "nom": "Wajdi Bouazzi",
+        "poste": null
+      },
+      {
+        "nom": "Michael Eneramo",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2010/03/14/1154-est-ess-0-0"
+  },
+  {
+    "id": "2010-10-17-esperance-de-tunis-al-ahly",
+    "competition": "Ligue des champions CAF — demi-finale retour",
+    "date": "2010-10-17",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "Al Ahly"
+    ],
+    "score": "1-0",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Wassim Naouara",
+        "poste": null
+      },
+      {
+        "nom": "Harrison Afful",
+        "poste": null
+      },
+      {
+        "nom": "Khalil Chammam",
+        "poste": null
+      },
+      {
+        "nom": "Walid Hichri",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Mansour",
+        "poste": null
+      },
+      {
+        "nom": "Majdi Traoui",
+        "poste": null
+      },
+      {
+        "nom": "Khaled Korbi",
+        "poste": null
+      },
+      {
+        "nom": "Youssef Msakni",
+        "poste": null
+      },
+      {
+        "nom": "Oussama Darragi",
+        "poste": null
+      },
+      {
+        "nom": "Michael Eneramo",
+        "poste": null
+      },
+      {
+        "nom": "Khaled Khelifa",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2010/10/19/5858-est-al-ahly-les-faits-saillants-illustr%C3%A9s"
+  },
+  {
+    "id": "2010-11-21-club-africain-esperance-de-tunis",
+    "competition": "Ligue 1 tunisienne — derby",
+    "date": "2010-11-21",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Club Africain",
+      "Espérance de Tunis"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Moez Ben Chérifia",
+        "poste": null
+      },
+      {
+        "nom": "Bach Tobji",
+        "poste": null
+      },
+      {
+        "nom": "Khalil Chammam",
+        "poste": null
+      },
+      {
+        "nom": "Walid Hichri",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Mansour",
+        "poste": null
+      },
+      {
+        "nom": "Majdi Traoui",
+        "poste": null
+      },
+      {
+        "nom": "Khaled Korbi",
+        "poste": null
+      },
+      {
+        "nom": "Harrison Afful",
+        "poste": null
+      },
+      {
+        "nom": "Youssef Msakni",
+        "poste": null
+      },
+      {
+        "nom": "Oussama Darragi",
+        "poste": null
+      },
+      {
+        "nom": "Michael Eneramo",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2010/11/22/6051-le-derby-les-moments-forts"
+  },
+  {
+    "id": "2010-11-28-esperance-de-tunis-jeunesse-sportive-kairouanaise",
+    "competition": "Ligue 1 tunisienne",
+    "date": "2010-11-28",
+    "stade": "Stade Olympique d'El Menzah",
+    "equipes": [
+      "Espérance de Tunis",
+      "Jeunesse Sportive Kairouanaise"
+    ],
+    "score": "2-1",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Moez Ben Chérifia",
+        "poste": null
+      },
+      {
+        "nom": "Aymen Ben Amor",
+        "poste": null
+      },
+      {
+        "nom": "Khalil Chammam",
+        "poste": null
+      },
+      {
+        "nom": "Walid Hichri",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Mansour",
+        "poste": null
+      },
+      {
+        "nom": "Toindouba",
+        "poste": null
+      },
+      {
+        "nom": "Youssef Msakni",
+        "poste": null
+      },
+      {
+        "nom": "Oussama Darragi",
+        "poste": null
+      },
+      {
+        "nom": "Sameh Derbali",
+        "poste": null
+      },
+      {
+        "nom": "Khaled Khelifa",
+        "poste": null
+      },
+      {
+        "nom": "Michael Eneramo",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2010/11/28/6082-est-jsk-faits-saillants"
+  },
+  {
+    "id": "2011-07-25-etoile-du-sahel-esperance-de-tunis",
+    "competition": "Coupe de Tunisie — finale",
+    "date": "2011-07-25",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Étoile du Sahel",
+      "Espérance de Tunis"
+    ],
+    "score": "0-1",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Moez Ben Chérifia",
+        "poste": null
+      },
+      {
+        "nom": "Sameh Derbali",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Bachtobji",
+        "poste": null
+      },
+      {
+        "nom": "Walid Hichri",
+        "poste": null
+      },
+      {
+        "nom": "Khalil Chemmam",
+        "poste": null
+      },
+      {
+        "nom": "Khaled Korbi",
+        "poste": null
+      },
+      {
+        "nom": "Majdi Traoui",
+        "poste": null
+      },
+      {
+        "nom": "Harrison Afful",
+        "poste": null
+      },
+      {
+        "nom": "Wajdi Bouazzi",
+        "poste": null
+      },
+      {
+        "nom": "Oussama Darragi",
+        "poste": null
+      },
+      {
+        "nom": "Youssef Msakni",
+        "poste": null
+      }
+    ],
+    "source_url": "https://www.eucup.com/301981/"
+  },
+  {
+    "id": "2011-11-06-wydad-casablanca-esperance-de-tunis",
+    "competition": "Ligue des champions CAF — finale aller",
+    "date": "2011-11-06",
+    "stade": "Stade Mohammed V",
+    "equipes": [
+      "Wydad Casablanca",
+      "Espérance de Tunis"
+    ],
+    "score": "0-0",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Moez Ben Chérifia",
+        "poste": null
+      },
+      {
+        "nom": "Idrissa Coulibaly",
+        "poste": null
+      },
+      {
+        "nom": "Walid Hichri",
+        "poste": null
+      },
+      {
+        "nom": "Yaya Banana",
+        "poste": null
+      },
+      {
+        "nom": "Khalil Chemmam",
+        "poste": null
+      },
+      {
+        "nom": "Khaled Korbi",
+        "poste": null
+      },
+      {
+        "nom": "Majdi Traoui",
+        "poste": null
+      },
+      {
+        "nom": "Khaled Mouelhi",
+        "poste": null
+      },
+      {
+        "nom": "Wajdi Bouazzi",
+        "poste": null
+      },
+      {
+        "nom": "Youssef Msakni",
+        "poste": null
+      },
+      {
+        "nom": "Yannick N'Djeng",
+        "poste": null
+      }
+    ],
+    "source_url": "https://www.youtube.com/watch?v=-x3ZjXGfsc0"
+  },
+  {
+    "id": "2011-11-12-esperance-de-tunis-wydad-casablanca",
+    "competition": "Ligue des champions CAF — finale retour",
+    "date": "2011-11-12",
+    "stade": "Stade Olympique de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "Wydad Casablanca"
+    ],
+    "score": "1-0",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Moez Ben Chérifia",
+        "poste": null
+      },
+      {
+        "nom": "Harrison Afful",
+        "poste": null
+      },
+      {
+        "nom": "Walid Hichri",
+        "poste": null
+      },
+      {
+        "nom": "Yaya Banana",
+        "poste": null
+      },
+      {
+        "nom": "Khalil Chemmam",
+        "poste": null
+      },
+      {
+        "nom": "Khaled Korbi",
+        "poste": null
+      },
+      {
+        "nom": "Majdi Traoui",
+        "poste": null
+      },
+      {
+        "nom": "Wajdi Bouazzi",
+        "poste": null
+      },
+      {
+        "nom": "Youssef Msakni",
+        "poste": null
+      },
+      {
+        "nom": "Oussama Darragi",
+        "poste": null
+      },
+      {
+        "nom": "Yannick N'Djeng",
+        "poste": null
+      }
+    ],
+    "source_url": "https://www.youtube.com/watch?v=ZrqW5XkqarA"
+  },
+  {
+    "id": "2013-04-06-esperance-de-tunis-primeiro-de-agosto",
+    "competition": "Ligue des champions CAF — seizième de finale retour",
+    "date": "2013-04-06",
+    "stade": "Stade Olympique de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "Primeiro de Agosto"
+    ],
+    "score": "1-0",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Moez Ben Chérifia",
+        "poste": null
+      },
+      {
+        "nom": "Sameh Derbali",
+        "poste": null
+      },
+      {
+        "nom": "Antar Yahia",
+        "poste": null
+      },
+      {
+        "nom": "Chamseddine Dhaouadi",
+        "poste": null
+      },
+      {
+        "nom": "Khalil Chemmam",
+        "poste": null
+      },
+      {
+        "nom": "Houcine Ragued",
+        "poste": null
+      },
+      {
+        "nom": "Khaled Mouelhi",
+        "poste": null
+      },
+      {
+        "nom": "Majdi Traoui",
+        "poste": null
+      },
+      {
+        "nom": "Harrison Afful",
+        "poste": null
+      },
+      {
+        "nom": "Haythem Jouini",
+        "poste": null
+      },
+      {
+        "nom": "Youcef Belaïli",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/forum/viewtopic.php?id=11071"
+  },
+  {
+    "id": "2014-03-22-real-bamako-esperance-de-tunis",
+    "competition": "Ligue des champions CAF",
+    "date": "2014-03-22",
+    "stade": "Stade Modibo-Keïta",
+    "equipes": [
+      "Real Bamako",
+      "Espérance de Tunis"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Moez Ben Chérifia",
+        "poste": null
+      },
+      {
+        "nom": "Iheb Mbarki",
+        "poste": null
+      },
+      {
+        "nom": "Khalil Chemmam",
+        "poste": null
+      },
+      {
+        "nom": "Chamseddine Dhaouadi",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Mansour",
+        "poste": null
+      },
+      {
+        "nom": "Houcine Ragued",
+        "poste": null
+      },
+      {
+        "nom": "Makon",
+        "poste": null
+      },
+      {
+        "nom": "Harrison Afful",
+        "poste": null
+      },
+      {
+        "nom": "Oussama Darragi",
+        "poste": null
+      },
+      {
+        "nom": "Ahmed Akaichi",
+        "poste": null
+      },
+      {
+        "nom": "Haythem Jouini",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2014/03/22/10927-caf-cl-2014-asrb-vs-est-formation-rentrante"
+  },
+  {
+    "id": "2015-07-11-esperance-de-tunis-etoile-du-sahel",
+    "competition": "Coupe de la CAF — phase de groupes",
+    "date": "2015-07-11",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "Étoile du Sahel"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Moez Ben Chérifia",
+        "poste": null
+      },
+      {
+        "nom": "Sameh Derbali",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Amine Nefzi",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ali Yaâkoubi",
+        "poste": null
+      },
+      {
+        "nom": "Ali Machani",
+        "poste": null
+      },
+      {
+        "nom": "Houcine Ragued",
+        "poste": null
+      },
+      {
+        "nom": "Moez Abboud",
+        "poste": null
+      },
+      {
+        "nom": "Ghaylène Chaâlali",
+        "poste": null
+      },
+      {
+        "nom": "Idriss Mhirsi",
+        "poste": null
+      },
+      {
+        "nom": "Fakhreddine Ben Youssef",
+        "poste": null
+      },
+      {
+        "nom": "Haythem Jouini",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/en/news/2015/09/12/11633-esp%C3%A9rance-s-starting-xi-vs-%C3%A9toile"
+  },
+  {
+    "id": "2016-04-03-esperance-de-tunis-club-africain",
+    "competition": "Ligue 1 tunisienne — derby",
+    "date": "2016-04-03",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "Club Africain"
+    ],
+    "score": "2-1",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Moez Ben Chérifia",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Amine Nefzi",
+        "poste": null
+      },
+      {
+        "nom": "Iheb Mbarki",
+        "poste": null
+      },
+      {
+        "nom": "Chamseddine Dhaouadi",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ali Yaâkoubi",
+        "poste": null
+      },
+      {
+        "nom": "Houcine Ragued",
+        "poste": null
+      },
+      {
+        "nom": "Fousseny Coulibaly",
+        "poste": null
+      },
+      {
+        "nom": "Saad Bguir",
+        "poste": null
+      },
+      {
+        "nom": "Idriss Mhirsi",
+        "poste": null
+      },
+      {
+        "nom": "Fakhreddine Ben Youssef",
+        "poste": null
+      },
+      {
+        "nom": "Taha Yassine Khenissi",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2016/04/04/11933-est-ca-2-1-la-loi-des-sang-et-or"
+  },
+  {
+    "id": "2016-06-09-esperance-de-tunis-stade-gabesien",
+    "competition": "Ligue 1 tunisienne",
+    "date": "2016-06-09",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "Stade Gabésien"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Jemal",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Amine Nefzi",
+        "poste": null
+      },
+      {
+        "nom": "Khalil Chammam",
+        "poste": null
+      },
+      {
+        "nom": "Chamseddine Dhaouadi",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ali Yaâkoubi",
+        "poste": null
+      },
+      {
+        "nom": "Houcine Ragued",
+        "poste": null
+      },
+      {
+        "nom": "Ghaylène Chaâlali",
+        "poste": null
+      },
+      {
+        "nom": "Adam Rejaïbi",
+        "poste": null
+      },
+      {
+        "nom": "Saad Bguir",
+        "poste": null
+      },
+      {
+        "nom": "Eduok",
+        "poste": null
+      },
+      {
+        "nom": "Haythem Jouini",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2016/06/09/12022-est-sg-formation-rentrante"
+  },
+  {
+    "id": "2016-12-14-fc-hammamet-esperance-de-tunis",
+    "competition": "Coupe de Tunisie — huitième de finale",
+    "date": "2016-12-14",
+    "stade": "Stade de Hammamet",
+    "equipes": [
+      "FC Hammamet",
+      "Espérance de Tunis"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Jemal",
+        "poste": null
+      },
+      {
+        "nom": "Iheb Mbarki",
+        "poste": null
+      },
+      {
+        "nom": "Khalil Chammam",
+        "poste": null
+      },
+      {
+        "nom": "Ali Machani",
+        "poste": null
+      },
+      {
+        "nom": "Chamseddine Dhaouadi",
+        "poste": null
+      },
+      {
+        "nom": "Ferjani Sassi",
+        "poste": null
+      },
+      {
+        "nom": "Ghaylène Chaâlali",
+        "poste": null
+      },
+      {
+        "nom": "Saad Bguir",
+        "poste": null
+      },
+      {
+        "nom": "Anice Badri",
+        "poste": null
+      },
+      {
+        "nom": "Zaâbia",
+        "poste": null
+      },
+      {
+        "nom": "Taha Yassine Khenissi",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2016/12/14/12223-fch-est-formation-rentrante"
+  },
+  {
+    "id": "2017-02-08-club-africain-esperance-de-tunis",
+    "competition": "Ligue 1 tunisienne — derby",
+    "date": "2017-02-08",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Club Africain",
+      "Espérance de Tunis"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Moez Ben Chérifia",
+        "poste": null
+      },
+      {
+        "nom": "Aymen Ben Mohamed",
+        "poste": null
+      },
+      {
+        "nom": "Iheb Mbarki",
+        "poste": null
+      },
+      {
+        "nom": "Hichem Belkaroui",
+        "poste": null
+      },
+      {
+        "nom": "Chamseddine Dhaouadi",
+        "poste": null
+      },
+      {
+        "nom": "Idriss Coulibaly",
+        "poste": null
+      },
+      {
+        "nom": "Ferjani Sassi",
+        "poste": null
+      },
+      {
+        "nom": "Ghaylène Chaâlali",
+        "poste": null
+      },
+      {
+        "nom": "Saad Bguir",
+        "poste": null
+      },
+      {
+        "nom": "Adam Rejaïbi",
+        "poste": null
+      },
+      {
+        "nom": "Taha Yassine Khenissi",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/forum/viewtopic.php?id=16355"
+  },
+  {
+    "id": "2018-02-10-asac-concorde-esperance-de-tunis",
+    "competition": "Ligue des champions CAF — tour préliminaire",
+    "date": "2018-02-10",
+    "stade": "Stade Olympique de Nouakchott",
+    "equipes": [
+      "ASAC Concorde",
+      "Espérance de Tunis"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Moez Ben Chérifia",
+        "poste": null
+      },
+      {
+        "nom": "Khalil Chammam",
+        "poste": null
+      },
+      {
+        "nom": "Sameh Derbali",
+        "poste": null
+      },
+      {
+        "nom": "Chamseddine Dhaouadi",
+        "poste": null
+      },
+      {
+        "nom": "Ali Machani",
+        "poste": null
+      },
+      {
+        "nom": "Fousseny Coulibaly",
+        "poste": null
+      },
+      {
+        "nom": "Kom",
+        "poste": null
+      },
+      {
+        "nom": "Anice Badri",
+        "poste": null
+      },
+      {
+        "nom": "Besseghaïer",
+        "poste": null
+      },
+      {
+        "nom": "Saad Bguir",
+        "poste": null
+      },
+      {
+        "nom": "Haythem Jouini",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2018/02/10/12657-asac-est-formation-rentrante"
+  },
+  {
+    "id": "2018-02-18-club-africain-esperance-de-tunis",
+    "competition": "Ligue 1 tunisienne — derby",
+    "date": "2018-02-18",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Club Africain",
+      "Espérance de Tunis"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Moez Ben Chérifia",
+        "poste": null
+      },
+      {
+        "nom": "Sameh Derbali",
+        "poste": null
+      },
+      {
+        "nom": "Khalil Chammam",
+        "poste": null
+      },
+      {
+        "nom": "Chamseddine Dhaouadi",
+        "poste": null
+      },
+      {
+        "nom": "Talbi",
+        "poste": null
+      },
+      {
+        "nom": "Fousseny Coulibaly",
+        "poste": null
+      },
+      {
+        "nom": "Kom",
+        "poste": null
+      },
+      {
+        "nom": "Ben Hatira",
+        "poste": null
+      },
+      {
+        "nom": "Youcef Belaïli",
+        "poste": null
+      },
+      {
+        "nom": "Saad Bguir",
+        "poste": null
+      },
+      {
+        "nom": "Taha Yassine Khenissi",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2018/02/18/12667-ca-est-formation-rentrante"
+  },
+  {
+    "id": "2018-07-17-esperance-de-tunis-kampala-capital-city-authority",
+    "competition": "Ligue des champions CAF — phase de groupes",
+    "date": "2018-07-17",
+    "stade": "Stade Olympique de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "Kampala Capital City Authority"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Moez Ben Chérifia",
+        "poste": null
+      },
+      {
+        "nom": "Sameh Derbali",
+        "poste": null
+      },
+      {
+        "nom": "Rabiî",
+        "poste": null
+      },
+      {
+        "nom": "Chamseddine Dhaouadi",
+        "poste": null
+      },
+      {
+        "nom": "Khalil Chammam",
+        "poste": null
+      },
+      {
+        "nom": "Kom",
+        "poste": null
+      },
+      {
+        "nom": "Fousseny Coulibaly",
+        "poste": null
+      },
+      {
+        "nom": "Saad Bguir",
+        "poste": null
+      },
+      {
+        "nom": "Anice Badri",
+        "poste": null
+      },
+      {
+        "nom": "Youcef Belaïli",
+        "poste": null
+      },
+      {
+        "nom": "Mejri",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2018/07/17/12811-est-kcca-formation-rentrante"
+  },
+  {
+    "id": "2018-08-29-township-rollers-esperance-de-tunis",
+    "competition": "Ligue des champions CAF — phase de groupes",
+    "date": "2018-08-29",
+    "stade": "National Stadium, Gaborone",
+    "equipes": [
+      "Township Rollers",
+      "Espérance de Tunis"
+    ],
+    "score": "0-0",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Rami Jeridi",
+        "poste": null
+      },
+      {
+        "nom": "Ben Mahmoud",
+        "poste": null
+      },
+      {
+        "nom": "Chamseddine Dhaouadi",
+        "poste": null
+      },
+      {
+        "nom": "Sameh Derbali",
+        "poste": null
+      },
+      {
+        "nom": "Aymen Ben Mohamed",
+        "poste": null
+      },
+      {
+        "nom": "Ben Sghaïer",
+        "poste": null
+      },
+      {
+        "nom": "El Meskini",
+        "poste": null
+      },
+      {
+        "nom": "Saad Bguir",
+        "poste": null
+      },
+      {
+        "nom": "Haythem Jouini",
+        "poste": null
+      },
+      {
+        "nom": "Anice Badri",
+        "poste": null
+      },
+      {
+        "nom": "Taha Yassine Khenissi",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/en/news/2018/08/29/12859-rollers-hold-esperance-in-final-champions-league-clash"
+  },
+  {
+    "id": "2018-09-21-etoile-du-sahel-esperance-de-tunis",
+    "competition": "Ligue des champions CAF — quart de finale retour",
+    "date": "2018-09-21",
+    "stade": "Stade Olympique de Sousse",
+    "equipes": [
+      "Étoile du Sahel",
+      "Espérance de Tunis"
+    ],
+    "score": "0-1",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Rami Jeridi",
+        "poste": null
+      },
+      {
+        "nom": "Sameh Derbali",
+        "poste": null
+      },
+      {
+        "nom": "Aymen Ben Mohamed",
+        "poste": null
+      },
+      {
+        "nom": "Chamseddine Dhaouadi",
+        "poste": null
+      },
+      {
+        "nom": "Khalil Chemmam",
+        "poste": null
+      },
+      {
+        "nom": "Kom",
+        "poste": null
+      },
+      {
+        "nom": "Fousseny Coulibaly",
+        "poste": null
+      },
+      {
+        "nom": "Ghaylène Chaâlali",
+        "poste": null
+      },
+      {
+        "nom": "Anice Badri",
+        "poste": null
+      },
+      {
+        "nom": "Youcef Belaïli",
+        "poste": null
+      },
+      {
+        "nom": "Taha Yassine Khenissi",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2018/09/21/12889-ess-est-0-1-victoire-par-k-o"
+  },
+  {
+    "id": "2018-09-26-esperance-de-tunis-stade-tunisien",
+    "competition": "Ligue 1 tunisienne",
+    "date": "2018-09-26",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "Stade Tunisien"
+    ],
+    "score": "1-1",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Rami Jeridi",
+        "poste": null
+      },
+      {
+        "nom": "Iheb Mbarki",
+        "poste": null
+      },
+      {
+        "nom": "Rabiî",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ali Yaâkoubi",
+        "poste": null
+      },
+      {
+        "nom": "Mahmoud",
+        "poste": null
+      },
+      {
+        "nom": "El Meskini",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ali Ben Romdhane",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Wael Larbi",
+        "poste": null
+      },
+      {
+        "nom": "Ben Sghaïer",
+        "poste": null
+      },
+      {
+        "nom": "Mejri",
+        "poste": null
+      },
+      {
+        "nom": "Taha Yassine Khenissi",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2018/09/26/12899-est-st-1-1-les-sang-et-or-tr%C3%A9buchent"
+  },
+  {
+    "id": "2018-10-23-esperance-de-tunis-primeiro-de-agosto",
+    "competition": "Ligue des champions CAF — demi-finale retour",
+    "date": "2018-10-23",
+    "stade": "Stade Olympique de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "Primeiro de Agosto"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Rami Jeridi",
+        "poste": null
+      },
+      {
+        "nom": "Sameh Derbali",
+        "poste": null
+      },
+      {
+        "nom": "Aymen Ben Mohamed",
+        "poste": null
+      },
+      {
+        "nom": "Chamseddine Dhaouadi",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ali Yaâkoubi",
+        "poste": null
+      },
+      {
+        "nom": "Kom",
+        "poste": null
+      },
+      {
+        "nom": "Fousseny Coulibaly",
+        "poste": null
+      },
+      {
+        "nom": "Ghaylène Chaâlali",
+        "poste": null
+      },
+      {
+        "nom": "Anice Badri",
+        "poste": null
+      },
+      {
+        "nom": "Youcef Belaïli",
+        "poste": null
+      },
+      {
+        "nom": "Taha Yassine Khenissi",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2018/10/23/12935-est-cdpa-formation-rentrante"
+  },
+  {
+    "id": "2018-11-02-al-ahly-esperance-de-tunis",
+    "competition": "Ligue des champions CAF — finale aller",
+    "date": "2018-11-02",
+    "stade": "Borg El Arab Stadium",
+    "equipes": [
+      "Al Ahly",
+      "Espérance de Tunis"
+    ],
+    "score": "3-1",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Moez Ben Chérifia",
+        "poste": null
+      },
+      {
+        "nom": "Sameh Derbali",
+        "poste": null
+      },
+      {
+        "nom": "Rabiî",
+        "poste": null
+      },
+      {
+        "nom": "Chamseddine Dhaouadi",
+        "poste": null
+      },
+      {
+        "nom": "Khalil Chemmam",
+        "poste": null
+      },
+      {
+        "nom": "Kom",
+        "poste": null
+      },
+      {
+        "nom": "Fousseny Coulibaly",
+        "poste": null
+      },
+      {
+        "nom": "Ghaylène Chaâlali",
+        "poste": null
+      },
+      {
+        "nom": "Anice Badri",
+        "poste": null
+      },
+      {
+        "nom": "Youcef Belaïli",
+        "poste": null
+      },
+      {
+        "nom": "Taha Yassine Khenissi",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2018/11/02/12968-ahly-est-formation-rentrante"
+  },
+  {
+    "id": "2018-11-09-esperance-de-tunis-al-ahly",
+    "competition": "Ligue des champions CAF — finale retour",
+    "date": "2018-11-09",
+    "stade": "Stade Olympique de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "Al Ahly"
+    ],
+    "score": "3-0",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Moez Ben Chérifia",
+        "poste": null
+      },
+      {
+        "nom": "Sameh Derbali",
+        "poste": null
+      },
+      {
+        "nom": "Aymen Ben Mohamed",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ali Yaâkoubi",
+        "poste": null
+      },
+      {
+        "nom": "Khalil Chemmam",
+        "poste": null
+      },
+      {
+        "nom": "Fousseny Coulibaly",
+        "poste": null
+      },
+      {
+        "nom": "Ghaylène Chaâlali",
+        "poste": null
+      },
+      {
+        "nom": "Saad Bguir",
+        "poste": null
+      },
+      {
+        "nom": "Anice Badri",
+        "poste": null
+      },
+      {
+        "nom": "Youcef Belaïli",
+        "poste": null
+      },
+      {
+        "nom": "Taha Yassine Khenissi",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2018/11/09/12984-est-ahly-formation-rentrante"
+  },
+  {
+    "id": "2019-04-06-cs-constantine-esperance-de-tunis",
+    "competition": "Ligue des champions CAF — quart de finale aller",
+    "date": "2019-04-06",
+    "stade": "Stade Chahid-Hamlaoui",
+    "equipes": [
+      "CS Constantine",
+      "Espérance de Tunis"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Moez Ben Chérifia",
+        "poste": null
+      },
+      {
+        "nom": "Meskini",
+        "poste": null
+      },
+      {
+        "nom": "Aymen Ben Mohamed",
+        "poste": null
+      },
+      {
+        "nom": "Chamseddine Dhaouadi",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ali Yaâkoubi",
+        "poste": null
+      },
+      {
+        "nom": "Fousseny Coulibaly",
+        "poste": null
+      },
+      {
+        "nom": "Kom",
+        "poste": null
+      },
+      {
+        "nom": "Ghaylène Chaâlali",
+        "poste": null
+      },
+      {
+        "nom": "Anice Badri",
+        "poste": null
+      },
+      {
+        "nom": "Youcef Belaïli",
+        "poste": null
+      },
+      {
+        "nom": "Taha Yassine Khenissi",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2019/04/06/13222-csc-est-formation-rentrante"
+  },
+  {
+    "id": "2019-04-27-esperance-de-tunis-tp-mazembe",
+    "competition": "Ligue des champions CAF — demi-finale aller",
+    "date": "2019-04-27",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "TP Mazembe"
+    ],
+    "score": "1-0",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Moez Ben Chérifia",
+        "poste": null
+      },
+      {
+        "nom": "Meskini",
+        "poste": null
+      },
+      {
+        "nom": "Aymen Ben Mohamed",
+        "poste": null
+      },
+      {
+        "nom": "Chamseddine Dhaouadi",
+        "poste": null
+      },
+      {
+        "nom": "Khalil Chammam",
+        "poste": null
+      },
+      {
+        "nom": "Fousseny Coulibaly",
+        "poste": null
+      },
+      {
+        "nom": "Kom",
+        "poste": null
+      },
+      {
+        "nom": "Ghaylène Chaâlali",
+        "poste": null
+      },
+      {
+        "nom": "Hamdou Elhouni",
+        "poste": null
+      },
+      {
+        "nom": "Youcef Belaïli",
+        "poste": null
+      },
+      {
+        "nom": "Taha Yassine Khenissi",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2019/04/27/13264-est-tpm-formation-rentrante"
+  },
+  {
+    "id": "2019-05-04-tp-mazembe-esperance-de-tunis",
+    "competition": "Ligue des champions CAF — demi-finale retour",
+    "date": "2019-05-04",
+    "stade": "Stade TP Mazembe",
+    "equipes": [
+      "TP Mazembe",
+      "Espérance de Tunis"
+    ],
+    "score": "0-0",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Moez Ben Chérifia",
+        "poste": null
+      },
+      {
+        "nom": "Meskini",
+        "poste": null
+      },
+      {
+        "nom": "Aymen Ben Mohamed",
+        "poste": null
+      },
+      {
+        "nom": "Chamseddine Dhaouadi",
+        "poste": null
+      },
+      {
+        "nom": "Khalil Chammam",
+        "poste": null
+      },
+      {
+        "nom": "Fousseny Coulibaly",
+        "poste": null
+      },
+      {
+        "nom": "Kom",
+        "poste": null
+      },
+      {
+        "nom": "Ghaylène Chaâlali",
+        "poste": null
+      },
+      {
+        "nom": "Anice Badri",
+        "poste": null
+      },
+      {
+        "nom": "Youcef Belaïli",
+        "poste": null
+      },
+      {
+        "nom": "Taha Yassine Khenissi",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2019/05/04/13277-tpm-est-0-0-h%C3%A9ro%C3%AFques"
+  },
+  {
+    "id": "2019-05-24-wydad-casablanca-esperance-de-tunis",
+    "competition": "Ligue des champions CAF — finale aller",
+    "date": "2019-05-24",
+    "stade": "Stade Mohammed V",
+    "equipes": [
+      "Wydad Casablanca",
+      "Espérance de Tunis"
+    ],
+    "score": "1-1",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Moez Ben Chérifia",
+        "poste": null
+      },
+      {
+        "nom": "Sameh Derbali",
+        "poste": null
+      },
+      {
+        "nom": "Aymen Ben Mohamed",
+        "poste": null
+      },
+      {
+        "nom": "Chamseddine Dhaouadi",
+        "poste": null
+      },
+      {
+        "nom": "Khalil Chammam",
+        "poste": null
+      },
+      {
+        "nom": "Fousseny Coulibaly",
+        "poste": null
+      },
+      {
+        "nom": "Kom",
+        "poste": null
+      },
+      {
+        "nom": "Ghaylène Chaâlali",
+        "poste": null
+      },
+      {
+        "nom": "Anice Badri",
+        "poste": null
+      },
+      {
+        "nom": "Youcef Belaïli",
+        "poste": null
+      },
+      {
+        "nom": "Anatole Lokosa",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2019/05/24/13303-wac-est-formation-rentrante"
+  },
+  {
+    "id": "2019-05-31-esperance-de-tunis-wydad-casablanca",
+    "competition": "Ligue des champions CAF — finale retour",
+    "date": "2019-05-31",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "Wydad Casablanca"
+    ],
+    "score": "1-0",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Rami Jeridi",
+        "poste": null
+      },
+      {
+        "nom": "Sameh Derbali",
+        "poste": null
+      },
+      {
+        "nom": "Aymen Ben Mohamed",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ali Yaâkoubi",
+        "poste": null
+      },
+      {
+        "nom": "Khalil Chammam",
+        "poste": null
+      },
+      {
+        "nom": "Fousseny Coulibaly",
+        "poste": null
+      },
+      {
+        "nom": "Kom",
+        "poste": null
+      },
+      {
+        "nom": "Saad Bguir",
+        "poste": null
+      },
+      {
+        "nom": "Anice Badri",
+        "poste": null
+      },
+      {
+        "nom": "Youcef Belaïli",
+        "poste": null
+      },
+      {
+        "nom": "Taha Yassine Khenissi",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2019/05/31/13314-est-wac-formation-rentrante"
+  },
+  {
+    "id": "2019-11-30-raja-casablanca-esperance-de-tunis",
+    "competition": "Ligue des champions CAF — phase de groupes",
+    "date": "2019-11-30",
+    "stade": "Stade Mohammed V",
+    "equipes": [
+      "Raja Casablanca",
+      "Espérance de Tunis"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Moez Ben Chérifia",
+        "poste": null
+      },
+      {
+        "nom": "Sameh Derbali",
+        "poste": null
+      },
+      {
+        "nom": "Ilyes Chetti",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ali Yaâkoubi",
+        "poste": null
+      },
+      {
+        "nom": "Abdelkader Bedrane",
+        "poste": null
+      },
+      {
+        "nom": "Fousseny Coulibaly",
+        "poste": null
+      },
+      {
+        "nom": "Bonsu",
+        "poste": null
+      },
+      {
+        "nom": "Raouf Benguit",
+        "poste": null
+      },
+      {
+        "nom": "Anice Badri",
+        "poste": null
+      },
+      {
+        "nom": "Hamdou Elhouni",
+        "poste": null
+      },
+      {
+        "nom": "Ibrahim Ouattara",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2019/11/30/13507-rca-est-formation-rentrante"
+  },
+  {
+    "id": "2020-02-14-zamalek-esperance-de-tunis",
+    "competition": "Supercoupe de la CAF",
+    "date": "2020-02-14",
+    "stade": "Thani bin Jassim Stadium",
+    "equipes": [
+      "Zamalek",
+      "Espérance de Tunis"
+    ],
+    "score": "3-1",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Moez Ben Chérifia",
+        "poste": null
+      },
+      {
+        "nom": "Ilyes Chetti",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ali Yaâkoubi",
+        "poste": null
+      },
+      {
+        "nom": "Chamseddine Dhaouadi",
+        "poste": null
+      },
+      {
+        "nom": "Iheb Mbarki",
+        "poste": null
+      },
+      {
+        "nom": "Fousseny Coulibaly",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ali Ben Romdhane",
+        "poste": null
+      },
+      {
+        "nom": "Hamdou Elhouni",
+        "poste": null
+      },
+      {
+        "nom": "Raouf Benguit",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ali Ben Hammouda",
+        "poste": null
+      },
+      {
+        "nom": "Ibrahim Ouattara",
+        "poste": null
+      }
+    ],
+    "source_url": "https://english.ahram.org.eg/NewsContent/6/51/364321/Sports/Egyptian-Football/Match-facts-Egypts-Zamalek-v-Tunisias-Esperance-Af.aspx"
+  },
+  {
+    "id": "2020-03-11-as-sbikha-esperance-de-tunis",
+    "competition": "Coupe de Tunisie — seizième de finale",
+    "date": "2020-03-11",
+    "stade": "Stade de Sbikha",
+    "equipes": [
+      "AS Sbikha",
+      "Espérance de Tunis"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Rami Jeridi",
+        "poste": null
+      },
+      {
+        "nom": "Sameh Derbali",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Hamida",
+        "poste": null
+      },
+      {
+        "nom": "Khalil Chammam",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Amine Tougaï",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ali Ben Romdhane",
+        "poste": null
+      },
+      {
+        "nom": "Raouf Benguit",
+        "poste": null
+      },
+      {
+        "nom": "Mosrati",
+        "poste": null
+      },
+      {
+        "nom": "Bensaha",
+        "poste": null
+      },
+      {
+        "nom": "Abderrahmane Meziane",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ali Ben Hammouda",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2020/03/11/13673-assb-est-formation-rentrante"
+  },
+  {
+    "id": "2020-09-10-esperance-de-tunis-es-metlaoui",
+    "competition": "Ligue 1 tunisienne",
+    "date": "2020-09-10",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "ES Métlaoui"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Rami Jeridi",
+        "poste": null
+      },
+      {
+        "nom": "Sameh Derbali",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Hamida",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ali Yaâkoubi",
+        "poste": null
+      },
+      {
+        "nom": "Abdelkader Bedrane",
+        "poste": null
+      },
+      {
+        "nom": "Bonsu",
+        "poste": null
+      },
+      {
+        "nom": "Bensaha",
+        "poste": null
+      },
+      {
+        "nom": "Mosrati",
+        "poste": null
+      },
+      {
+        "nom": "Berrima",
+        "poste": null
+      },
+      {
+        "nom": "Abderrahmane Meziane",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ali Ben Hammouda",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2020/09/10/13783-est-esm-formation-rentrante"
+  },
+  {
+    "id": "2020-12-06-esperance-de-tunis-as-soliman",
+    "competition": "Ligue 1 tunisienne",
+    "date": "2020-12-06",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "AS Soliman"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Moez Ben Chérifia",
+        "poste": null
+      },
+      {
+        "nom": "Hammam Naguez",
+        "poste": null
+      },
+      {
+        "nom": "Ilyes Chetti",
+        "poste": null
+      },
+      {
+        "nom": "Abdelkader Bedrane",
+        "poste": null
+      },
+      {
+        "nom": "Khalil Chammam",
+        "poste": null
+      },
+      {
+        "nom": "Fousseny Coulibaly",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ali Ben Romdhane",
+        "poste": null
+      },
+      {
+        "nom": "Ghaylène Chaâlali",
+        "poste": null
+      },
+      {
+        "nom": "Marzouki",
+        "poste": null
+      },
+      {
+        "nom": "Hamdou Elhouni",
+        "poste": null
+      },
+      {
+        "nom": "Taha Yassine Khenissi",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2020/12/06/13844-est-ass-formation-rentrante"
+  },
+  {
+    "id": "2020-12-23-al-ahly-benghazi-esperance-de-tunis",
+    "competition": "Ligue des champions CAF — tour préliminaire",
+    "date": "2020-12-23",
+    "stade": "Petrosport Stadium",
+    "equipes": [
+      "Al Ahly Benghazi",
+      "Espérance de Tunis"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Moez Ben Chérifia",
+        "poste": null
+      },
+      {
+        "nom": "Hammam Naguez",
+        "poste": null
+      },
+      {
+        "nom": "Ilyes Chetti",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ali Yaâkoubi",
+        "poste": null
+      },
+      {
+        "nom": "Abdelkader Bedrane",
+        "poste": null
+      },
+      {
+        "nom": "Fousseny Coulibaly",
+        "poste": null
+      },
+      {
+        "nom": "Abderrahmane Meziane",
+        "poste": null
+      },
+      {
+        "nom": "Ghaylène Chaâlali",
+        "poste": null
+      },
+      {
+        "nom": "Marzouki",
+        "poste": null
+      },
+      {
+        "nom": "Hamdou Elhouni",
+        "poste": null
+      },
+      {
+        "nom": "Taha Yassine Khenissi",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2020/12/23/13871-alsc-est-formation-rentrante"
+  },
+  {
+    "id": "2021-02-23-mc-alger-esperance-de-tunis",
+    "competition": "Ligue des champions CAF — phase de groupes",
+    "date": "2021-02-23",
+    "stade": "Stade du 5-Juillet-1962",
+    "equipes": [
+      "MC Alger",
+      "Espérance de Tunis"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Farouk Ben Mustapha",
+        "poste": null
+      },
+      {
+        "nom": "Hammam Naguez",
+        "poste": null
+      },
+      {
+        "nom": "Ilyes Chetti",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ali Yaâkoubi",
+        "poste": null
+      },
+      {
+        "nom": "Abdelkader Bedrane",
+        "poste": null
+      },
+      {
+        "nom": "Fousseny Coulibaly",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ali Ben Romdhane",
+        "poste": null
+      },
+      {
+        "nom": "Raouf Benguit",
+        "poste": null
+      },
+      {
+        "nom": "Taha Yassine Tougui",
+        "poste": null
+      },
+      {
+        "nom": "Anice Badri",
+        "poste": null
+      },
+      {
+        "nom": "Abdul Basit",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2021/02/23/13981-mca-est-formation-rentrante"
+  },
+  {
+    "id": "2021-03-06-esperance-de-tunis-zamalek",
+    "competition": "Ligue des champions CAF — phase de groupes",
+    "date": "2021-03-06",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "Zamalek"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Farouk Ben Mustapha",
+        "poste": null
+      },
+      {
+        "nom": "Hammam Naguez",
+        "poste": null
+      },
+      {
+        "nom": "Ilyes Chetti",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ali Yaâkoubi",
+        "poste": null
+      },
+      {
+        "nom": "Abdelkader Bedrane",
+        "poste": null
+      },
+      {
+        "nom": "Fousseny Coulibaly",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ali Ben Romdhane",
+        "poste": null
+      },
+      {
+        "nom": "Raouf Benguit",
+        "poste": null
+      },
+      {
+        "nom": "Taha Yassine Tougui",
+        "poste": null
+      },
+      {
+        "nom": "Hamdou Elhouni",
+        "poste": null
+      },
+      {
+        "nom": "Abdul Basit",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2021/03/06/13997-est-zsc-formation-rentrante"
+  },
+  {
+    "id": "2021-06-26-al-ahly-esperance-de-tunis",
+    "competition": "Ligue des champions CAF — demi-finale retour",
+    "date": "2021-06-26",
+    "stade": "Stade Al Salam",
+    "equipes": [
+      "Al Ahly",
+      "Espérance de Tunis"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Moez Ben Chérifia",
+        "poste": null
+      },
+      {
+        "nom": "Hammam Naguez",
+        "poste": null
+      },
+      {
+        "nom": "Ilyes Chetti",
+        "poste": null
+      },
+      {
+        "nom": "Abdelkader Bedrane",
+        "poste": null
+      },
+      {
+        "nom": "Khalil Chammam",
+        "poste": null
+      },
+      {
+        "nom": "Fousseny Coulibaly",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ali Ben Romdhane",
+        "poste": null
+      },
+      {
+        "nom": "Raouf Benguit",
+        "poste": null
+      },
+      {
+        "nom": "Anice Badri",
+        "poste": null
+      },
+      {
+        "nom": "Hamdou Elhouni",
+        "poste": null
+      },
+      {
+        "nom": "Taha Yassine Tougui",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2021/06/26/14187-asc-est-formation-rentrante"
+  },
+  {
+    "id": "2022-02-26-esperance-de-tunis-etoile-du-sahel",
+    "competition": "Ligue des champions CAF — phase de groupes",
+    "date": "2022-02-26",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "Étoile du Sahel"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Moez Ben Chérifia",
+        "poste": null
+      },
+      {
+        "nom": "Machmoum",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Hamida",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Amine Tougaï",
+        "poste": null
+      },
+      {
+        "nom": "Amamou",
+        "poste": null
+      },
+      {
+        "nom": "Ghaylène Chaâlali",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ali Ben Romdhane",
+        "poste": null
+      },
+      {
+        "nom": "Bougrine",
+        "poste": null
+      },
+      {
+        "nom": "Arfaoui",
+        "poste": null
+      },
+      {
+        "nom": "Iwuala",
+        "poste": null
+      },
+      {
+        "nom": "Eduwo",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2022/02/26/14374-est-ess-formation-rentrante"
+  },
+  {
+    "id": "2022-04-18-es-metlaoui-esperance-de-tunis",
+    "competition": "Ligue 1 tunisienne",
+    "date": "2022-04-18",
+    "stade": "Stade municipal de Métlaoui",
+    "equipes": [
+      "ES Métlaoui",
+      "Espérance de Tunis"
+    ],
+    "score": "1-2",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Sedki Debchi",
+        "poste": null
+      },
+      {
+        "nom": "Machmoum",
+        "poste": null
+      },
+      {
+        "nom": "Mahrsi",
+        "poste": null
+      },
+      {
+        "nom": "Sameh Derbali",
+        "poste": null
+      },
+      {
+        "nom": "Amamou",
+        "poste": null
+      },
+      {
+        "nom": "Wahabi",
+        "poste": null
+      },
+      {
+        "nom": "Triki",
+        "poste": null
+      },
+      {
+        "nom": "Anice Badri",
+        "poste": null
+      },
+      {
+        "nom": "Mimouni",
+        "poste": null
+      },
+      {
+        "nom": "Koffi",
+        "poste": null
+      },
+      {
+        "nom": "Marzouki",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2022/04/18/14447-esm-est-formation-rentrante"
+  },
+  {
+    "id": "2022-05-08-club-africain-esperance-de-tunis",
+    "competition": "Ligue 1 tunisienne — play-offs, derby",
+    "date": "2022-05-08",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Club Africain",
+      "Espérance de Tunis"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Sedki Debchi",
+        "poste": null
+      },
+      {
+        "nom": "Fedaâ",
+        "poste": null
+      },
+      {
+        "nom": "Ilyes Chetti",
+        "poste": null
+      },
+      {
+        "nom": "Khalil Chammam",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Amine Tougaï",
+        "poste": null
+      },
+      {
+        "nom": "Fousseny Coulibaly",
+        "poste": null
+      },
+      {
+        "nom": "Ghaylène Chaâlali",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ali Ben Romdhane",
+        "poste": null
+      },
+      {
+        "nom": "Bougrine",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ali Ben Hammouda",
+        "poste": null
+      },
+      {
+        "nom": "Eduwo",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2022/05/08/14469-ca-est-formation-rentrante"
+  },
+  {
+    "id": "2022-06-20-esperance-de-tunis-club-africain",
+    "competition": "Ligue 1 tunisienne — play-offs, derby",
+    "date": "2022-06-20",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "Club Africain"
+    ],
+    "score": "3-1",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Sedki Debchi",
+        "poste": null
+      },
+      {
+        "nom": "Machmoum",
+        "poste": null
+      },
+      {
+        "nom": "Ilyes Chetti",
+        "poste": null
+      },
+      {
+        "nom": "Abdelkader Bedrane",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Amine Tougaï",
+        "poste": null
+      },
+      {
+        "nom": "Fousseny Coulibaly",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ali Ben Romdhane",
+        "poste": null
+      },
+      {
+        "nom": "Bougrine",
+        "poste": null
+      },
+      {
+        "nom": "Anice Badri",
+        "poste": null
+      },
+      {
+        "nom": "Hamdou Elhouni",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ali Ben Hammouda",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2022/06/20/14511-est-ca-3-1-un-beau-derby"
+  },
+  {
+    "id": "2023-01-12-esperance-de-tunis-etoile-du-sahel",
+    "competition": "Ligue 1 tunisienne",
+    "date": "2023-01-12",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "Étoile du Sahel"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Sedki Debchi",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Ali",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Hamida",
+        "poste": null
+      },
+      {
+        "nom": "Amamou",
+        "poste": null
+      },
+      {
+        "nom": "Yassine Meriah",
+        "poste": null
+      },
+      {
+        "nom": "Fousseny Coulibaly",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ali Ben Romdhane",
+        "poste": null
+      },
+      {
+        "nom": "Bougrine",
+        "poste": null
+      },
+      {
+        "nom": "Anice Badri",
+        "poste": null
+      },
+      {
+        "nom": "Hamdou Elhouni",
+        "poste": null
+      },
+      {
+        "nom": "Benayad",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2023/01/12/14636-est-ess-formation-rentrante"
+  },
+  {
+    "id": "2023-01-30-etoile-du-sahel-esperance-de-tunis",
+    "competition": "Ligue 1 tunisienne",
+    "date": "2023-01-30",
+    "stade": "Stade Olympique de Sousse",
+    "equipes": [
+      "Étoile du Sahel",
+      "Espérance de Tunis"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Moez Ben Chérifia",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Ali",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Hamida",
+        "poste": null
+      },
+      {
+        "nom": "Amamou",
+        "poste": null
+      },
+      {
+        "nom": "Yassine Meriah",
+        "poste": null
+      },
+      {
+        "nom": "Fousseny Coulibaly",
+        "poste": null
+      },
+      {
+        "nom": "Bougrine",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ali Ben Romdhane",
+        "poste": null
+      },
+      {
+        "nom": "Anice Badri",
+        "poste": null
+      },
+      {
+        "nom": "Hamdou Elhouni",
+        "poste": null
+      },
+      {
+        "nom": "Benayad",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2023/01/30/14655-ess-est-formation-rentrante"
+  },
+  {
+    "id": "2023-02-25-esperance-de-tunis-zamalek",
+    "competition": "Ligue des champions CAF — phase de groupes",
+    "date": "2023-02-25",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "Zamalek"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Moez Ben Chérifia",
+        "poste": null
+      },
+      {
+        "nom": "Bouchniba",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Hamida",
+        "poste": null
+      },
+      {
+        "nom": "Yassine Meriah",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Amine Tougaï",
+        "poste": null
+      },
+      {
+        "nom": "Ghaylène Chaâlali",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ali Ben Romdhane",
+        "poste": null
+      },
+      {
+        "nom": "Bougrine",
+        "poste": null
+      },
+      {
+        "nom": "Anice Badri",
+        "poste": null
+      },
+      {
+        "nom": "Hamdou Elhouni",
+        "poste": null
+      },
+      {
+        "nom": "Ben Hammouda",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/amp/2023/02/25/14697-est-zsc-formation-rentrante"
+  },
+  {
+    "id": "2023-04-13-esperance-de-tunis-stade-tunisien",
+    "competition": "Coupe de Tunisie — demi-finale",
+    "date": "2023-04-13",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "Stade Tunisien"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Sedki Debchi",
+        "poste": null
+      },
+      {
+        "nom": "Bouchniba",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Hamida",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Amine Tougaï",
+        "poste": null
+      },
+      {
+        "nom": "Yassine Meriah",
+        "poste": null
+      },
+      {
+        "nom": "Fousseny Coulibaly",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ali Ben Romdhane",
+        "poste": null
+      },
+      {
+        "nom": "Zaddem",
+        "poste": null
+      },
+      {
+        "nom": "Benayad",
+        "poste": null
+      },
+      {
+        "nom": "Hamdou Elhouni",
+        "poste": null
+      },
+      {
+        "nom": "Ben Hammouda",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2023/04/13/14763-est-st-formation-rentrante"
+  },
+  {
+    "id": "2023-04-29-esperance-de-tunis-js-kabylie",
+    "competition": "Ligue des champions CAF — quart de finale retour",
+    "date": "2023-04-29",
+    "stade": "Stade Olympique de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "JS Kabylie"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Moez Ben Chérifia",
+        "poste": null
+      },
+      {
+        "nom": "Bouchniba",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Hamida",
+        "poste": null
+      },
+      {
+        "nom": "Amamou",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Amine Tougaï",
+        "poste": null
+      },
+      {
+        "nom": "Yassine Meriah",
+        "poste": null
+      },
+      {
+        "nom": "Fousseny Coulibaly",
+        "poste": null
+      },
+      {
+        "nom": "Zaddem",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ali Ben Romdhane",
+        "poste": null
+      },
+      {
+        "nom": "Bougrine",
+        "poste": null
+      },
+      {
+        "nom": "Ben Hammouda",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2023/04/29/14797-est-jsk-formation-rentrante"
+  },
+  {
+    "id": "2023-05-07-club-africain-esperance-de-tunis",
+    "competition": "Ligue 1 tunisienne — play-offs, derby",
+    "date": "2023-05-07",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Club Africain",
+      "Espérance de Tunis"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Moez Ben Chérifia",
+        "poste": null
+      },
+      {
+        "nom": "Bouchniba",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Hamida",
+        "poste": null
+      },
+      {
+        "nom": "Yassine Meriah",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Amine Tougaï",
+        "poste": null
+      },
+      {
+        "nom": "Fousseny Coulibaly",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ali Ben Romdhane",
+        "poste": null
+      },
+      {
+        "nom": "Bougrine",
+        "poste": null
+      },
+      {
+        "nom": "Arfaoui",
+        "poste": null
+      },
+      {
+        "nom": "Anice Badri",
+        "poste": null
+      },
+      {
+        "nom": "Ben Hammouda",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2023/05/07/14813-ca-est-formation-rentrante"
+  },
+  {
+    "id": "2023-05-19-al-ahly-esperance-de-tunis",
+    "competition": "Ligue des champions CAF — demi-finale retour",
+    "date": "2023-05-19",
+    "stade": "Cairo International Stadium",
+    "equipes": [
+      "Al Ahly",
+      "Espérance de Tunis"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Sedki Debchi",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Ali",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Hamida",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Amine Tougaï",
+        "poste": null
+      },
+      {
+        "nom": "Yassine Meriah",
+        "poste": null
+      },
+      {
+        "nom": "Fousseny Coulibaly",
+        "poste": null
+      },
+      {
+        "nom": "Wahabi",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ali Ben Romdhane",
+        "poste": null
+      },
+      {
+        "nom": "Anice Badri",
+        "poste": null
+      },
+      {
+        "nom": "Arfaoui",
+        "poste": null
+      },
+      {
+        "nom": "Ben Hammouda",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2023/05/19/14834-ahly-est-formation-rentrante"
+  },
+  {
+    "id": "2023-05-28-esperance-de-tunis-olympique-beja",
+    "competition": "Coupe de Tunisie — finale",
+    "date": "2023-05-28",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "Olympique Béja"
+    ],
+    "score": "0-1",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Sedki Debchi",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Ali",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Hamida",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Amine Tougaï",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ali Yaâkoubi",
+        "poste": null
+      },
+      {
+        "nom": "Fousseny Coulibaly",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ali Ben Romdhane",
+        "poste": null
+      },
+      {
+        "nom": "Bougrine",
+        "poste": null
+      },
+      {
+        "nom": "Arfaoui",
+        "poste": null
+      },
+      {
+        "nom": "Anice Badri",
+        "poste": null
+      },
+      {
+        "nom": "Ben Hammouda",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2023/05/28/14848-est-ob-formation-rentrante"
+  },
+  {
+    "id": "2023-06-27-esperance-de-tunis-club-africain",
+    "competition": "Ligue 1 tunisienne — play-offs, derby",
+    "date": "2023-06-27",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "Club Africain"
+    ],
+    "score": "0-0",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Amenallah Memmiche",
+        "poste": null
+      },
+      {
+        "nom": "Bouchniba",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Hamida",
+        "poste": null
+      },
+      {
+        "nom": "Yassine Meriah",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Amine Tougaï",
+        "poste": null
+      },
+      {
+        "nom": "Ayeb",
+        "poste": null
+      },
+      {
+        "nom": "Wahabi",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ali Ben Romdhane",
+        "poste": null
+      },
+      {
+        "nom": "Fousseny Coulibaly",
+        "poste": null
+      },
+      {
+        "nom": "Hamdou Elhouni",
+        "poste": null
+      },
+      {
+        "nom": "Ben Hammouda",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2023/06/27/14882-est-ca-formation-rentrante"
+  },
+  {
+    "id": "2023-08-02-esperance-de-tunis-cs-sfaxien",
+    "competition": "Coupe arabe des clubs — King Salman Cup",
+    "date": "2023-08-02",
+    "stade": "Stade du Roi-Saoud, Al Baha",
+    "equipes": [
+      "Espérance de Tunis",
+      "CS Sfaxien"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Amenallah Memmiche",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Ali",
+        "poste": null
+      },
+      {
+        "nom": "Shili",
+        "poste": null
+      },
+      {
+        "nom": "Yassine Meriah",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Amine Tougaï",
+        "poste": null
+      },
+      {
+        "nom": "Oumarou",
+        "poste": null
+      },
+      {
+        "nom": "Houssem Tka",
+        "poste": null
+      },
+      {
+        "nom": "Bougrine",
+        "poste": null
+      },
+      {
+        "nom": "Shararah",
+        "poste": null
+      },
+      {
+        "nom": "Bouguerra",
+        "poste": null
+      },
+      {
+        "nom": "Ben Hammouda",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2023/08/02/14927-est-css-formation-rentrante"
+  },
+  {
+    "id": "2023-10-29-wydad-casablanca-esperance-de-tunis",
+    "competition": "African Football League — demi-finale aller",
+    "date": "2023-10-29",
+    "stade": "Stade Mohammed V",
+    "equipes": [
+      "Wydad Casablanca",
+      "Espérance de Tunis"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Moez Ben Chérifia",
+        "poste": null
+      },
+      {
+        "nom": "Bouchniba",
+        "poste": null
+      },
+      {
+        "nom": "Shili",
+        "poste": null
+      },
+      {
+        "nom": "Yassine Meriah",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Amine Tougaï",
+        "poste": null
+      },
+      {
+        "nom": "Ouahabi",
+        "poste": null
+      },
+      {
+        "nom": "Ogbelu",
+        "poste": null
+      },
+      {
+        "nom": "Houssem Tka",
+        "poste": null
+      },
+      {
+        "nom": "Ghacha",
+        "poste": null
+      },
+      {
+        "nom": "Bouguerra",
+        "poste": null
+      },
+      {
+        "nom": "Rodrigues",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2023/10/29/15009-wac-est-formation-rentrante"
+  },
+  {
+    "id": "2023-12-09-esperance-de-tunis-petro-atletico",
+    "competition": "Ligue des champions CAF — phase de groupes",
+    "date": "2023-12-09",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "Petro Atlético"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Amenallah Memmiche",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Ali",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Hamida",
+        "poste": null
+      },
+      {
+        "nom": "Yassine Meriah",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Amine Tougaï",
+        "poste": null
+      },
+      {
+        "nom": "Ouahabi",
+        "poste": null
+      },
+      {
+        "nom": "Houssem Tka",
+        "poste": null
+      },
+      {
+        "nom": "Yan Sasse",
+        "poste": null
+      },
+      {
+        "nom": "Ghacha",
+        "poste": null
+      },
+      {
+        "nom": "Bouguerra",
+        "poste": null
+      },
+      {
+        "nom": "Rodrigo Rodrigues",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2023/12/09/15053-est-apl-formation-rentrante"
+  },
+  {
+    "id": "2024-04-20-esperance-de-tunis-mamelodi-sundowns",
+    "competition": "Ligue des champions CAF — demi-finale aller",
+    "date": "2024-04-20",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "Mamelodi Sundowns"
+    ],
+    "score": "1-0",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Amenallah Memmiche",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Ali",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Hamida",
+        "poste": null
+      },
+      {
+        "nom": "Yassine Meriah",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Amine Tougaï",
+        "poste": null
+      },
+      {
+        "nom": "Roger Aholou",
+        "poste": null
+      },
+      {
+        "nom": "Ghaylène Chaâlali",
+        "poste": null
+      },
+      {
+        "nom": "Houssem Tka",
+        "poste": null
+      },
+      {
+        "nom": "Yan Sasse",
+        "poste": null
+      },
+      {
+        "nom": "Ghacha",
+        "poste": null
+      },
+      {
+        "nom": "Rodrigo Rodrigues",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/en/news/2024/04/20/15167-est-msfc-confirmed-lineup"
+  },
+  {
+    "id": "2024-04-26-mamelodi-sundowns-esperance-de-tunis",
+    "competition": "Ligue des champions CAF — demi-finale retour",
+    "date": "2024-04-26",
+    "stade": "Loftus Versfeld Stadium",
+    "equipes": [
+      "Mamelodi Sundowns",
+      "Espérance de Tunis"
+    ],
+    "score": "0-1",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Amenallah Memmiche",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Ali",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Hamida",
+        "poste": null
+      },
+      {
+        "nom": "Yassine Meriah",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Amine Tougaï",
+        "poste": null
+      },
+      {
+        "nom": "Roger Aholou",
+        "poste": null
+      },
+      {
+        "nom": "Ghaylène Chaâlali",
+        "poste": null
+      },
+      {
+        "nom": "Houssem Tka",
+        "poste": null
+      },
+      {
+        "nom": "Yan Sasse",
+        "poste": null
+      },
+      {
+        "nom": "Ghacha",
+        "poste": null
+      },
+      {
+        "nom": "Rodrigo Rodrigues",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/en/news/2024/04/25/15178-msfc-est-confirmed-lineup"
+  },
+  {
+    "id": "2024-05-01-esperance-de-tunis-cs-sfaxien",
+    "competition": "Ligue 1 tunisienne — play-offs",
+    "date": "2024-05-01",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "CS Sfaxien"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Amenallah Memmiche",
+        "poste": null
+      },
+      {
+        "nom": "Bouchniba",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Hamida",
+        "poste": null
+      },
+      {
+        "nom": "Yassine Meriah",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Amine Tougaï",
+        "poste": null
+      },
+      {
+        "nom": "Roger Aholou",
+        "poste": null
+      },
+      {
+        "nom": "Ghaylène Chaâlali",
+        "poste": null
+      },
+      {
+        "nom": "Houssem Tka",
+        "poste": null
+      },
+      {
+        "nom": "Yan Sasse",
+        "poste": null
+      },
+      {
+        "nom": "Bouguerra",
+        "poste": null
+      },
+      {
+        "nom": "Rodrigo Rodrigues",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/en/news/2024/05/01/15191-est-vs-css-confirmed-lineup"
+  },
+  {
+    "id": "2024-05-05-stade-tunisien-esperance-de-tunis",
+    "competition": "Ligue 1 tunisienne — play-offs",
+    "date": "2024-05-05",
+    "stade": "Stade Hédi-Enneifer",
+    "equipes": [
+      "Stade Tunisien",
+      "Espérance de Tunis"
+    ],
+    "score": "2-0",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Amenallah Memmiche",
+        "poste": null
+      },
+      {
+        "nom": "Bouchniba",
+        "poste": null
+      },
+      {
+        "nom": "Shili",
+        "poste": null
+      },
+      {
+        "nom": "Yassine Meriah",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Amine Tougaï",
+        "poste": null
+      },
+      {
+        "nom": "Ogbelu",
+        "poste": null
+      },
+      {
+        "nom": "Derbali",
+        "poste": null
+      },
+      {
+        "nom": "Ayeb",
+        "poste": null
+      },
+      {
+        "nom": "Yan Sasse",
+        "poste": null
+      },
+      {
+        "nom": "Ghacha",
+        "poste": null
+      },
+      {
+        "nom": "Ben Hammouda",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/en/news/2024/05/05/15201-st-vs-est-confirmed-lineup"
+  },
+  {
+    "id": "2024-05-08-oc-kerkennah-esperance-de-tunis",
+    "competition": "Coupe de Tunisie — seizième de finale",
+    "date": "2024-05-08",
+    "stade": "Stade Taïeb-Mhiri",
+    "equipes": [
+      "OC Kerkennah",
+      "Espérance de Tunis"
+    ],
+    "score": "2-1",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Moez Ben Chérifia",
+        "poste": null
+      },
+      {
+        "nom": "Bouchniba",
+        "poste": null
+      },
+      {
+        "nom": "Shili",
+        "poste": null
+      },
+      {
+        "nom": "Amamou",
+        "poste": null
+      },
+      {
+        "nom": "Smiri",
+        "poste": null
+      },
+      {
+        "nom": "Ouahabi",
+        "poste": null
+      },
+      {
+        "nom": "Derbali",
+        "poste": null
+      },
+      {
+        "nom": "Ayeb",
+        "poste": null
+      },
+      {
+        "nom": "Triki",
+        "poste": null
+      },
+      {
+        "nom": "Bouguerra",
+        "poste": null
+      },
+      {
+        "nom": "Ben Hammouda",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/en/news/2024/05/08/15210-ock-vs-est-confirmed-lineup"
+  },
+  {
+    "id": "2024-05-12-esperance-de-tunis-etoile-du-sahel",
+    "competition": "Ligue 1 tunisienne — play-offs",
+    "date": "2024-05-12",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "Étoile du Sahel"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Amenallah Memmiche",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Ali",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Hamida",
+        "poste": null
+      },
+      {
+        "nom": "Yassine Meriah",
+        "poste": null
+      },
+      {
+        "nom": "Ouahabi",
+        "poste": null
+      },
+      {
+        "nom": "Roger Aholou",
+        "poste": null
+      },
+      {
+        "nom": "Ghaylène Chaâlali",
+        "poste": null
+      },
+      {
+        "nom": "Houssem Tka",
+        "poste": null
+      },
+      {
+        "nom": "Yan Sasse",
+        "poste": null
+      },
+      {
+        "nom": "Ghacha",
+        "poste": null
+      },
+      {
+        "nom": "Rodrigo Rodrigues",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/en/news/2024/05/11/15218-est-vs-ess-confirmed-lineup"
+  },
+  {
+    "id": "2024-05-18-esperance-de-tunis-al-ahly",
+    "competition": "Ligue des champions CAF — finale aller",
+    "date": "2024-05-18",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "Al Ahly"
+    ],
+    "score": "0-0",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Amenallah Memmiche",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Ali",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Hamida",
+        "poste": null
+      },
+      {
+        "nom": "Yassine Meriah",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Amine Tougaï",
+        "poste": null
+      },
+      {
+        "nom": "Roger Aholou",
+        "poste": null
+      },
+      {
+        "nom": "Ghaylène Chaâlali",
+        "poste": null
+      },
+      {
+        "nom": "Houssem Tka",
+        "poste": null
+      },
+      {
+        "nom": "Yan Sasse",
+        "poste": null
+      },
+      {
+        "nom": "Ghacha",
+        "poste": null
+      },
+      {
+        "nom": "Rodrigo Rodrigues",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/en/news/2024/05/18/15230-est-ahly-confirmed-lineup"
+  },
+  {
+    "id": "2024-05-25-al-ahly-esperance-de-tunis",
+    "competition": "Ligue des champions CAF — finale retour",
+    "date": "2024-05-25",
+    "stade": "Cairo International Stadium",
+    "equipes": [
+      "Al Ahly",
+      "Espérance de Tunis"
+    ],
+    "score": "1-0",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Amenallah Memmiche",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Ali",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Hamida",
+        "poste": null
+      },
+      {
+        "nom": "Yassine Meriah",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Amine Tougaï",
+        "poste": null
+      },
+      {
+        "nom": "Roger Aholou",
+        "poste": null
+      },
+      {
+        "nom": "Ghaylène Chaâlali",
+        "poste": null
+      },
+      {
+        "nom": "Houssem Tka",
+        "poste": null
+      },
+      {
+        "nom": "Yan Sasse",
+        "poste": null
+      },
+      {
+        "nom": "Ghacha",
+        "poste": null
+      },
+      {
+        "nom": "Rodrigo Rodrigues",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/en/news/2024/05/25/15241-ahly-est-confirmed-lineup"
+  },
+  {
+    "id": "2024-06-02-club-africain-esperance-de-tunis",
+    "competition": "Ligue 1 tunisienne — play-offs, derby",
+    "date": "2024-06-02",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Club Africain",
+      "Espérance de Tunis"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Amenallah Memmiche",
+        "poste": null
+      },
+      {
+        "nom": "Bouchniba",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Hamida",
+        "poste": null
+      },
+      {
+        "nom": "Yassine Meriah",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Amine Tougaï",
+        "poste": null
+      },
+      {
+        "nom": "Roger Aholou",
+        "poste": null
+      },
+      {
+        "nom": "Ghaylène Chaâlali",
+        "poste": null
+      },
+      {
+        "nom": "Houssem Tka",
+        "poste": null
+      },
+      {
+        "nom": "Yan Sasse",
+        "poste": null
+      },
+      {
+        "nom": "Bouguerra",
+        "poste": null
+      },
+      {
+        "nom": "Rodrigo Rodrigues",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/en/news/2024/06/02/15252-ca-vs-est-confirmed-lineup"
+  },
+  {
+    "id": "2024-06-15-esperance-de-tunis-us-monastir",
+    "competition": "Ligue 1 tunisienne — play-offs",
+    "date": "2024-06-15",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "US Monastir"
+    ],
+    "score": "2-0",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Moez Ben Chérifia",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Ali",
+        "poste": null
+      },
+      {
+        "nom": "Bouchniba",
+        "poste": null
+      },
+      {
+        "nom": "Yassine Meriah",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Amine Tougaï",
+        "poste": null
+      },
+      {
+        "nom": "Roger Aholou",
+        "poste": null
+      },
+      {
+        "nom": "Ayeb",
+        "poste": null
+      },
+      {
+        "nom": "Houssem Tka",
+        "poste": null
+      },
+      {
+        "nom": "Yan Sasse",
+        "poste": null
+      },
+      {
+        "nom": "Bouguerra",
+        "poste": null
+      },
+      {
+        "nom": "Rodrigo Rodrigues",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/en/news/2024/06/15/15264-est-vs-usmo-confirmed-lineup"
+  },
+  {
+    "id": "2024-06-20-cs-sfaxien-esperance-de-tunis",
+    "competition": "Ligue 1 tunisienne — play-offs",
+    "date": "2024-06-20",
+    "stade": "Stade Taïeb-Mhiri",
+    "equipes": [
+      "CS Sfaxien",
+      "Espérance de Tunis"
+    ],
+    "score": "0-0",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Amenallah Memmiche",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Ali",
+        "poste": null
+      },
+      {
+        "nom": "Bouchniba",
+        "poste": null
+      },
+      {
+        "nom": "Yassine Meriah",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Hamida",
+        "poste": null
+      },
+      {
+        "nom": "Roger Aholou",
+        "poste": null
+      },
+      {
+        "nom": "Houssem Tka",
+        "poste": null
+      },
+      {
+        "nom": "Ogbelu",
+        "poste": null
+      },
+      {
+        "nom": "Andre Bukia",
+        "poste": null
+      },
+      {
+        "nom": "Bouguerra",
+        "poste": null
+      },
+      {
+        "nom": "Ben Hammouda",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/en/news/2024/06/19/15274-css-vs-est-confirmed-lineup"
+  },
+  {
+    "id": "2024-08-31-esperance-de-tunis-us-tataouine",
+    "competition": "Ligue 1 tunisienne",
+    "date": "2024-08-31",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "US Tataouine"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Amenallah Memmiche",
+        "poste": null
+      },
+      {
+        "nom": "Bouchniba",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Hamida",
+        "poste": null
+      },
+      {
+        "nom": "Yassine Meriah",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Amine Tougaï",
+        "poste": null
+      },
+      {
+        "nom": "Roger Aholou",
+        "poste": null
+      },
+      {
+        "nom": "Derbali",
+        "poste": null
+      },
+      {
+        "nom": "Houssem Tka",
+        "poste": null
+      },
+      {
+        "nom": "Yan Sasse",
+        "poste": null
+      },
+      {
+        "nom": "Youcef Belaïli",
+        "poste": null
+      },
+      {
+        "nom": "Abdelli",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/en/news/2024/08/31/15315-est-vs-ust-confirmed-lineup"
+  },
+  {
+    "id": "2024-11-26-esperance-de-tunis-djoliba-ac",
+    "competition": "Ligue des champions CAF — phase de groupes",
+    "date": "2024-11-26",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "Djoliba AC"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Amenallah Memmiche",
+        "poste": null
+      },
+      {
+        "nom": "Bouchniba",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Hamida",
+        "poste": null
+      },
+      {
+        "nom": "Hamza Jelassi",
+        "poste": null
+      },
+      {
+        "nom": "Yassine Meriah",
+        "poste": null
+      },
+      {
+        "nom": "Roger Aholou",
+        "poste": null
+      },
+      {
+        "nom": "Houssem Tka",
+        "poste": null
+      },
+      {
+        "nom": "Konaté",
+        "poste": null
+      },
+      {
+        "nom": "Mokwana",
+        "poste": null
+      },
+      {
+        "nom": "Youcef Belaïli",
+        "poste": null
+      },
+      {
+        "nom": "Rodrigo Rodrigues",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/en/news/2024/11/26/15387-est-dac-confirmed-lineup"
+  },
+  {
+    "id": "2025-01-05-pyramids-fc-esperance-de-tunis",
+    "competition": "Ligue des champions CAF — phase de groupes",
+    "date": "2025-01-05",
+    "stade": "30 June Stadium",
+    "equipes": [
+      "Pyramids FC",
+      "Espérance de Tunis"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Amenallah Memmiche",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Ali",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Hamida",
+        "poste": null
+      },
+      {
+        "nom": "Hamza Jelassi",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Amine Tougaï",
+        "poste": null
+      },
+      {
+        "nom": "Roger Aholou",
+        "poste": null
+      },
+      {
+        "nom": "Houssem Tka",
+        "poste": null
+      },
+      {
+        "nom": "Konaté",
+        "poste": null
+      },
+      {
+        "nom": "Yan Sasse",
+        "poste": null
+      },
+      {
+        "nom": "Youcef Belaïli",
+        "poste": null
+      },
+      {
+        "nom": "Elias Mokwana",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/en/news/2025/01/05/15441-pfc-est-confirmed-lineup"
+  },
+  {
+    "id": "2025-01-18-esperance-de-tunis-gd-sagrada-esperanca",
+    "competition": "Ligue des champions CAF — phase de groupes",
+    "date": "2025-01-18",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "GD Sagrada Esperança"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Bechir Ben Saïd",
+        "poste": null
+      },
+      {
+        "nom": "Bouzaïène",
+        "poste": null
+      },
+      {
+        "nom": "Ben Mohamed",
+        "poste": null
+      },
+      {
+        "nom": "Smiri",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Amine Tougaï",
+        "poste": null
+      },
+      {
+        "nom": "Roger Aholou",
+        "poste": null
+      },
+      {
+        "nom": "Ogbelu",
+        "poste": null
+      },
+      {
+        "nom": "Konaté",
+        "poste": null
+      },
+      {
+        "nom": "Yan Sasse",
+        "poste": null
+      },
+      {
+        "nom": "Youcef Belaïli",
+        "poste": null
+      },
+      {
+        "nom": "Achraf Jabri",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/en/news/2025/01/18/15454-est-gdse-confirmed-lineup"
+  },
+  {
+    "id": "2025-04-01-mamelodi-sundowns-esperance-de-tunis",
+    "competition": "Ligue des champions CAF — quart de finale aller",
+    "date": "2025-04-01",
+    "stade": "Loftus Versfeld Stadium",
+    "equipes": [
+      "Mamelodi Sundowns",
+      "Espérance de Tunis"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Bechir Ben Saïd",
+        "poste": null
+      },
+      {
+        "nom": "Bouchniba",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Hamida",
+        "poste": null
+      },
+      {
+        "nom": "Hamza Jelassi",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Amine Tougaï",
+        "poste": null
+      },
+      {
+        "nom": "Ogbelu",
+        "poste": null
+      },
+      {
+        "nom": "Guennichi",
+        "poste": null
+      },
+      {
+        "nom": "Konaté",
+        "poste": null
+      },
+      {
+        "nom": "Yan Sasse",
+        "poste": null
+      },
+      {
+        "nom": "Youcef Belaïli",
+        "poste": null
+      },
+      {
+        "nom": "Elias Mokwana",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/en/news/2025/04/01/15546-msfc-vs-est-confirmed-lineup"
+  },
+  {
+    "id": "2025-04-08-esperance-de-tunis-mamelodi-sundowns",
+    "competition": "Ligue des champions CAF — quart de finale retour",
+    "date": "2025-04-08",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "Mamelodi Sundowns"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Bechir Ben Saïd",
+        "poste": null
+      },
+      {
+        "nom": "Bouchniba",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Hamida",
+        "poste": null
+      },
+      {
+        "nom": "Hamza Jelassi",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Amine Tougaï",
+        "poste": null
+      },
+      {
+        "nom": "Ogbelu",
+        "poste": null
+      },
+      {
+        "nom": "Houssem Tka",
+        "poste": null
+      },
+      {
+        "nom": "Konaté",
+        "poste": null
+      },
+      {
+        "nom": "Yan Sasse",
+        "poste": null
+      },
+      {
+        "nom": "Youcef Belaïli",
+        "poste": null
+      },
+      {
+        "nom": "Rodrigo Rodrigues",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/en/news/2025/04/08/15554-est-vs-msfc-confirmed-lineup"
+  },
+  {
+    "id": "2025-04-16-esperance-de-tunis-as-kasserine",
+    "competition": "Coupe de Tunisie — seizième de finale",
+    "date": "2025-04-16",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "AS Kasserine"
+    ],
+    "score": "6-0",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Amenallah Memmiche",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Ali",
+        "poste": null
+      },
+      {
+        "nom": "Ben Mohamed",
+        "poste": null
+      },
+      {
+        "nom": "Aziz Koudhaï",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Hamida",
+        "poste": null
+      },
+      {
+        "nom": "Larry Azouni",
+        "poste": null
+      },
+      {
+        "nom": "Jebali",
+        "poste": null
+      },
+      {
+        "nom": "Derbali",
+        "poste": null
+      },
+      {
+        "nom": "Hamrouni",
+        "poste": null
+      },
+      {
+        "nom": "Mouhli",
+        "poste": null
+      },
+      {
+        "nom": "Achraf Jabri",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2025/04/16/15566-est-ask-formation-rentrante"
+  },
+  {
+    "id": "2025-04-20-club-africain-esperance-de-tunis",
+    "competition": "Ligue 1 tunisienne — derby",
+    "date": "2025-04-20",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Club Africain",
+      "Espérance de Tunis"
+    ],
+    "score": "1-3",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Bechir Ben Saïd",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Ali",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Hamida",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Amine Tougaï",
+        "poste": null
+      },
+      {
+        "nom": "Hamza Jelassi",
+        "poste": null
+      },
+      {
+        "nom": "Ogbelu",
+        "poste": null
+      },
+      {
+        "nom": "Guennichi",
+        "poste": null
+      },
+      {
+        "nom": "Konaté",
+        "poste": null
+      },
+      {
+        "nom": "Jebali",
+        "poste": null
+      },
+      {
+        "nom": "Yan Sasse",
+        "poste": null
+      },
+      {
+        "nom": "Achraf Jabri",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2025/04/20/15571-ca-est-formation-rentrante"
+  },
+  {
+    "id": "2025-04-26-cs-hammam-lif-esperance-de-tunis",
+    "competition": "Coupe de Tunisie — huitième de finale",
+    "date": "2025-04-26",
+    "stade": "Stade municipal d'Hammam-Lif",
+    "equipes": [
+      "CS Hammam-Lif",
+      "Espérance de Tunis"
+    ],
+    "score": "0-4",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Amenallah Memmiche",
+        "poste": null
+      },
+      {
+        "nom": "Bouchniba",
+        "poste": null
+      },
+      {
+        "nom": "Ben Mohamed",
+        "poste": null
+      },
+      {
+        "nom": "Hamza Jelassi",
+        "poste": null
+      },
+      {
+        "nom": "Guennichi",
+        "poste": null
+      },
+      {
+        "nom": "Larry Azouni",
+        "poste": null
+      },
+      {
+        "nom": "Jebali",
+        "poste": null
+      },
+      {
+        "nom": "Derbali",
+        "poste": null
+      },
+      {
+        "nom": "Hamrouni",
+        "poste": null
+      },
+      {
+        "nom": "Mouhli",
+        "poste": null
+      },
+      {
+        "nom": "Achraf Jabri",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2025/04/26/15576-cshl-est-formation-rentrante"
+  },
+  {
+    "id": "2025-05-03-esperance-de-tunis-cs-sfaxien",
+    "competition": "Ligue 1 tunisienne",
+    "date": "2025-05-03",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "CS Sfaxien"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Bechir Ben Saïd",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Ali",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Hamida",
+        "poste": null
+      },
+      {
+        "nom": "Hamza Jelassi",
+        "poste": null
+      },
+      {
+        "nom": "Guennichi",
+        "poste": null
+      },
+      {
+        "nom": "Ogbelu",
+        "poste": null
+      },
+      {
+        "nom": "Jebali",
+        "poste": null
+      },
+      {
+        "nom": "Derbali",
+        "poste": null
+      },
+      {
+        "nom": "Yan Sasse",
+        "poste": null
+      },
+      {
+        "nom": "Youcef Belaïli",
+        "poste": null
+      },
+      {
+        "nom": "Rodrigo Rodrigues",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2025/05/03/15582-est-css-formation-rentrante"
+  },
+  {
+    "id": "2025-05-12-olympique-beja-esperance-de-tunis",
+    "competition": "Ligue 1 tunisienne — match du titre",
+    "date": "2025-05-12",
+    "stade": "Stade du Kef",
+    "equipes": [
+      "Olympique Béja",
+      "Espérance de Tunis"
+    ],
+    "score": "0-5",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Bechir Ben Saïd",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Ali",
+        "poste": null
+      },
+      {
+        "nom": "Bouchniba",
+        "poste": null
+      },
+      {
+        "nom": "Hamza Jelassi",
+        "poste": null
+      },
+      {
+        "nom": "Guennichi",
+        "poste": null
+      },
+      {
+        "nom": "Ogbelu",
+        "poste": null
+      },
+      {
+        "nom": "Jebali",
+        "poste": null
+      },
+      {
+        "nom": "Derbali",
+        "poste": null
+      },
+      {
+        "nom": "Yan Sasse",
+        "poste": null
+      },
+      {
+        "nom": "Youcef Belaïli",
+        "poste": null
+      },
+      {
+        "nom": "Rodrigo Rodrigues",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2025/05/12/15588-ob-est-0-5-titre-scell%C3%A9-histoire-grav%C3%A9e"
+  },
+  {
+    "id": "2025-05-18-esperance-de-tunis-es-zarzis",
+    "competition": "Coupe de Tunisie — quart de finale",
+    "date": "2025-05-18",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "ES Zarzis"
+    ],
+    "score": "3-1",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Bechir Ben Saïd",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Ali",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Hamida",
+        "poste": null
+      },
+      {
+        "nom": "Hamza Jelassi",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Amine Tougaï",
+        "poste": null
+      },
+      {
+        "nom": "Guennichi",
+        "poste": null
+      },
+      {
+        "nom": "Ogbelu",
+        "poste": null
+      },
+      {
+        "nom": "Jebali",
+        "poste": null
+      },
+      {
+        "nom": "Yan Sasse",
+        "poste": null
+      },
+      {
+        "nom": "Youcef Belaïli",
+        "poste": null
+      },
+      {
+        "nom": "Achraf Jabri",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2025/05/18/15598-est-esz-formation-rentrante"
+  },
+  {
+    "id": "2025-06-01-stade-tunisien-esperance-de-tunis",
+    "competition": "Coupe de Tunisie — finale",
+    "date": "2025-06-01",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Stade Tunisien",
+      "Espérance de Tunis"
+    ],
+    "score": "0-1",
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Bechir Ben Saïd",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Ali",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Hamida",
+        "poste": null
+      },
+      {
+        "nom": "Hamza Jelassi",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Amine Tougaï",
+        "poste": null
+      },
+      {
+        "nom": "Guennichi",
+        "poste": null
+      },
+      {
+        "nom": "Ogbelu",
+        "poste": null
+      },
+      {
+        "nom": "Jebali",
+        "poste": null
+      },
+      {
+        "nom": "Yan Sasse",
+        "poste": null
+      },
+      {
+        "nom": "Youcef Belaïli",
+        "poste": null
+      },
+      {
+        "nom": "Achraf Jabri",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/en/news/2025/06/01/15613-st-vs-est-0-1-esp%C3%A9rance-crown-a-royal-season-with-the-double"
+  },
+  {
+    "id": "2025-08-03-esperance-de-tunis-stade-tunisien",
+    "competition": "Supercoupe de Tunisie",
+    "date": "2025-08-03",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "Stade Tunisien"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Amenallah Memmiche",
+        "poste": null
+      },
+      {
+        "nom": "Ibrahima Keita",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Hamida",
+        "poste": null
+      },
+      {
+        "nom": "Yassine Meriah",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Amine Tougaï",
+        "poste": null
+      },
+      {
+        "nom": "Khalil Guennichi",
+        "poste": null
+      },
+      {
+        "nom": "Wael Derbali",
+        "poste": null
+      },
+      {
+        "nom": "Abdramane Konaté",
+        "poste": null
+      },
+      {
+        "nom": "Younes Rached",
+        "poste": null
+      },
+      {
+        "nom": "Youcef Belaïli",
+        "poste": null
+      },
+      {
+        "nom": "Achref Jebri",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/fr/news/2025/08/03/15654-est-st-formation-rentrante"
+  },
+  {
+    "id": "2025-11-22-esperance-de-tunis-stade-malien",
+    "competition": "Ligue des champions CAF — phase de groupes",
+    "date": "2025-11-22",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "Stade Malien"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Bechir Ben Saïd",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Ali",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Hamida",
+        "poste": null
+      },
+      {
+        "nom": "Hamza Jelassi",
+        "poste": null
+      },
+      {
+        "nom": "Yassine Meriah",
+        "poste": null
+      },
+      {
+        "nom": "Ogbelu",
+        "poste": null
+      },
+      {
+        "nom": "Houssem Tka",
+        "poste": null
+      },
+      {
+        "nom": "Jebali",
+        "poste": null
+      },
+      {
+        "nom": "Boualia",
+        "poste": null
+      },
+      {
+        "nom": "Konaté",
+        "poste": null
+      },
+      {
+        "nom": "Danho",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/en/news/2025/11/22/15769-est-vs-smb-confirmed-lineup"
+  },
+  {
+    "id": "2025-11-29-petro-atletico-esperance-de-tunis",
+    "competition": "Ligue des champions CAF — phase de groupes",
+    "date": "2025-11-29",
+    "stade": "Stade 11 de Novembro",
+    "equipes": [
+      "Petro Atlético",
+      "Espérance de Tunis"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Bechir Ben Saïd",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Ali",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Hamida",
+        "poste": null
+      },
+      {
+        "nom": "Hamza Jelassi",
+        "poste": null
+      },
+      {
+        "nom": "Yassine Meriah",
+        "poste": null
+      },
+      {
+        "nom": "Ogbelu",
+        "poste": null
+      },
+      {
+        "nom": "Houssem Tka",
+        "poste": null
+      },
+      {
+        "nom": "Jebali",
+        "poste": null
+      },
+      {
+        "nom": "Boualia",
+        "poste": null
+      },
+      {
+        "nom": "Konaté",
+        "poste": null
+      },
+      {
+        "nom": "Danho",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/en/news/2025/11/29/15777-apl-vs-est-confirmed-lineup"
+  },
+  {
+    "id": "2026-01-24-esperance-de-tunis-simba-sc",
+    "competition": "Ligue des champions CAF — phase de groupes",
+    "date": "2026-01-24",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "Simba SC"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Bechir Ben Saïd",
+        "poste": null
+      },
+      {
+        "nom": "Ibrahima Keita",
+        "poste": null
+      },
+      {
+        "nom": "Laifi",
+        "poste": null
+      },
+      {
+        "nom": "Hamza Jelassi",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Hamida",
+        "poste": null
+      },
+      {
+        "nom": "Ogbelu",
+        "poste": null
+      },
+      {
+        "nom": "Houssem Tka",
+        "poste": null
+      },
+      {
+        "nom": "Konaté",
+        "poste": null
+      },
+      {
+        "nom": "Yan Sasse",
+        "poste": null
+      },
+      {
+        "nom": "Diarra",
+        "poste": null
+      },
+      {
+        "nom": "Diakité",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/en/news/2026/01/23/15819-est-vs-ssc-confirmed-lineup"
+  },
+  {
+    "id": "2026-02-01-simba-sc-esperance-de-tunis",
+    "competition": "Ligue des champions CAF — phase de groupes",
+    "date": "2026-02-01",
+    "stade": "Benjamin Mkapa Stadium",
+    "equipes": [
+      "Simba SC",
+      "Espérance de Tunis"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Bechir Ben Saïd",
+        "poste": null
+      },
+      {
+        "nom": "Ibrahima Keita",
+        "poste": null
+      },
+      {
+        "nom": "Laifi",
+        "poste": null
+      },
+      {
+        "nom": "Hamza Jelassi",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Hamida",
+        "poste": null
+      },
+      {
+        "nom": "Ogbelu",
+        "poste": null
+      },
+      {
+        "nom": "Houssem Tka",
+        "poste": null
+      },
+      {
+        "nom": "Konaté",
+        "poste": null
+      },
+      {
+        "nom": "Yan Sasse",
+        "poste": null
+      },
+      {
+        "nom": "Diarra",
+        "poste": null
+      },
+      {
+        "nom": "Diakité",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/en/news/2026/01/31/15834-ssc-vs-est-confirmed-lineup"
+  },
+  {
+    "id": "2026-02-08-stade-malien-esperance-de-tunis",
+    "competition": "Ligue des champions CAF — phase de groupes",
+    "date": "2026-02-08",
+    "stade": "Stade du 26-Mars",
+    "equipes": [
+      "Stade Malien",
+      "Espérance de Tunis"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Bechir Ben Saïd",
+        "poste": null
+      },
+      {
+        "nom": "Ibrahima Keita",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Hamida",
+        "poste": null
+      },
+      {
+        "nom": "Hamza Jelassi",
+        "poste": null
+      },
+      {
+        "nom": "Yassine Meriah",
+        "poste": null
+      },
+      {
+        "nom": "Ogbelu",
+        "poste": null
+      },
+      {
+        "nom": "Hadj-Ali",
+        "poste": null
+      },
+      {
+        "nom": "Konaté",
+        "poste": null
+      },
+      {
+        "nom": "Jebali",
+        "poste": null
+      },
+      {
+        "nom": "Boualia",
+        "poste": null
+      },
+      {
+        "nom": "Diakité",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/en/news/2026/02/08/15843-smb-vs-est-confirmed-lineup"
+  },
+  {
+    "id": "2026-03-15-esperance-de-tunis-al-ahly",
+    "competition": "Ligue des champions CAF — quart de finale aller",
+    "date": "2026-03-15",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "Al Ahly"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Bechir Ben Saïd",
+        "poste": null
+      },
+      {
+        "nom": "Dräger",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Hamida",
+        "poste": null
+      },
+      {
+        "nom": "Hamza Jelassi",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Amine Tougaï",
+        "poste": null
+      },
+      {
+        "nom": "Ogbelu",
+        "poste": null
+      },
+      {
+        "nom": "Houssem Tka",
+        "poste": null
+      },
+      {
+        "nom": "Hadj-Ali",
+        "poste": null
+      },
+      {
+        "nom": "Yan Sasse",
+        "poste": null
+      },
+      {
+        "nom": "Diarra",
+        "poste": null
+      },
+      {
+        "nom": "Danho",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/en/news/2026/03/15/15899-est-vs-ahly-confirmed-lineup"
+  },
+  {
+    "id": "2026-03-21-al-ahly-esperance-de-tunis",
+    "competition": "Ligue des champions CAF — quart de finale retour",
+    "date": "2026-03-21",
+    "stade": "Cairo International Stadium",
+    "equipes": [
+      "Al Ahly",
+      "Espérance de Tunis"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Bechir Ben Saïd",
+        "poste": null
+      },
+      {
+        "nom": "Ibrahima Keita",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Hamida",
+        "poste": null
+      },
+      {
+        "nom": "Hamza Jelassi",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Amine Tougaï",
+        "poste": null
+      },
+      {
+        "nom": "Ogbelu",
+        "poste": null
+      },
+      {
+        "nom": "Houssem Tka",
+        "poste": null
+      },
+      {
+        "nom": "Konaté",
+        "poste": null
+      },
+      {
+        "nom": "Boualia",
+        "poste": null
+      },
+      {
+        "nom": "Diarra",
+        "poste": null
+      },
+      {
+        "nom": "Danho",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/en/news/2026/03/20/15911-ahly-vs-est-confirmed-lineup"
+  },
+  {
+    "id": "2026-04-12-esperance-de-tunis-mamelodi-sundowns",
+    "competition": "Ligue des champions CAF — demi-finale aller",
+    "date": "2026-04-12",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "Mamelodi Sundowns"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Bechir Ben Saïd",
+        "poste": null
+      },
+      {
+        "nom": "Ibrahima Keita",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Hamida",
+        "poste": null
+      },
+      {
+        "nom": "Hamza Jelassi",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Amine Tougaï",
+        "poste": null
+      },
+      {
+        "nom": "Ogbelu",
+        "poste": null
+      },
+      {
+        "nom": "Houssem Tka",
+        "poste": null
+      },
+      {
+        "nom": "Konaté",
+        "poste": null
+      },
+      {
+        "nom": "Boualia",
+        "poste": null
+      },
+      {
+        "nom": "Yan Sasse",
+        "poste": null
+      },
+      {
+        "nom": "Danho",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/en/news/2026/04/12/15932-est-vs-msfc-confirmed-lineup"
+  },
+  {
+    "id": "2026-04-18-mamelodi-sundowns-esperance-de-tunis",
+    "competition": "Ligue des champions CAF — demi-finale retour",
+    "date": "2026-04-18",
+    "stade": "Loftus Versfeld Stadium",
+    "equipes": [
+      "Mamelodi Sundowns",
+      "Espérance de Tunis"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Bechir Ben Saïd",
+        "poste": null
+      },
+      {
+        "nom": "Ibrahima Keita",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Ben Hamida",
+        "poste": null
+      },
+      {
+        "nom": "Hamza Jelassi",
+        "poste": null
+      },
+      {
+        "nom": "Mohamed Amine Tougaï",
+        "poste": null
+      },
+      {
+        "nom": "Ogbelu",
+        "poste": null
+      },
+      {
+        "nom": "Houssem Tka",
+        "poste": null
+      },
+      {
+        "nom": "Konaté",
+        "poste": null
+      },
+      {
+        "nom": "Boualia",
+        "poste": null
+      },
+      {
+        "nom": "Yan Sasse",
+        "poste": null
+      },
+      {
+        "nom": "Danho",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/en/news/2026/04/17/15943-msfc-vs-est-confirmed-lineup"
+  },
+  {
+    "id": "2026-11-28-esperance-de-tunis-wiliete-sc-de-benguela",
+    "competition": "Ligue des champions CAF — phase de groupes",
+    "date": "2026-11-28",
+    "stade": "Stade de Radès",
+    "equipes": [
+      "Espérance de Tunis",
+      "Wiliete SC de Benguela"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Bechir Ben Saïd",
+        "poste": null
+      },
+      {
+        "nom": "Hamza Jelassi",
+        "poste": null
+      },
+      {
+        "nom": "Chikhaoui",
+        "poste": null
+      },
+      {
+        "nom": "Alilet",
+        "poste": null
+      },
+      {
+        "nom": "Dräger",
+        "poste": null
+      },
+      {
+        "nom": "Castillo",
+        "poste": null
+      },
+      {
+        "nom": "Ribeiro",
+        "poste": null
+      },
+      {
+        "nom": "Belhadj-Mahmoud",
+        "poste": null
+      },
+      {
+        "nom": "Konaté",
+        "poste": null
+      },
+      {
+        "nom": "Faraj",
+        "poste": null
+      },
+      {
+        "nom": "Youcef Belaïli",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/en/news/2026/11/28/16144-est-vs-wscb-confirmed-lineup"
+  },
+  {
+    "id": "2026-12-06-fc-nouadhibou-esperance-de-tunis",
+    "competition": "Ligue des champions CAF — phase de groupes",
+    "date": "2026-12-06",
+    "stade": "Stade Olympique de Nouakchott",
+    "equipes": [
+      "FC Nouadhibou",
+      "Espérance de Tunis"
+    ],
+    "score": null,
+    "equipe_affichee": "Espérance de Tunis",
+    "formation": null,
+    "joueurs": [
+      {
+        "nom": "Bechir Ben Saïd",
+        "poste": null
+      },
+      {
+        "nom": "Hamza Jelassi",
+        "poste": null
+      },
+      {
+        "nom": "Chikhaoui",
+        "poste": null
+      },
+      {
+        "nom": "Alilet",
+        "poste": null
+      },
+      {
+        "nom": "Dräger",
+        "poste": null
+      },
+      {
+        "nom": "Castillo",
+        "poste": null
+      },
+      {
+        "nom": "Ribeiro",
+        "poste": null
+      },
+      {
+        "nom": "Belhadj-Mahmoud",
+        "poste": null
+      },
+      {
+        "nom": "Konaté",
+        "poste": null
+      },
+      {
+        "nom": "Faraj",
+        "poste": null
+      },
+      {
+        "nom": "Youcef Belaïli",
+        "poste": null
+      }
+    ],
+    "source_url": "https://e-s-tunis.com/en/news/2026/12/05/16156-fcn-vs-est-confirmed-lineup"
   }
 ]
