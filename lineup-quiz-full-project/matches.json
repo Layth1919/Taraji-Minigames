@@ -1,0 +1,25 @@
+[
+  {
+    "id": "world-cup-2022-final",
+    "competition": "Finale de la Coupe du Monde 2022",
+    "date": "18/12/2022",
+    "stade": "Lusail Stadium",
+    "equipes": ["Argentine", "France"],
+    "score": "3-3",
+    "equipe_affichee": "Argentine",
+    "formation": "4-3-3",
+    "joueurs": [
+      { "nom": "E. Martínez", "poste": "GK" },
+      { "nom": "Molina", "poste": "RB" },
+      { "nom": "Romero", "poste": "RCB" },
+      { "nom": "Otamendi", "poste": "LCB" },
+      { "nom": "Tagliafico", "poste": "LB" },
+      { "nom": "De Paul", "poste": "RCM" },
+      { "nom": "Enzo Fernández", "poste": "CM" },
+      { "nom": "Mac Allister", "poste": "LCM" },
+      { "nom": "Messi", "poste": "RW" },
+      { "nom": "Julián Álvarez", "poste": "ST" },
+      { "nom": "Di María", "poste": "LW" }
+    ]
+  }
+]
