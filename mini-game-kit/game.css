@@ -1,0 +1,64 @@
+/* Styles propres au jeu uniquement. Utiliser les variables de style.css. */
+#board { width: min(100%, 26rem); display: grid; gap: .9rem; }
+
+.path__rules { margin: 0; text-align: center; }
+
+.chips { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem; }
+.chip {
+  padding: .25rem .75rem;
+  border-radius: 999px;
+  font-size: .85rem;
+  font-weight: 700;
+  background: rgba(238, 243, 236, .12);
+}
+.chip--hint { color: var(--ink); background: var(--gold); }
+.chip--worth { color: var(--gold); background: transparent; box-shadow: inset 0 0 0 2px var(--gold); }
+
+/* Parcours : une ligne par club */
+.path { display: grid; gap: .4rem; margin: 0; padding: 0; list-style: none; }
+.path__item { display: grid; grid-template-columns: 1.6rem minmax(0, 1fr) auto; align-items: center; gap: .7rem; }
+.path__n { font-family: var(--font-display); font-weight: 900; color: var(--gold); }
+.path__club { font-weight: 700; overflow-wrap: anywhere; }
+.path__dates { font-size: .9rem; color: var(--chalk-dim); font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+.path__item--hidden {
+  background: transparent;
+  box-shadow: inset 0 0 0 2px rgba(238, 243, 236, .3);
+  border-radius: 10px;
+}
+.path__item--hidden .path__club { color: rgba(238, 243, 236, .35); letter-spacing: .3em; }
+.path__item--hidden .path__n { color: rgba(244, 196, 48, .45); }
+.path__item--late { opacity: .6; }
+.path__item--new { animation: pathIn .4s ease; }
+
+@keyframes pathIn {
+  from { opacity: 0; transform: translateY(-6px); box-shadow: inset 0 0 0 2px var(--gold); }
+  to { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) { .path__item--new { animation: none; } }
+
+/* Saisie et boutons */
+.path__form { display: grid; gap: .6rem; }
+.path__actions { display: flex; gap: .6rem; }
+.path__actions .btn { flex: 1; }
+.path__feedback { min-height: 1.4em; margin: 0; text-align: center; font-weight: 700; color: var(--gold); }
+
+/* Résultat */
+.path__result {
+  padding: 1rem 1.1rem 1.1rem;
+  border: 2px solid var(--chalk);
+  border-radius: 18px;
+  background: var(--pitch-deep);
+  text-align: center;
+}
+.path__verdict { margin: 0; color: var(--chalk-dim); }
+.path__name {
+  margin: .2rem 0 0;
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: 2.2rem;
+  line-height: 1;
+  text-transform: uppercase;
+  overflow-wrap: anywhere;
+}
+.path__points { margin: .5rem 0 0; font-weight: 800; color: var(--gold); }

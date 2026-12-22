@@ -1,0 +1,22 @@
+{
+  "players": [
+    {
+      "name": "Player 1",
+      "retired": true,
+      "career": [
+        { "club": "Club A", "from": 2001, "to": 2005 },
+        { "club": "Club B", "from": 2005, "to": 2010 },
+        { "club": "Club C", "from": 2010, "to": 2015 }
+      ]
+    },
+    {
+      "name": "Player 2",
+      "retired": false,
+      "career": [
+        { "club": "Club D", "from": 2012, "to": 2016 },
+        { "club": "Club E", "from": 2016, "to": 2020 },
+        { "club": "Club F", "from": 2020, "to": null }
+      ]
+    }
+  ]
+}
