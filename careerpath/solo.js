@@ -9,6 +9,15 @@
   if (daily) {
     try { const s = JSON.parse(localStorage.getItem(KEY)); if (s && s.day === day) saved = s.moves; } catch (e) {}
   }
+  /* Après "View my game" : en Quick Play, un bouton pour rejouer sous le plateau. */
+  let bar = null;
+  function showBar() {
+    if (bar || daily) return;
+    bar = U.el("div", "panel__actions");
+    const b = U.el("button", "btn btn--red", "Play again"); b.type = "button"; b.onclick = () => location.reload();
+    bar.append(b); document.getElementById("board").after(bar);
+  }
+
   const data = await G.load();
   G.mount(document.getElementById("board"), {
     data, saved,
@@ -16,6 +25,6 @@
     onProgress: (moves) => { if (daily) try { localStorage.setItem(KEY, JSON.stringify({ day, moves })); } catch (e) {} },
     onEnd: (r) => U.panel(r.solved ? "Found it" : "Full time",
       [r.answer, U.el("p", "panel__score", r.points + " pts"), daily ? "Come back after midnight." : ""],
-      [...(daily ? [] : [["Play again", () => location.reload()]]), ["Menu", () => { location.href = "index.html"; }]]),
+      [...(daily ? [] : [["Play again", () => location.reload()]]), ["Menu", () => { location.href = "index.html"; }], ["View my game", () => { U.close(); showBar(); }]]),
   });
 })().catch((e) => { console.error(e); document.getElementById("msg").textContent = "Can't load the game: " + e.message; });

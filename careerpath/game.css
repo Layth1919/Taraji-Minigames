@@ -72,3 +72,24 @@
 .career-giveup { border-color: rgba(217,31,43,.55); color: #ffb8bd; }
 .career-feedback { min-height: 1.5rem; margin: 0; color: var(--chalk-dim); font-size: .9rem; }
 @media (max-width: 420px) { .career-answer { grid-template-columns: 1fr; } .career-answer .btn { width: 100%; } }
+
+/* Hint chips, new-club animation, full path at the end, result banner */
+.career-chips { display: flex; flex-wrap: wrap; gap: .45rem; }
+.career-chip { padding: .28rem .8rem; border-radius: 999px; font-size: .85rem; font-weight: 700; background: rgba(238, 243, 236, .12); }
+.career-chip--hint { color: var(--ink); background: var(--gold); }
+.career-chip--worth { color: var(--gold); background: transparent; box-shadow: inset 0 0 0 2px var(--gold); }
+.career-chip[hidden] { display: none; }
+
+.career-stop--late { opacity: .6; }
+.career-stop--new { animation: careerIn .4s ease; }
+@keyframes careerIn {
+  from { opacity: 0; transform: translateY(-6px); box-shadow: inset 0 0 0 2px var(--gold); }
+  to { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) { .career-stop--new { animation: none; } }
+
+.career-result { padding: 1rem 1.1rem 1.1rem; border: 2px solid var(--chalk); border-radius: 18px; background: var(--pitch-deep); text-align: center; }
+.career-result[hidden] { display: none; }
+.career-result__verdict { margin: 0; color: var(--chalk-dim); }
+.career-result__name { margin: .2rem 0 0; font: 900 2.2rem/1 var(--font-display); text-transform: uppercase; overflow-wrap: anywhere; }
+.career-result__points { margin: .5rem 0 0; font-weight: 800; color: var(--gold); }
