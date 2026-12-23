@@ -5,108 +5,58 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Football Bingo</title>
   <meta name="description" content="Place each player in the right box before the clock runs out. Tunisian Ligue 1 football bingo.">
-  <meta name="theme-color" content="#0b3a2b">
+  <meta name="theme-color" content="#121319">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="icon" href="logo.png" type="image/png">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800;900&family=Barlow:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="Logo.png" type="image/png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main class="stage">
-
-    <header class="intro">
-      <img class="logo" src="logo.png" alt="" width="80" height="80" onerror="this.remove()">
-      <h1 class="wordmark">
-        <span class="wordmark__line">Football</span>
-        <span class="wordmark__line">Bingo</span>
-      </h1>
-      <p class="tagline">Place each player in the right box before the clock runs out.</p>
-    </header>
-
-    <div class="modes" role="group" aria-label="Choose a game mode">
-
-      <a class="mode mode--daily" href="daily.html">
-        <span class="mode__icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="3" y="4.5" width="18" height="16.5" rx="2.5"/>
-            <path d="M3 9.5h18M8 2.5v4M16 2.5v4M9 15.2l2.1 2.1 4-4.2"/>
-          </svg>
-        </span>
-        <span class="mode__text">
-          <span class="mode__title">Daily Challenge</span>
-          <span class="mode__desc">One grid, the same for everyone. A new one every day.</span>
-        </span>
+  <nav class="nav">
+    <a class="nav__brand" href="../index.html"><img src="Logo.png" alt="" width="40" height="40"><span>TARAJI <b>PLAY</b></span></a>
+    <div class="nav__links"><a href="../index.html#games">Games</a><a href="../index.html#leaderboard">Leaderboard</a><a href="#">Trophies</a><a href="#">Curva Sud</a></div>
+    <span class="nav__pill">1919</span>
+  </nav>
+  <main class="menu">
+    <a class="back" href="../index.html">← Back to Games / EST Bingo</a>
+    <img src="Logo.png" alt="" width="72" height="72">
+    <h1>EST Bingo</h1>
+    <p>Place each player in the right box before the clock runs out.</p>
+    <div class="cards">
+      <a class="card-mode card-mode--daily" href="daily.html">
+        <h2>📅 Daily</h2>
+        <span class="badge">⏱ Resets in <span id="reset">--:--:--</span></span>
+        <p>One grid, the same for everyone. A new one every day.</p>
+        <span class="art" aria-hidden="true"><span class="mini"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></span>
+        <span class="go">Play daily</span>
       </a>
-
-      <a class="mode mode--quick" href="game.html">
-        <span class="mode__icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M13 2.5 4.5 14H11l-1 7.5L19.5 9.5H13z"/>
-          </svg>
-        </span>
-        <span class="mode__text">
-          <span class="mode__title">Quick Play</span>
-          <span class="mode__desc">A fresh grid and a new set of players every round.</span>
-        </span>
+      <a class="card-mode card-mode--solo" href="game.html">
+        <h2>⚡ Solo</h2>
+        <span class="badge">Unlimited practice</span>
+        <p>A fresh grid and a new set of players every round.</p>
+        <span class="art" aria-hidden="true"><span class="mini"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></span>
+        <span class="go">Play solo</span>
       </a>
-
-      <a class="mode mode--online" href="online.html">
-        <span class="mode__icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="8.5" cy="8" r="3.2"/>
-            <path d="M2.5 20c0-3.6 2.7-6 6-6s6 2.4 6 6"/>
-            <circle cx="17" cy="9" r="2.5"/>
-            <path d="M16.4 14.2c3 .2 5.1 2.2 5.1 5.3"/>
-          </svg>
-        </span>
-        <span class="mode__text">
-          <span class="mode__title">Online Game</span>
-          <span class="mode__desc">Race a friend on the same grid, live.</span>
-        </span>
+      <a class="card-mode card-mode--online" href="online.html">
+        <h2>⚔️ Online</h2>
+        <span class="badge">Live duel</span>
+        <p>Race a friend on the same grid, live.</p>
+        <span class="art" aria-hidden="true"><span class="vs">VS</span></span>
+        <span class="go">Play online</span>
       </a>
-
     </div>
-
-    <!-- Decorative board: the 4x4 grid drawn in chalk, with the next player waiting -->
-    <aside class="board-wrap" aria-hidden="true">
-      <div class="board">
-        <div class="cell"><span class="cell__label">Champions League</span></div>
-        <div class="cell cell--placed"><span class="cell__label">Goalkeeper</span><span class="disc disc--red" style="--i:0">1</span></div>
-        <div class="cell"><span class="cell__label">Nigerian</span></div>
-        <div class="cell"><span class="cell__label">Stade Tunisien</span></div>
-
-        <div class="cell"><span class="cell__label">Club Africain</span></div>
-        <div class="cell cell--placed"><span class="cell__label">Striker</span><span class="disc disc--gold" style="--i:1">9</span></div>
-        <div class="cell"><span class="cell__label">Algerian</span></div>
-        <div class="cell"><span class="cell__label">Super Cup</span></div>
-
-        <div class="cell"><span class="cell__label">Espérance</span></div>
-        <div class="cell"><span class="cell__label">Defender</span></div>
-        <div class="cell cell--placed"><span class="cell__label">French</span><span class="disc disc--chalk" style="--i:2">4</span></div>
-        <div class="cell"><span class="cell__label">Arab Cup</span></div>
-
-        <div class="cell"><span class="cell__label">2+ clubs</span></div>
-        <div class="cell cell--placed"><span class="cell__label">CS Sfaxien</span><span class="disc disc--gold" style="--i:3">10</span></div>
-        <div class="cell"><span class="cell__label">Midfielder</span></div>
-        <div class="cell"><span class="cell__label">League title</span></div>
-      </div>
-
-      <div class="next">
-        <svg class="next__ring" viewBox="0 0 48 48">
-          <circle class="next__track" cx="24" cy="24" r="20"/>
-          <circle class="next__arc" cx="24" cy="24" r="20" pathLength="100"/>
-          <text x="24" y="30" text-anchor="middle" class="next__sec">7</text>
-        </svg>
-        <svg class="next__who" viewBox="0 0 100 110">
-          <circle cx="50" cy="38" r="20"/>
-          <path d="M8 110c0-27 18-44 42-44s42 17 42 44z"/>
-        </svg>
-      </div>
-    </aside>
-
     <footer class="foot">Created by Layth · <a class="foot__link" href="mailto:laythmessadi1919@gmail.com">Contact me</a></footer>
   </main>
+  <script>
+    function tick() {
+      // the daily grid changes at midnight Tunis time
+      const [h, m, s] = new Intl.DateTimeFormat('en-GB', {timeZone: 'Africa/Tunis', hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23'}).format(new Date()).split(':').map(Number);
+      const t = 86400 - (h * 3600 + m * 60 + s);
+      document.getElementById('reset').textContent = [t / 3600, t / 60 % 60, t % 60].map(n => String(Math.floor(n)).padStart(2, '0')).join(':');
+    }
+    tick(); setInterval(tick, 1000);
+  </script>
 </body>
 </html>

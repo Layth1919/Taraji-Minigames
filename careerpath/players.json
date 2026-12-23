@@ -91,7 +91,7 @@
     },
     {
       "id": "player3",
-      "name": "Yassine Meriah",
+      "name": "Meriah",
       "status": "active",
       "career": [
         {
@@ -138,7 +138,7 @@
     },
     {
       "id": "player4",
-      "name": "Radhi Jaïdi",
+      "name": "Jaidi",
       "status": "retired",
       "career": [
         {
@@ -227,7 +227,7 @@
     },
     {
       "id": "player6",
-      "name": "Harrison Afful",
+      "name": "Afful",
       "status": "retired",
       "career": [
         {
@@ -311,7 +311,7 @@
     },
     {
       "id": "player8",
-      "name": "Montassar Talbi",
+      "name": "Talbi",
       "status": "active",
       "career": [
         {
@@ -504,7 +504,7 @@
     },
     {
       "id": "player12",
-      "name": "Moussa Marega",
+      "name": "Marega",
       "status": "active",
       "career": [
         {
@@ -608,7 +608,7 @@
     },
     {
       "id": "player14",
-      "name": "Ghailene Chaalali",
+      "name": "Chaalali",
       "status": "active",
       "career": [
         {
@@ -635,7 +635,7 @@
     },
     {
       "id": "player15",
-      "name": "Michael Eneramo",
+      "name": "Eneramo",
       "status": "retired",
       "career": [
         {
@@ -697,7 +697,7 @@
     },
     {
       "id": "player16",
-      "name": "Ahmed Akaichi",
+      "name": "Akaichi",
       "status": "retired",
       "career": [
         {
@@ -764,7 +764,7 @@
     },
     {
       "id": "player17",
-      "name": "Taha Yassine Khenissi",
+      "name": "Khenissi",
       "status": "active",
       "career": [
         {
@@ -890,7 +890,7 @@
     },
     {
       "id": "player20",
-      "name": "Hamdi Kasraoui",
+      "name": "Kasraoui",
       "status": "retired",
       "career": [
         {
@@ -976,7 +976,7 @@
     },
     {
       "id": "player23",
-      "name": "Hamdi Harbaoui",
+      "name": "Harbaoui",
       "status": "retired",
       "career": [
         {
@@ -1211,7 +1211,7 @@
     },
     {
       "id": "player28",
-      "name": "Khaled Badra",
+      "name": "Badra",
       "status": "retired",
       "career": [
         {
@@ -1320,7 +1320,7 @@
     },
     {
       "id": "player30",
-      "name": "Mejdi Traoui",
+      "name": "Traoui",
       "status": "retired",
       "career": [
         {
@@ -1465,7 +1465,7 @@
     },
     {
       "id": "player35",
-      "name": "Oussama Darragi",
+      "name": "Darragi",
       "status": "retired",
       "career": [
         {
@@ -1527,7 +1527,7 @@
     },
     {
       "id": "player36",
-      "name": "Khaled Mouelhi",
+      "name": "Mouelhi",
       "status": "retired",
       "career": [
         {
@@ -1549,7 +1549,7 @@
     },
     {
       "id": "player37",
-      "name": "Hocine Ragued",
+      "name": "Ragued",
       "status": "retired",
       "career": [
         {
@@ -2322,7 +2322,7 @@
     },
     {
       "id": "player56",
-      "name": "Mootez Zaddem",
+      "name": "Zaddem",
       "status": "active",
       "career": [
         {
@@ -2364,7 +2364,7 @@
     },
     {
       "id": "player57",
-      "name": "Marcos dos Santos",
+      "name": "dos Santos",
       "status": "retired",
       "career": [
         {
@@ -2667,7 +2667,7 @@
     },
     {
       "id": "player66",
-      "name": "Abdelkader Bedrane",
+      "name": "Bedrane",
       "status": "active",
       "career": [
         {
