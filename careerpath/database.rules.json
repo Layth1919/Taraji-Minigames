@@ -1,6 +1,6 @@
 {
   "rules": {
-    "careerpathRooms": {
+    "wordleRooms": {
       "$code": {
         ".read": "auth != null",
         ".write": "auth != null && (!data.exists() || data.child('host').val() === auth.uid)",

@@ -3,8 +3,8 @@
  * Chargé en module ES depuis les serveurs de Google, rien à installer.
  *
  * Données dans la Realtime Database :
- *   {id}Rooms/{CODE}/host, hostName, status ("waiting" | "playing" | "finished"), createdAt, seed, startedAt
- *   {id}Rooms/{CODE}/players/{uid}/nickname, joinedAt
+ *   rooms/{CODE}/host, hostName, status ("waiting" | "playing" | "finished"), createdAt, seed, startedAt
+ *   rooms/{CODE}/players/{uid}/nickname, joinedAt
  */
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
 import { getAuth, signInAnonymously } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
@@ -26,8 +26,7 @@ const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
 const db = getDatabase(app);
 
-export const MAX_PLAYERS = window.CONFIG.maxPlayers;
-const ROOMS = window.CONFIG.id + "Rooms";
+export const MAX_PLAYERS = 10;
 
 // pas de I, O, 0 ni 1 : on ne les confond pas quand on dicte un code
 export const CODE_ALPHABET = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
@@ -55,8 +54,8 @@ export function signIn() {
   return uidPromise;
 }
 
-const roomRef = (code) => ref(db, ROOMS + "/" + code);
-const playerRef = (code, uid) => ref(db, ROOMS + "/" + code + "/players/" + uid);
+const roomRef = (code) => ref(db, "wordleRooms/" + code);
+const playerRef = (code, uid) => ref(db, "wordleRooms/" + code + "/players/" + uid);
 
 /** Crée une room dont on devient l'hôte. Renvoie le code. */
 export async function createRoom(nickname) {
@@ -98,7 +97,7 @@ export async function joinRoom(code, nickname) {
   onDisconnect(me).remove();                                      // fermer l'onglet te retire de la salle
 
   // si deux joueurs sont arrivés en même temps sur la dernière place, le dernier arrivé repart
-  const after = (await get(ref(db, ROOMS + "/" + code + "/players"))).val() || {};
+  const after = (await get(ref(db, "wordleRooms/" + code + "/players"))).val() || {};
   const order = Object.entries(after).sort(
     (a, b) => (a[1].joinedAt - b[1].joinedAt) || (a[0] < b[0] ? -1 : 1)
   );
@@ -130,6 +129,14 @@ export async function keepPlayer(code) {
   await onDisconnect(playerRef(code, uid)).cancel();
 }
 
+/** Enregistre le résultat de ce joueur (visible par toute la room pour le classement). */
+export async function submitResult(code, result) {
+  const uid = await signIn();
+  await set(ref(db, "wordleRooms/" + code + "/results/" + uid), {
+    score: result.score, right: result.right, wrong: result.wrong, finishedAt: serverTimestamp(),
+  });
+}
+
 export async function leaveRoom(code, isHost) {
   const uid = await signIn();
   if (isHost) {
@@ -148,7 +155,7 @@ export async function armLeave(code) {
 }
 export async function saveResult(code, seed, r) {
   const uid = await signIn();
-  await set(ref(db, ROOMS + "/" + code + "/results/" + uid),
+  await set(ref(db, "wordleRooms/" + code + "/results/" + uid),
     { seed, solved: r.solved, tries: r.tries, points: r.points, finishedAt: serverTimestamp() });
 }
 /** Nouvelle manche : nouvelle graine, les anciens résultats sont ignorés. */

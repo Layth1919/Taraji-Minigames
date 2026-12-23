@@ -20,9 +20,9 @@ const dom = {
   leave: $("leave"), leave2: $("leave2"), roomMsg: $("room-msg"), startedText: $("started-text"),
 };
 
-const NICK_KEY = window.CONFIG.id + ".nickname";
+const NICK_KEY = "nameWordle.nickname";
 const CODE_CHARS = new RegExp("[^" + net.CODE_ALPHABET + "]", "g");
-const MIN_TO_START = window.CONFIG.minPlayers;
+const MIN_TO_START = 2;
 
 let uid = null;
 let current = null;          // { code, isHost }
