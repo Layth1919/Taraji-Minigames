@@ -134,6 +134,8 @@
       const home = el("span", "match-header__team", match.equipes[0]);
       const score = el("strong", "match-header__score", match.score);
       const away = el("span", "match-header__team", match.equipes[1]);
+      home.prepend(window.Logos.create(match.equipes[0]));
+      away.prepend(window.Logos.create(match.equipes[1]));
       teams.append(home, score, away);
       const details = el("p", "match-header__details", match.stade + " · " + match.date);
       const targetTeam = el("p", "match-header__target", "Composition : " + match.equipe_affichee + " · " + match.formation);

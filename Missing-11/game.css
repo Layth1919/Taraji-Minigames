@@ -143,3 +143,9 @@
 .confetti i { position: absolute; top: -1rem; width: .5rem; height: .8rem; animation: confetti-fall linear both; }
 @keyframes confetti-fall { to { translate: 0 105vh; rotate: 700deg; } }
 @media (prefers-reduced-motion: reduce) { .player-slot.just-found, .player-slot.is-wrong { animation: none; } }
+
+/* ---------- Logos des clubs ---------- */
+.match-header__team { display: grid; justify-items: center; align-self: start; gap: .45rem; }
+.club-logo { display: grid; place-items: center; width: clamp(3.2rem, 12vw, 4.2rem); aspect-ratio: 1; border: 2px dashed rgba(238,243,236,.45); border-radius: 50%; font-size: 1.1rem; color: var(--chalk-dim); }
+.club-logo.has-image { padding: .35rem; border: 0; border-radius: 14px; background: var(--chalk); }
+.club-logo img { width: 100%; height: 100%; object-fit: contain; }
