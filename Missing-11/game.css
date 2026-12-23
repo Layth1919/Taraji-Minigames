@@ -147,5 +147,12 @@
 /* ---------- Logos des clubs ---------- */
 .match-header__team { display: grid; justify-items: center; align-self: start; gap: .45rem; }
 .club-logo { display: grid; place-items: center; width: clamp(3.2rem, 12vw, 4.2rem); aspect-ratio: 1; border: 2px dashed rgba(238,243,236,.45); border-radius: 50%; font-size: 1.1rem; color: var(--chalk-dim); }
-.club-logo.has-image { padding: .35rem; border: 0; border-radius: 14px; background: var(--chalk); }
-.club-logo img { width: 100%; height: 100%; object-fit: contain; }
+.club-logo { height: clamp(3.2rem, 12vw, 4.2rem); }
+.club-logo.has-image { border: 0; border-radius: 0; background: none; }
+.club-logo :is(img, canvas) { display: block; width: clamp(3.2rem, 12vw, 4.2rem); height: clamp(3.2rem, 12vw, 4.2rem); object-fit: contain; }
+/* Petits écrans : un score long (tirs au but) ne doit pas couper les noms. */
+.match-header__score { max-width: 6.5em; text-align: center; }
+@media (max-width: 480px) {
+  .match-header__team { font-size: 1.15rem; overflow-wrap: break-word; }
+  .match-header__score { font-size: 1.3rem; }
+}
