@@ -352,7 +352,7 @@
       },
       {
         "nom": "Radhi Jaïdi",
-        "poste": "LCB"
+        "poste": "RCB"
       },
       {
         "nom": "Hakim Nouira",
@@ -360,7 +360,7 @@
       },
       {
         "nom": "Sirajeddine Chihi",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Hassen Gabsi",
@@ -368,7 +368,7 @@
       },
       {
         "nom": "Maher Kanzari",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Taoufik Hammami",
@@ -380,7 +380,7 @@
       },
       {
         "nom": "Reinaldo Aleluia",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -399,7 +399,7 @@
       },
       {
         "nom": "Walid Azaïez",
-        "poste": "RB"
+        "poste": "RCB"
       },
       {
         "nom": "Radhi Jaïdi",
@@ -407,15 +407,15 @@
       },
       {
         "nom": "Hakim Nouira",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Tarek Thabet",
         "poste": "LB"
       },
       {
+        "nom": "Tarek Thabet",
+        "poste": "RB"
+      },
+      {
         "nom": "Mohamed Bedhiafi",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Mourad Melki",
@@ -423,7 +423,7 @@
       },
       {
         "nom": " Adailton Pereira Dos Santos (Ady)",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Hassen Gabsi",
@@ -462,15 +462,15 @@
       },
       {
         "nom": "Larbi Jabeur",
-        "poste": "LCB"
+        "poste": "RCB"
       },
       {
         "nom": "Obinna Nwaneri",
-        "poste": "LB"
+        "poste": "RCB"
       },
       {
         "nom": "Saifallah Mahjoubi",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Kamel Zaïem",
@@ -478,7 +478,7 @@
       },
       {
         "nom": "Mourad Melki",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Walid Tayeb",
@@ -486,11 +486,11 @@
       },
       {
         "nom": "Radhouane Ben Ouanès",
-        "poste": "ST"
+        "poste": "LW"
       },
       {
         "nom": "Michael Eneramo",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -513,19 +513,19 @@
       },
       {
         "nom": "Khalil Chemmam",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Ali Abdi",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Zied Derbali",
         "poste": "LB"
       },
       {
+        "nom": "Ali Abdi",
+        "poste": "LB"
+      },
+      {
+        "nom": "Zied Derbali",
+        "poste": "RCB"
+      },
+      {
         "nom": "Khaled Korbi",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Zine Abidine Souissi",
@@ -533,19 +533,19 @@
       },
       {
         "nom": "Youssef Msakni",
-        "poste": "LCM"
+        "poste": "LW"
       },
       {
         "nom": "Henri Bienvenu",
-        "poste": "RW"
-      },
-      {
-        "nom": "Oussama Darragi",
         "poste": "ST"
       },
       {
+        "nom": "Oussama Darragi",
+        "poste": "CM"
+      },
+      {
         "nom": "Michael Eneramo",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -568,19 +568,19 @@
       },
       {
         "nom": "Khalil Chemmam",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Ali Abdi",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Zied Derbali",
         "poste": "LB"
       },
       {
+        "nom": "Ali Abdi",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Zied Derbali",
+        "poste": "LCB"
+      },
+      {
         "nom": "Zine Abidine Souissi",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Khaled Korbi",
@@ -588,11 +588,11 @@
       },
       {
         "nom": "Youssef Msakni",
-        "poste": "LCM"
+        "poste": "LW"
       },
       {
         "nom": "Oussama Darragi",
-        "poste": "RW"
+        "poste": "CM"
       },
       {
         "nom": "Henri Bienvenu",
@@ -600,7 +600,7 @@
       },
       {
         "nom": "Michael Eneramo",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -623,19 +623,19 @@
       },
       {
         "nom": "Khalil Chemmam",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Zied Derbali",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Syam Ben Youssef",
         "poste": "LB"
       },
       {
+        "nom": "Zied Derbali",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Syam Ben Youssef",
+        "poste": "RCB"
+      },
+      {
         "nom": "Zine Abidine Souissi",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Oussama Boughanmi",
@@ -643,11 +643,11 @@
       },
       {
         "nom": "Wajdi Bouazzi",
-        "poste": "LCM"
+        "poste": "LW"
       },
       {
         "nom": "Youssef Msakni",
-        "poste": "RW"
+        "poste": "LW"
       },
       {
         "nom": "Henri Bienvenu",
@@ -655,7 +655,7 @@
       },
       {
         "nom": "Khaled Ayari",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -678,19 +678,19 @@
       },
       {
         "nom": "Khalil Chemmam",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Zied Derbali",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Syam Ben Youssef",
         "poste": "LB"
       },
       {
+        "nom": "Zied Derbali",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Syam Ben Youssef",
+        "poste": "RCB"
+      },
+      {
         "nom": "Janvier Bessala",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Guy Roger Toindouba",
@@ -698,11 +698,11 @@
       },
       {
         "nom": "Khaled Korbi",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Wajdi Bouazzi",
-        "poste": "RW"
+        "poste": "LW"
       },
       {
         "nom": "Khaled Ayari",
@@ -710,7 +710,7 @@
       },
       {
         "nom": "Michael Eneramo",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -733,19 +733,19 @@
       },
       {
         "nom": "Khalil Chemmam",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Zied Derbali",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Syam Ben Youssef",
         "poste": "LB"
       },
       {
+        "nom": "Zied Derbali",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Syam Ben Youssef",
+        "poste": "RCB"
+      },
+      {
         "nom": "Guy Roger Toindouba",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Khaled Korbi",
@@ -753,11 +753,11 @@
       },
       {
         "nom": "Youssef Msakni",
-        "poste": "LCM"
+        "poste": "LW"
       },
       {
         "nom": "Wajdi Bouazzi",
-        "poste": "RW"
+        "poste": "LW"
       },
       {
         "nom": "Michael Eneramo",
@@ -765,7 +765,7 @@
       },
       {
         "nom": "Khaled Ayari",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -788,19 +788,19 @@
       },
       {
         "nom": "Khalil Chemmam",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Zied Derbali",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Syam Ben Youssef",
         "poste": "LB"
       },
       {
+        "nom": "Zied Derbali",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Syam Ben Youssef",
+        "poste": "RCB"
+      },
+      {
         "nom": "Guy Roger Toindouba",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Khaled Korbi",
@@ -808,19 +808,19 @@
       },
       {
         "nom": "Youssef Msakni",
-        "poste": "LCM"
+        "poste": "LW"
       },
       {
         "nom": "Oussama Darragi",
-        "poste": "RW"
+        "poste": "CM"
       },
       {
         "nom": "Wajdi Bouazzi",
-        "poste": "ST"
+        "poste": "LW"
       },
       {
         "nom": "Michael Eneramo",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -843,19 +843,19 @@
       },
       {
         "nom": "Khalil Chemmam",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Walid Hichri",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Mohamed Ben Mansour",
         "poste": "LB"
       },
       {
+        "nom": "Walid Hichri",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Mohamed Ben Mansour",
+        "poste": "RCB"
+      },
+      {
         "nom": "Majdi Traoui",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Khaled Korbi",
@@ -863,11 +863,11 @@
       },
       {
         "nom": "Youssef Msakni",
-        "poste": "LCM"
+        "poste": "LW"
       },
       {
         "nom": "Oussama Darragi",
-        "poste": "RW"
+        "poste": "CM"
       },
       {
         "nom": "Michael Eneramo",
@@ -875,7 +875,7 @@
       },
       {
         "nom": "Khaled Khelifa",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -894,23 +894,23 @@
       },
       {
         "nom": "Mohamed Bachtobji",
-        "poste": "RB"
-      },
-      {
-        "nom": "Khalil Chemmam",
         "poste": "RCB"
       },
       {
-        "nom": "Walid Hichri",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Mohamed Ben Mansour",
+        "nom": "Khalil Chemmam",
         "poste": "LB"
       },
       {
+        "nom": "Walid Hichri",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Mohamed Ben Mansour",
+        "poste": "RCB"
+      },
+      {
         "nom": "Majdi Traoui",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Khaled Korbi",
@@ -918,19 +918,19 @@
       },
       {
         "nom": "Harrison Afful",
-        "poste": "LCM"
+        "poste": "RB"
       },
       {
         "nom": "Youssef Msakni",
-        "poste": "RW"
+        "poste": "LW"
       },
       {
         "nom": "Oussama Darragi",
-        "poste": "ST"
+        "poste": "CM"
       },
       {
         "nom": "Michael Eneramo",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -953,31 +953,31 @@
       },
       {
         "nom": "Khalil Chemmam",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Walid Hichri",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Mohamed Ben Mansour",
         "poste": "LB"
       },
       {
-        "nom": "Guy Roger Toindouba",
-        "poste": "RCM"
+        "nom": "Walid Hichri",
+        "poste": "RCB"
       },
       {
-        "nom": "Youssef Msakni",
+        "nom": "Mohamed Ben Mansour",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Guy Roger Toindouba",
         "poste": "CM"
       },
       {
+        "nom": "Youssef Msakni",
+        "poste": "LW"
+      },
+      {
         "nom": "Oussama Darragi",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Sameh Derbali",
-        "poste": "RW"
+        "poste": "RB"
       },
       {
         "nom": "Khaled Khelifa",
@@ -985,7 +985,7 @@
       },
       {
         "nom": "Michael Eneramo",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -1012,7 +1012,7 @@
       },
       {
         "nom": "Walid Hichri",
-        "poste": "LCB"
+        "poste": "RCB"
       },
       {
         "nom": "Khalil Chemmam",
@@ -1020,7 +1020,7 @@
       },
       {
         "nom": "Khaled Korbi",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Majdi Traoui",
@@ -1028,15 +1028,15 @@
       },
       {
         "nom": "Harrison Afful",
-        "poste": "LCM"
+        "poste": "RB"
       },
       {
         "nom": "Wajdi Bouazzi",
-        "poste": "RW"
+        "poste": "LW"
       },
       {
         "nom": "Oussama Darragi",
-        "poste": "ST"
+        "poste": "CM"
       },
       {
         "nom": "Youssef Msakni",
@@ -1059,7 +1059,7 @@
       },
       {
         "nom": "Idrissa Coulibaly",
-        "poste": "RB"
+        "poste": "RCB"
       },
       {
         "nom": "Walid Hichri",
@@ -1067,7 +1067,7 @@
       },
       {
         "nom": "Yaya Banana",
-        "poste": "LCB"
+        "poste": "RCB"
       },
       {
         "nom": "Khalil Chemmam",
@@ -1075,7 +1075,7 @@
       },
       {
         "nom": "Khaled Korbi",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Majdi Traoui",
@@ -1083,19 +1083,19 @@
       },
       {
         "nom": "Khaled Mouelhi",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Wajdi Bouazzi",
-        "poste": "RW"
+        "poste": "LW"
       },
       {
         "nom": "Youssef Msakni",
-        "poste": "ST"
+        "poste": "LW"
       },
       {
         "nom": "Yannick N'Djeng",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -1122,7 +1122,7 @@
       },
       {
         "nom": "Yaya Banana",
-        "poste": "LCB"
+        "poste": "RCB"
       },
       {
         "nom": "Khalil Chemmam",
@@ -1130,7 +1130,7 @@
       },
       {
         "nom": "Khaled Korbi",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Majdi Traoui",
@@ -1138,19 +1138,19 @@
       },
       {
         "nom": "Wajdi Bouazzi",
-        "poste": "LCM"
+        "poste": "LW"
       },
       {
         "nom": "Youssef Msakni",
-        "poste": "RW"
+        "poste": "LW"
       },
       {
         "nom": "Oussama Darragi",
-        "poste": "ST"
+        "poste": "CM"
       },
       {
         "nom": "Yannick N'Djeng",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -1177,7 +1177,7 @@
       },
       {
         "nom": "Chamseddine Dhaouadi",
-        "poste": "LCB"
+        "poste": "RCB"
       },
       {
         "nom": "Khalil Chemmam",
@@ -1185,7 +1185,7 @@
       },
       {
         "nom": "Houcine Ragued",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Khaled Mouelhi",
@@ -1193,11 +1193,11 @@
       },
       {
         "nom": "Majdi Traoui",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Harrison Afful",
-        "poste": "RW"
+        "poste": "RB"
       },
       {
         "nom": "Haythem Jouini",
@@ -1228,19 +1228,19 @@
       },
       {
         "nom": "Khalil Chemmam",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Chamseddine Dhaouadi",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Mohamed Ben Mansour",
         "poste": "LB"
       },
       {
+        "nom": "Chamseddine Dhaouadi",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Mohamed Ben Mansour",
+        "poste": "RCB"
+      },
+      {
         "nom": "Houcine Ragued",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Thierry Makon Nloga",
@@ -1248,11 +1248,11 @@
       },
       {
         "nom": "Harrison Afful",
-        "poste": "LCM"
+        "poste": "RB"
       },
       {
         "nom": "Oussama Darragi",
-        "poste": "RW"
+        "poste": "CM"
       },
       {
         "nom": "Ahmed Akaichi",
@@ -1260,7 +1260,7 @@
       },
       {
         "nom": "Haythem Jouini",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -1283,19 +1283,19 @@
       },
       {
         "nom": "Mohamed Amine Nefzi",
-        "poste": "RCB"
+        "poste": "RB"
       },
       {
         "nom": "Mohamed Ali Yaâkoubi",
-        "poste": "LCB"
+        "poste": "RCB"
       },
       {
         "nom": "Ali Machani",
-        "poste": "LB"
+        "poste": "RCB"
       },
       {
         "nom": "Houcine Ragued",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Moez Abboud",
@@ -1303,7 +1303,7 @@
       },
       {
         "nom": "Ghaylène Chaâlali",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Idriss Mhirsi",
@@ -1315,7 +1315,7 @@
       },
       {
         "nom": "Haythem Jouini",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -1338,19 +1338,19 @@
       },
       {
         "nom": "Iheb Mbarki",
-        "poste": "RCB"
+        "poste": "RB"
       },
       {
         "nom": "Chamseddine Dhaouadi",
-        "poste": "LCB"
+        "poste": "RCB"
       },
       {
         "nom": "Mohamed Ali Yaâkoubi",
-        "poste": "LB"
+        "poste": "RCB"
       },
       {
         "nom": "Houcine Ragued",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Fousseny Coulibaly",
@@ -1358,7 +1358,7 @@
       },
       {
         "nom": "Saad Bguir",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Idriss Mhirsi",
@@ -1370,7 +1370,7 @@
       },
       {
         "nom": "Taha Yassine Khenissi",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -1393,19 +1393,19 @@
       },
       {
         "nom": "Khalil Chemmam",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Chamseddine Dhaouadi",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Mohamed Ali Yaâkoubi",
         "poste": "LB"
       },
       {
+        "nom": "Chamseddine Dhaouadi",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Mohamed Ali Yaâkoubi",
+        "poste": "RCB"
+      },
+      {
         "nom": "Houcine Ragued",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Ghaylène Chaâlali",
@@ -1413,19 +1413,19 @@
       },
       {
         "nom": "Adam Rejaïbi",
-        "poste": "LCM"
-      },
-      {
-        "nom": "Saad Bguir",
         "poste": "RW"
       },
       {
+        "nom": "Saad Bguir",
+        "poste": "CM"
+      },
+      {
         "nom": "Samuel Eduok",
-        "poste": "ST"
+        "poste": "LW"
       },
       {
         "nom": "Haythem Jouini",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -1448,19 +1448,19 @@
       },
       {
         "nom": "Khalil Chemmam",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Ali Machani",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Chamseddine Dhaouadi",
         "poste": "LB"
       },
       {
+        "nom": "Ali Machani",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Chamseddine Dhaouadi",
+        "poste": "RCB"
+      },
+      {
         "nom": "Ferjani Sassi",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Ghaylène Chaâlali",
@@ -1468,7 +1468,7 @@
       },
       {
         "nom": "Saad Bguir",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Anice Badri",
@@ -1480,7 +1480,7 @@
       },
       {
         "nom": "Taha Yassine Khenissi",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -1499,23 +1499,23 @@
       },
       {
         "nom": "Aymen Ben Mohamed",
-        "poste": "RB"
-      },
-      {
-        "nom": "Iheb Mbarki",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Hichem Belkaroui",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Chamseddine Dhaouadi",
         "poste": "LB"
       },
       {
+        "nom": "Iheb Mbarki",
+        "poste": "RB"
+      },
+      {
+        "nom": "Hichem Belkaroui",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Chamseddine Dhaouadi",
+        "poste": "RCB"
+      },
+      {
         "nom": "Idrissa Coulibaly",
-        "poste": "RCM"
+        "poste": "RCB"
       },
       {
         "nom": "Ferjani Sassi",
@@ -1523,19 +1523,19 @@
       },
       {
         "nom": "Ghaylène Chaâlali",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Saad Bguir",
-        "poste": "RW"
+        "poste": "CM"
       },
       {
         "nom": "Adam Rejaïbi",
-        "poste": "ST"
+        "poste": "RW"
       },
       {
         "nom": "Taha Yassine Khenissi",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -1554,23 +1554,23 @@
       },
       {
         "nom": "Khalil Chemmam",
-        "poste": "RB"
-      },
-      {
-        "nom": "Sameh Derbali",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Chamseddine Dhaouadi",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Ali Machani",
         "poste": "LB"
       },
       {
+        "nom": "Sameh Derbali",
+        "poste": "RB"
+      },
+      {
+        "nom": "Chamseddine Dhaouadi",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Ali Machani",
+        "poste": "RCB"
+      },
+      {
         "nom": "Fousseny Coulibaly",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Franck Kom",
@@ -1578,7 +1578,7 @@
       },
       {
         "nom": "Anice Badri",
-        "poste": "LCM"
+        "poste": "RW"
       },
       {
         "nom": "Maher Ben sghaïer",
@@ -1586,11 +1586,11 @@
       },
       {
         "nom": "Saad Bguir",
-        "poste": "ST"
+        "poste": "CM"
       },
       {
         "nom": "Haythem Jouini",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -1613,19 +1613,19 @@
       },
       {
         "nom": "Khalil Chemmam",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Chamseddine Dhaouadi",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Montassar Talbi",
         "poste": "LB"
       },
       {
+        "nom": "Chamseddine Dhaouadi",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Montassar Talbi",
+        "poste": "RCB"
+      },
+      {
         "nom": "Fousseny Coulibaly",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Franck Kom",
@@ -1633,19 +1633,19 @@
       },
       {
         "nom": "Anice Ben Hatira",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Med Youcef Belaïli",
-        "poste": "RW"
+        "poste": "LW"
       },
       {
         "nom": "Saad Bguir",
-        "poste": "ST"
+        "poste": "CM"
       },
       {
         "nom": "Taha Yassine Khenissi",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -1668,11 +1668,11 @@
       },
       {
         "nom": "Houcine Rabiî",
-        "poste": "RCB"
+        "poste": "LB"
       },
       {
         "nom": "Chamseddine Dhaouadi",
-        "poste": "LCB"
+        "poste": "RCB"
       },
       {
         "nom": "Khalil Chemmam",
@@ -1680,7 +1680,7 @@
       },
       {
         "nom": "Franck Kom",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Fousseny Coulibaly",
@@ -1688,7 +1688,7 @@
       },
       {
         "nom": "Saad Bguir",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Anice Badri",
@@ -1696,7 +1696,7 @@
       },
       {
         "nom": "Med Youcef Belaïli",
-        "poste": "ST"
+        "poste": "LW"
       },
       {
         "nom": "Bilel Mejri",
@@ -1719,7 +1719,7 @@
       },
       {
         "nom": "Aymen Ben Mahmoud",
-        "poste": "RB"
+        "poste": "RCB"
       },
       {
         "nom": "Chamseddine Dhaouadi",
@@ -1727,7 +1727,7 @@
       },
       {
         "nom": "Sameh Derbali",
-        "poste": "LCB"
+        "poste": "RB"
       },
       {
         "nom": "Aymen Ben Mohamed",
@@ -1735,7 +1735,7 @@
       },
       {
         "nom": "Maher Ben sghaïer",
-        "poste": "RCM"
+        "poste": "RW"
       },
       {
         "nom": "Med Amine El Meskini",
@@ -1743,19 +1743,19 @@
       },
       {
         "nom": "Saad Bguir",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Haythem Jouini",
-        "poste": "RW"
-      },
-      {
-        "nom": "Anice Badri",
         "poste": "ST"
       },
       {
+        "nom": "Anice Badri",
+        "poste": "RW"
+      },
+      {
         "nom": "Taha Yassine Khenissi",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -1778,11 +1778,11 @@
       },
       {
         "nom": "Aymen Ben Mohamed",
-        "poste": "RCB"
+        "poste": "LB"
       },
       {
         "nom": "Chamseddine Dhaouadi",
-        "poste": "LCB"
+        "poste": "RCB"
       },
       {
         "nom": "Khalil Chemmam",
@@ -1790,7 +1790,7 @@
       },
       {
         "nom": "Franck Kom",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Fousseny Coulibaly",
@@ -1798,7 +1798,7 @@
       },
       {
         "nom": "Ghaylène Chaâlali",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Anice Badri",
@@ -1806,11 +1806,11 @@
       },
       {
         "nom": "Med Youcef Belaïli",
-        "poste": "ST"
+        "poste": "LW"
       },
       {
         "nom": "Taha Yassine Khenissi",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -1833,19 +1833,19 @@
       },
       {
         "nom": "Houcine Rabiî",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Mohamed Ali Yaâkoubi",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Aymen Ben Mahmoud",
         "poste": "LB"
       },
       {
+        "nom": "Mohamed Ali Yaâkoubi",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Aymen Ben Mahmoud",
+        "poste": "RCB"
+      },
+      {
         "nom": "Med Amine El Meskini",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Med Ali Ben Romdhane",
@@ -1853,7 +1853,7 @@
       },
       {
         "nom": "Med Wael Larbi",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Maher Ben sghaïer",
@@ -1861,11 +1861,11 @@
       },
       {
         "nom": "Bilel Mejri",
-        "poste": "ST"
+        "poste": "LW"
       },
       {
         "nom": "Taha Yassine Khenissi",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -1888,19 +1888,19 @@
       },
       {
         "nom": "Aymen Ben Mohamed",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Chamseddine Dhaouadi",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Mohamed Ali Yaâkoubi",
         "poste": "LB"
       },
       {
+        "nom": "Chamseddine Dhaouadi",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Mohamed Ali Yaâkoubi",
+        "poste": "RCB"
+      },
+      {
         "nom": "Franck Kom",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Fousseny Coulibaly",
@@ -1908,7 +1908,7 @@
       },
       {
         "nom": "Ghaylène Chaâlali",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Anice Badri",
@@ -1916,11 +1916,11 @@
       },
       {
         "nom": "Med Youcef Belaïli",
-        "poste": "ST"
+        "poste": "LW"
       },
       {
         "nom": "Taha Yassine Khenissi",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -1943,11 +1943,11 @@
       },
       {
         "nom": "Houcine Rabiî",
-        "poste": "RCB"
+        "poste": "LB"
       },
       {
         "nom": "Chamseddine Dhaouadi",
-        "poste": "LCB"
+        "poste": "RCB"
       },
       {
         "nom": "Khalil Chemmam",
@@ -1955,7 +1955,7 @@
       },
       {
         "nom": "Franck Kom",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Fousseny Coulibaly",
@@ -1963,7 +1963,7 @@
       },
       {
         "nom": "Ghaylène Chaâlali",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Anice Badri",
@@ -1971,11 +1971,11 @@
       },
       {
         "nom": "Med Youcef Belaïli",
-        "poste": "ST"
+        "poste": "LW"
       },
       {
         "nom": "Taha Yassine Khenissi",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -1998,11 +1998,11 @@
       },
       {
         "nom": "Aymen Ben Mohamed",
-        "poste": "RCB"
+        "poste": "LB"
       },
       {
         "nom": "Mohamed Ali Yaâkoubi",
-        "poste": "LCB"
+        "poste": "RCB"
       },
       {
         "nom": "Khalil Chemmam",
@@ -2010,7 +2010,7 @@
       },
       {
         "nom": "Fousseny Coulibaly",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Ghaylène Chaâlali",
@@ -2018,7 +2018,7 @@
       },
       {
         "nom": "Saad Bguir",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Anice Badri",
@@ -2026,11 +2026,11 @@
       },
       {
         "nom": "Med Youcef Belaïli",
-        "poste": "ST"
+        "poste": "LW"
       },
       {
         "nom": "Taha Yassine Khenissi",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -2049,23 +2049,23 @@
       },
       {
         "nom": "Med Amine El Meskini",
-        "poste": "RB"
+        "poste": "CM"
       },
       {
         "nom": "Aymen Ben Mohamed",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Chamseddine Dhaouadi",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Mohamed Ali Yaâkoubi",
         "poste": "LB"
       },
       {
+        "nom": "Chamseddine Dhaouadi",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Mohamed Ali Yaâkoubi",
+        "poste": "RCB"
+      },
+      {
         "nom": "Fousseny Coulibaly",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Franck Kom",
@@ -2073,7 +2073,7 @@
       },
       {
         "nom": "Ghaylène Chaâlali",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Anice Badri",
@@ -2081,11 +2081,11 @@
       },
       {
         "nom": "Med Youcef Belaïli",
-        "poste": "ST"
+        "poste": "LW"
       },
       {
         "nom": "Taha Yassine Khenissi",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -2104,15 +2104,15 @@
       },
       {
         "nom": "Med Amine El Meskini",
-        "poste": "RB"
+        "poste": "CM"
       },
       {
         "nom": "Aymen Ben Mohamed",
-        "poste": "RCB"
+        "poste": "LB"
       },
       {
         "nom": "Chamseddine Dhaouadi",
-        "poste": "LCB"
+        "poste": "RCB"
       },
       {
         "nom": "Khalil Chemmam",
@@ -2120,7 +2120,7 @@
       },
       {
         "nom": "Fousseny Coulibaly",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Franck Kom",
@@ -2128,19 +2128,19 @@
       },
       {
         "nom": "Ghaylène Chaâlali",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Hamdou Elhouni",
-        "poste": "RW"
+        "poste": "LW"
       },
       {
         "nom": "Med Youcef Belaïli",
-        "poste": "ST"
+        "poste": "LW"
       },
       {
         "nom": "Taha Yassine Khenissi",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -2159,15 +2159,15 @@
       },
       {
         "nom": "Med Amine El Meskini",
-        "poste": "RB"
+        "poste": "CM"
       },
       {
         "nom": "Aymen Ben Mohamed",
-        "poste": "RCB"
+        "poste": "LB"
       },
       {
         "nom": "Chamseddine Dhaouadi",
-        "poste": "LCB"
+        "poste": "RCB"
       },
       {
         "nom": "Khalil Chemmam",
@@ -2175,7 +2175,7 @@
       },
       {
         "nom": "Fousseny Coulibaly",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Franck Kom",
@@ -2183,7 +2183,7 @@
       },
       {
         "nom": "Ghaylène Chaâlali",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Anice Badri",
@@ -2191,11 +2191,11 @@
       },
       {
         "nom": "Med Youcef Belaïli",
-        "poste": "ST"
+        "poste": "LW"
       },
       {
         "nom": "Taha Yassine Khenissi",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -2218,11 +2218,11 @@
       },
       {
         "nom": "Aymen Ben Mohamed",
-        "poste": "RCB"
+        "poste": "LB"
       },
       {
         "nom": "Chamseddine Dhaouadi",
-        "poste": "LCB"
+        "poste": "RCB"
       },
       {
         "nom": "Khalil Chemmam",
@@ -2230,7 +2230,7 @@
       },
       {
         "nom": "Fousseny Coulibaly",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Franck Kom",
@@ -2238,7 +2238,7 @@
       },
       {
         "nom": "Ghaylène Chaâlali",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Anice Badri",
@@ -2246,11 +2246,11 @@
       },
       {
         "nom": "Med Youcef Belaïli",
-        "poste": "ST"
+        "poste": "LW"
       },
       {
         "nom": "Junior Lokosa",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -2273,11 +2273,11 @@
       },
       {
         "nom": "Aymen Ben Mohamed",
-        "poste": "RCB"
+        "poste": "LB"
       },
       {
         "nom": "Mohamed Ali Yaâkoubi",
-        "poste": "LCB"
+        "poste": "RCB"
       },
       {
         "nom": "Khalil Chemmam",
@@ -2285,7 +2285,7 @@
       },
       {
         "nom": "Fousseny Coulibaly",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Franck Kom",
@@ -2293,7 +2293,7 @@
       },
       {
         "nom": "Saad Bguir",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Anice Badri",
@@ -2301,11 +2301,11 @@
       },
       {
         "nom": "Med Youcef Belaïli",
-        "poste": "ST"
+        "poste": "LW"
       },
       {
         "nom": "Taha Yassine Khenissi",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -2328,19 +2328,19 @@
       },
       {
         "nom": "Ilyes Chetti",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Mohamed Ali Yaâkoubi",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Abdelkader Bedrane",
         "poste": "LB"
       },
       {
+        "nom": "Mohamed Ali Yaâkoubi",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Abdelkader Bedrane",
+        "poste": "RCB"
+      },
+      {
         "nom": "Fousseny Coulibaly",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Kwame Bonsu",
@@ -2348,7 +2348,7 @@
       },
       {
         "nom": "Raouf Benguit",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Anice Badri",
@@ -2356,11 +2356,11 @@
       },
       {
         "nom": "Hamdou Elhouni",
-        "poste": "ST"
+        "poste": "LW"
       },
       {
         "nom": "Ibrahima Ouattara",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -2379,7 +2379,7 @@
       },
       {
         "nom": "Ilyes Chetti",
-        "poste": "RB"
+        "poste": "LB"
       },
       {
         "nom": "Mohamed Ali Yaâkoubi",
@@ -2387,15 +2387,15 @@
       },
       {
         "nom": "Chamseddine Dhaouadi",
-        "poste": "LCB"
+        "poste": "RCB"
       },
       {
         "nom": "Iheb Mbarki",
-        "poste": "LB"
+        "poste": "RB"
       },
       {
         "nom": "Fousseny Coulibaly",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Med Ali Ben Romdhane",
@@ -2403,11 +2403,11 @@
       },
       {
         "nom": "Hamdou Elhouni",
-        "poste": "LCM"
+        "poste": "LW"
       },
       {
         "nom": "Raouf Benguit",
-        "poste": "RW"
+        "poste": "CM"
       },
       {
         "nom": "Med Ali Ben Hammouda",
@@ -2415,7 +2415,7 @@
       },
       {
         "nom": "Ibrahima Ouattara",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -2438,19 +2438,19 @@
       },
       {
         "nom": "Med Amine Ben Hamida",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Khalil Chemmam",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Med Amine Tougaï",
         "poste": "LB"
       },
       {
+        "nom": "Khalil Chemmam",
+        "poste": "LB"
+      },
+      {
+        "nom": "Med Amine Tougaï",
+        "poste": "RCB"
+      },
+      {
         "nom": "Med Ali Ben Romdhane",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Raouf Benguit",
@@ -2458,7 +2458,7 @@
       },
       {
         "nom": "Youssef Mosrati",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Bilel Bensaha",
@@ -2466,11 +2466,11 @@
       },
       {
         "nom": "Abderrahmane Meziane",
-        "poste": "ST"
+        "poste": "LW"
       },
       {
         "nom": "Med Ali Ben Hammouda",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -2493,39 +2493,39 @@
       },
       {
         "nom": "Med Amine Ben Hamida",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Mohamed Ali Yaâkoubi",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Abdelkader Bedrane",
         "poste": "LB"
       },
       {
-        "nom": "Kwame Bonsu",
-        "poste": "RCM"
+        "nom": "Mohamed Ali Yaâkoubi",
+        "poste": "RCB"
       },
       {
-        "nom": "Bilel Bensaha",
+        "nom": "Abdelkader Bedrane",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Kwame Bonsu",
         "poste": "CM"
       },
       {
-        "nom": "Youssef Mosrati",
-        "poste": "LCM"
-      },
-      {
-        "nom": "Zied Berrima",
+        "nom": "Bilel Bensaha",
         "poste": "RW"
       },
       {
-        "nom": "Abderrahmane Meziane",
+        "nom": "Youssef Mosrati",
+        "poste": "CM"
+      },
+      {
+        "nom": "Zied Berrima",
         "poste": "ST"
       },
       {
-        "nom": "Med Ali Ben Hammouda",
+        "nom": "Abderrahmane Meziane",
         "poste": "LW"
+      },
+      {
+        "nom": "Med Ali Ben Hammouda",
+        "poste": "ST"
       }
     ]
   },
@@ -2548,11 +2548,11 @@
       },
       {
         "nom": "Ilyes Chetti",
-        "poste": "RCB"
+        "poste": "LB"
       },
       {
         "nom": "Abdelkader Bedrane",
-        "poste": "LCB"
+        "poste": "RCB"
       },
       {
         "nom": "Khalil Chemmam",
@@ -2560,7 +2560,7 @@
       },
       {
         "nom": "Fousseny Coulibaly",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Med Ali Ben Romdhane",
@@ -2568,19 +2568,19 @@
       },
       {
         "nom": "Ghaylène Chaâlali",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Alaeddine Marzouki",
-        "poste": "RW"
-      },
-      {
-        "nom": "Hamdou Elhouni",
         "poste": "ST"
       },
       {
-        "nom": "Taha Yassine Khenissi",
+        "nom": "Hamdou Elhouni",
         "poste": "LW"
+      },
+      {
+        "nom": "Taha Yassine Khenissi",
+        "poste": "ST"
       }
     ]
   },
@@ -2603,39 +2603,39 @@
       },
       {
         "nom": "Ilyes Chetti",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Mohamed Ali Yaâkoubi",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Abdelkader Bedrane",
         "poste": "LB"
       },
       {
-        "nom": "Fousseny Coulibaly",
-        "poste": "RCM"
+        "nom": "Mohamed Ali Yaâkoubi",
+        "poste": "RCB"
       },
       {
-        "nom": "Abderrahmane Meziane",
+        "nom": "Abdelkader Bedrane",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Fousseny Coulibaly",
         "poste": "CM"
       },
       {
+        "nom": "Abderrahmane Meziane",
+        "poste": "LW"
+      },
+      {
         "nom": "Ghaylène Chaâlali",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Alaeddine Marzouki",
-        "poste": "RW"
-      },
-      {
-        "nom": "Hamdou Elhouni",
         "poste": "ST"
       },
       {
-        "nom": "Taha Yassine Khenissi",
+        "nom": "Hamdou Elhouni",
         "poste": "LW"
+      },
+      {
+        "nom": "Taha Yassine Khenissi",
+        "poste": "ST"
       }
     ]
   },
@@ -2658,19 +2658,19 @@
       },
       {
         "nom": "Ilyes Chetti",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Mohamed Ali Yaâkoubi",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Abdelkader Bedrane",
         "poste": "LB"
       },
       {
+        "nom": "Mohamed Ali Yaâkoubi",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Abdelkader Bedrane",
+        "poste": "RCB"
+      },
+      {
         "nom": "Fousseny Coulibaly",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Med Ali Ben Romdhane",
@@ -2678,19 +2678,19 @@
       },
       {
         "nom": "Raouf Benguit",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Taha Yassine Khenissi",
-        "poste": "RW"
-      },
-      {
-        "nom": "Anice Badri",
         "poste": "ST"
       },
       {
+        "nom": "Anice Badri",
+        "poste": "RW"
+      },
+      {
         "nom": "Khalid Abdul Basit",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -2713,19 +2713,19 @@
       },
       {
         "nom": "Ilyes Chetti",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Mohamed Ali Yaâkoubi",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Abdelkader Bedrane",
         "poste": "LB"
       },
       {
+        "nom": "Mohamed Ali Yaâkoubi",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Abdelkader Bedrane",
+        "poste": "RCB"
+      },
+      {
         "nom": "Fousseny Coulibaly",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Med Ali Ben Romdhane",
@@ -2733,19 +2733,19 @@
       },
       {
         "nom": "Raouf Benguit",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Taha Yassine Khenissi",
-        "poste": "RW"
-      },
-      {
-        "nom": "Hamdou Elhouni",
         "poste": "ST"
       },
       {
-        "nom": "Khalid Abdul Basit",
+        "nom": "Hamdou Elhouni",
         "poste": "LW"
+      },
+      {
+        "nom": "Khalid Abdul Basit",
+        "poste": "ST"
       }
     ]
   },
@@ -2768,11 +2768,11 @@
       },
       {
         "nom": "Ilyes Chetti",
-        "poste": "RCB"
+        "poste": "LB"
       },
       {
         "nom": "Abdelkader Bedrane",
-        "poste": "LCB"
+        "poste": "RCB"
       },
       {
         "nom": "Khalil Chemmam",
@@ -2780,7 +2780,7 @@
       },
       {
         "nom": "Fousseny Coulibaly",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Med Ali Ben Romdhane",
@@ -2788,7 +2788,7 @@
       },
       {
         "nom": "Raouf Benguit",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Anice Badri",
@@ -2796,11 +2796,11 @@
       },
       {
         "nom": "Hamdou Elhouni",
-        "poste": "ST"
+        "poste": "LW"
       },
       {
         "nom": "Taha Yassine Khenissi",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -2823,19 +2823,19 @@
       },
       {
         "nom": "Med Amine Ben Hamida",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Med Amine Tougaï",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Heni Amamou",
         "poste": "LB"
       },
       {
+        "nom": "Med Amine Tougaï",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Heni Amamou",
+        "poste": "RCB"
+      },
+      {
         "nom": "Ghaylène Chaâlali",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Med Ali Ben Romdhane",
@@ -2843,7 +2843,7 @@
       },
       {
         "nom": "Sabir Bougrine",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Rached Arfaoui",
@@ -2851,11 +2851,11 @@
       },
       {
         "nom": "Anayo Iwuala",
-        "poste": "ST"
+        "poste": "RW"
       },
       {
         "nom": "Kingsley Eduwo",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -2878,19 +2878,19 @@
       },
       {
         "nom": "Ghassen Mahrsi",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Sameh Derbali",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Heni Amamou",
         "poste": "LB"
       },
       {
+        "nom": "Sameh Derbali",
+        "poste": "RB"
+      },
+      {
+        "nom": "Heni Amamou",
+        "poste": "RCB"
+      },
+      {
         "nom": "Ghaith Ouahabi",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Montassar Triki",
@@ -2898,11 +2898,11 @@
       },
       {
         "nom": "Anice Badri",
-        "poste": "LCM"
+        "poste": "RW"
       },
       {
         "nom": "Farouk Mimouni",
-        "poste": "RW"
+        "poste": "LW"
       },
       {
         "nom": "David Koffi",
@@ -2910,7 +2910,7 @@
       },
       {
         "nom": "Alaeddine Marzouki",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -2933,19 +2933,19 @@
       },
       {
         "nom": "Ilyes Chetti",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Khalil Chemmam",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Med Amine Tougaï",
         "poste": "LB"
       },
       {
+        "nom": "Khalil Chemmam",
+        "poste": "LB"
+      },
+      {
+        "nom": "Med Amine Tougaï",
+        "poste": "RCB"
+      },
+      {
         "nom": "Fousseny Coulibaly",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Ghaylène Chaâlali",
@@ -2953,11 +2953,11 @@
       },
       {
         "nom": "Med Ali Ben Romdhane",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Sabir Bougrine",
-        "poste": "RW"
+        "poste": "CM"
       },
       {
         "nom": "Med Ali Ben Hammouda",
@@ -2965,7 +2965,7 @@
       },
       {
         "nom": "Kingsley Eduwo",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -2988,19 +2988,19 @@
       },
       {
         "nom": "Ilyes Chetti",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Abdelkader Bedrane",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Med Amine Tougaï",
         "poste": "LB"
       },
       {
+        "nom": "Abdelkader Bedrane",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Med Amine Tougaï",
+        "poste": "RCB"
+      },
+      {
         "nom": "Fousseny Coulibaly",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Med Ali Ben Romdhane",
@@ -3008,7 +3008,7 @@
       },
       {
         "nom": "Sabir Bougrine",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Anice Badri",
@@ -3016,11 +3016,11 @@
       },
       {
         "nom": "Hamdou Elhouni",
-        "poste": "ST"
+        "poste": "LW"
       },
       {
         "nom": "Med Ali Ben Hammouda",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -3043,19 +3043,19 @@
       },
       {
         "nom": "Med Amine Ben Hamida",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Heni Amamou",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Yassine Meriah",
         "poste": "LB"
       },
       {
+        "nom": "Heni Amamou",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Yassine Meriah",
+        "poste": "RCB"
+      },
+      {
         "nom": "Fousseny Coulibaly",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Med Ali Ben Romdhane",
@@ -3063,7 +3063,7 @@
       },
       {
         "nom": "Sabir Bougrine",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Anice Badri",
@@ -3071,11 +3071,11 @@
       },
       {
         "nom": "Hamdou Elhouni",
-        "poste": "ST"
+        "poste": "LW"
       },
       {
         "nom": "Riadh Benayad",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -3098,19 +3098,19 @@
       },
       {
         "nom": "Med Amine Ben Hamida",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Heni Amamou",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Yassine Meriah",
         "poste": "LB"
       },
       {
+        "nom": "Heni Amamou",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Yassine Meriah",
+        "poste": "RCB"
+      },
+      {
         "nom": "Fousseny Coulibaly",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Sabir Bougrine",
@@ -3118,7 +3118,7 @@
       },
       {
         "nom": "Med Ali Ben Romdhane",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Anice Badri",
@@ -3126,11 +3126,11 @@
       },
       {
         "nom": "Hamdou Elhouni",
-        "poste": "ST"
+        "poste": "LW"
       },
       {
         "nom": "Riadh Benayad",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -3153,19 +3153,19 @@
       },
       {
         "nom": "Med Amine Ben Hamida",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Yassine Meriah",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Med Amine Tougaï",
         "poste": "LB"
       },
       {
+        "nom": "Yassine Meriah",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Med Amine Tougaï",
+        "poste": "RCB"
+      },
+      {
         "nom": "Ghaylène Chaâlali",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Med Ali Ben Romdhane",
@@ -3173,7 +3173,7 @@
       },
       {
         "nom": "Sabir Bougrine",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Anice Badri",
@@ -3181,11 +3181,11 @@
       },
       {
         "nom": "Hamdou Elhouni",
-        "poste": "ST"
+        "poste": "LW"
       },
       {
         "nom": "Med Ali Ben Hammouda",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -3208,19 +3208,19 @@
       },
       {
         "nom": "Med Amine Ben Hamida",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Med Amine Tougaï",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Yassine Meriah",
         "poste": "LB"
       },
       {
+        "nom": "Med Amine Tougaï",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Yassine Meriah",
+        "poste": "RCB"
+      },
+      {
         "nom": "Fousseny Coulibaly",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Med Ali Ben Romdhane",
@@ -3228,19 +3228,19 @@
       },
       {
         "nom": "Mootez Zaddem",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Riadh Benayad",
-        "poste": "RW"
-      },
-      {
-        "nom": "Hamdou Elhouni",
         "poste": "ST"
       },
       {
-        "nom": "Med Ali Ben Hammouda",
+        "nom": "Hamdou Elhouni",
         "poste": "LW"
+      },
+      {
+        "nom": "Med Ali Ben Hammouda",
+        "poste": "ST"
       }
     ]
   },
@@ -3263,19 +3263,19 @@
       },
       {
         "nom": "Med Amine Ben Hamida",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Heni Amamou",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Med Amine Tougaï",
         "poste": "LB"
       },
       {
+        "nom": "Heni Amamou",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Med Amine Tougaï",
+        "poste": "RCB"
+      },
+      {
         "nom": "Yassine Meriah",
-        "poste": "RCM"
+        "poste": "RCB"
       },
       {
         "nom": "Fousseny Coulibaly",
@@ -3283,19 +3283,19 @@
       },
       {
         "nom": "Mootez Zaddem",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Med Ali Ben Romdhane",
-        "poste": "RW"
+        "poste": "CM"
       },
       {
         "nom": "Sabir Bougrine",
-        "poste": "ST"
+        "poste": "CM"
       },
       {
         "nom": "Med Ali Ben Hammouda",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -3318,19 +3318,19 @@
       },
       {
         "nom": "Med Amine Ben Hamida",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Yassine Meriah",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Med Amine Tougaï",
         "poste": "LB"
       },
       {
+        "nom": "Yassine Meriah",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Med Amine Tougaï",
+        "poste": "RCB"
+      },
+      {
         "nom": "Fousseny Coulibaly",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Med Ali Ben Romdhane",
@@ -3338,7 +3338,7 @@
       },
       {
         "nom": "Sabir Bougrine",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Rached Arfaoui",
@@ -3346,11 +3346,11 @@
       },
       {
         "nom": "Anice Badri",
-        "poste": "ST"
+        "poste": "RW"
       },
       {
         "nom": "Med Ali Ben Hammouda",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -3373,19 +3373,19 @@
       },
       {
         "nom": "Med Amine Ben Hamida",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Med Amine Tougaï",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Yassine Meriah",
         "poste": "LB"
       },
       {
+        "nom": "Med Amine Tougaï",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Yassine Meriah",
+        "poste": "RCB"
+      },
+      {
         "nom": "Fousseny Coulibaly",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Ghaith Ouahabi",
@@ -3393,7 +3393,7 @@
       },
       {
         "nom": "Med Ali Ben Romdhane",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Anice Badri",
@@ -3401,11 +3401,11 @@
       },
       {
         "nom": "Rached Arfaoui",
-        "poste": "ST"
+        "poste": "RW"
       },
       {
         "nom": "Med Ali Ben Hammouda",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -3428,19 +3428,19 @@
       },
       {
         "nom": "Med Amine Ben Hamida",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Med Amine Tougaï",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Mohamed Ali Yaâkoubi",
         "poste": "LB"
       },
       {
+        "nom": "Med Amine Tougaï",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Mohamed Ali Yaâkoubi",
+        "poste": "RCB"
+      },
+      {
         "nom": "Fousseny Coulibaly",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Med Ali Ben Romdhane",
@@ -3448,7 +3448,7 @@
       },
       {
         "nom": "Sabir Bougrine",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Rached Arfaoui",
@@ -3456,11 +3456,11 @@
       },
       {
         "nom": "Anice Badri",
-        "poste": "ST"
+        "poste": "RW"
       },
       {
         "nom": "Med Ali Ben Hammouda",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -3483,19 +3483,19 @@
       },
       {
         "nom": "Med Amine Ben Hamida",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Yassine Meriah",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Med Amine Tougaï",
         "poste": "LB"
       },
       {
+        "nom": "Yassine Meriah",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Med Amine Tougaï",
+        "poste": "RCB"
+      },
+      {
         "nom": "Zakaria Ayeb",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Ghaith Ouahabi",
@@ -3503,19 +3503,19 @@
       },
       {
         "nom": "Med Ali Ben Romdhane",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Fousseny Coulibaly",
-        "poste": "RW"
+        "poste": "CM"
       },
       {
         "nom": "Hamdou Elhouni",
-        "poste": "ST"
+        "poste": "LW"
       },
       {
         "nom": "Med Ali Ben Hammouda",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -3538,19 +3538,19 @@
       },
       {
         "nom": "Oussama Shili",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Yassine Meriah",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Med Amine Tougaï",
         "poste": "LB"
       },
       {
+        "nom": "Yassine Meriah",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Med Amine Tougaï",
+        "poste": "RCB"
+      },
+      {
         "nom": "Youssouf Oumarou",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Houssem Tka",
@@ -3558,7 +3558,7 @@
       },
       {
         "nom": "Sabir Bougrine",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Mouhammed Abu zryq",
@@ -3566,11 +3566,11 @@
       },
       {
         "nom": "Oussama Bouguerra",
-        "poste": "ST"
+        "poste": "RW"
       },
       {
         "nom": "Med Ali Ben Hammouda",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -3593,19 +3593,19 @@
       },
       {
         "nom": "Oussama Shili",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Yassine Meriah",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Med Amine Tougaï",
         "poste": "LB"
       },
       {
+        "nom": "Yassine Meriah",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Med Amine Tougaï",
+        "poste": "RCB"
+      },
+      {
         "nom": "Ghaith Ouahabi",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Onuche Ogbelu",
@@ -3613,7 +3613,7 @@
       },
       {
         "nom": "Houssem Tka",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Houssem Ghacha",
@@ -3621,11 +3621,11 @@
       },
       {
         "nom": "Oussama Bouguerra",
-        "poste": "ST"
+        "poste": "RW"
       },
       {
         "nom": "Rodrigo Rodrigues",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -3648,19 +3648,19 @@
       },
       {
         "nom": "Med Amine Ben Hamida",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Yassine Meriah",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Med Amine Tougaï",
         "poste": "LB"
       },
       {
+        "nom": "Yassine Meriah",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Med Amine Tougaï",
+        "poste": "RCB"
+      },
+      {
         "nom": "Ghaith Ouahabi",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Houssem Tka",
@@ -3668,7 +3668,7 @@
       },
       {
         "nom": "Yan Sasse",
-        "poste": "LCM"
+        "poste": "RW"
       },
       {
         "nom": "Houssem Ghacha",
@@ -3676,11 +3676,11 @@
       },
       {
         "nom": "Oussama Bouguerra",
-        "poste": "ST"
+        "poste": "RW"
       },
       {
         "nom": "Rodrigo Rodrigues",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -3703,19 +3703,19 @@
       },
       {
         "nom": "Med Amine Ben Hamida",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Yassine Meriah",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Med Amine Tougaï",
         "poste": "LB"
       },
       {
+        "nom": "Yassine Meriah",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Med Amine Tougaï",
+        "poste": "RCB"
+      },
+      {
         "nom": "Roger Aholou",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Ghaylène Chaâlali",
@@ -3723,7 +3723,7 @@
       },
       {
         "nom": "Houssem Tka",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Yan Sasse",
@@ -3731,11 +3731,11 @@
       },
       {
         "nom": "Houssem Ghacha",
-        "poste": "ST"
+        "poste": "RW"
       },
       {
         "nom": "Rodrigo Rodrigues",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -3758,19 +3758,19 @@
       },
       {
         "nom": "Med Amine Ben Hamida",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Yassine Meriah",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Med Amine Tougaï",
         "poste": "LB"
       },
       {
+        "nom": "Yassine Meriah",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Med Amine Tougaï",
+        "poste": "RCB"
+      },
+      {
         "nom": "Roger Aholou",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Ghaylène Chaâlali",
@@ -3778,7 +3778,7 @@
       },
       {
         "nom": "Houssem Tka",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Yan Sasse",
@@ -3786,11 +3786,11 @@
       },
       {
         "nom": "Houssem Ghacha",
-        "poste": "ST"
+        "poste": "RW"
       },
       {
         "nom": "Rodrigo Rodrigues",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -3813,19 +3813,19 @@
       },
       {
         "nom": "Med Amine Ben Hamida",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Yassine Meriah",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Med Amine Tougaï",
         "poste": "LB"
       },
       {
+        "nom": "Yassine Meriah",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Med Amine Tougaï",
+        "poste": "RCB"
+      },
+      {
         "nom": "Roger Aholou",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Ghaylène Chaâlali",
@@ -3833,7 +3833,7 @@
       },
       {
         "nom": "Houssem Tka",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Yan Sasse",
@@ -3841,11 +3841,11 @@
       },
       {
         "nom": "Oussama Bouguerra",
-        "poste": "ST"
+        "poste": "RW"
       },
       {
         "nom": "Rodrigo Rodrigues",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -3868,19 +3868,19 @@
       },
       {
         "nom": "Oussama Shili",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Yassine Meriah",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Med Amine Tougaï",
         "poste": "LB"
       },
       {
+        "nom": "Yassine Meriah",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Med Amine Tougaï",
+        "poste": "RCB"
+      },
+      {
         "nom": "Onuche Ogbelu",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Med Wael Derbali",
@@ -3888,7 +3888,7 @@
       },
       {
         "nom": "Zakaria Ayeb",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Yan Sasse",
@@ -3896,11 +3896,11 @@
       },
       {
         "nom": "Houssem Ghacha",
-        "poste": "ST"
+        "poste": "RW"
       },
       {
         "nom": "Med Ali Ben Hammouda",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -3923,19 +3923,19 @@
       },
       {
         "nom": "Oussama Shili",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Heni Amamou",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Koussay Smiri",
         "poste": "LB"
       },
       {
+        "nom": "Heni Amamou",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Koussay Smiri",
+        "poste": "RCB"
+      },
+      {
         "nom": "Ghaith Ouahabi",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Med Wael Derbali",
@@ -3943,19 +3943,19 @@
       },
       {
         "nom": "Zakaria Ayeb",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Montassar Triki",
-        "poste": "RW"
+        "poste": "CM"
       },
       {
         "nom": "Oussama Bouguerra",
-        "poste": "ST"
+        "poste": "RW"
       },
       {
         "nom": "Med Ali Ben Hammouda",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -3978,19 +3978,19 @@
       },
       {
         "nom": "Med Amine Ben Hamida",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Yassine Meriah",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Ghaith Ouahabi",
         "poste": "LB"
       },
       {
+        "nom": "Yassine Meriah",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Ghaith Ouahabi",
+        "poste": "CM"
+      },
+      {
         "nom": "Roger Aholou",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Ghaylène Chaâlali",
@@ -3998,7 +3998,7 @@
       },
       {
         "nom": "Houssem Tka",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Yan Sasse",
@@ -4006,11 +4006,11 @@
       },
       {
         "nom": "Houssem Ghacha",
-        "poste": "ST"
+        "poste": "RW"
       },
       {
         "nom": "Rodrigo Rodrigues",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -4033,19 +4033,19 @@
       },
       {
         "nom": "Med Amine Ben Hamida",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Yassine Meriah",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Med Amine Tougaï",
         "poste": "LB"
       },
       {
+        "nom": "Yassine Meriah",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Med Amine Tougaï",
+        "poste": "RCB"
+      },
+      {
         "nom": "Roger Aholou",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Ghaylène Chaâlali",
@@ -4053,7 +4053,7 @@
       },
       {
         "nom": "Houssem Tka",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Yan Sasse",
@@ -4061,11 +4061,11 @@
       },
       {
         "nom": "Houssem Ghacha",
-        "poste": "ST"
+        "poste": "RW"
       },
       {
         "nom": "Rodrigo Rodrigues",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -4088,19 +4088,19 @@
       },
       {
         "nom": "Med Amine Ben Hamida",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Yassine Meriah",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Med Amine Tougaï",
         "poste": "LB"
       },
       {
+        "nom": "Yassine Meriah",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Med Amine Tougaï",
+        "poste": "RCB"
+      },
+      {
         "nom": "Roger Aholou",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Ghaylène Chaâlali",
@@ -4108,7 +4108,7 @@
       },
       {
         "nom": "Houssem Tka",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Yan Sasse",
@@ -4116,11 +4116,11 @@
       },
       {
         "nom": "Houssem Ghacha",
-        "poste": "ST"
+        "poste": "RW"
       },
       {
         "nom": "Rodrigo Rodrigues",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -4143,19 +4143,19 @@
       },
       {
         "nom": "Med Amine Ben Hamida",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Yassine Meriah",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Med Amine Tougaï",
         "poste": "LB"
       },
       {
+        "nom": "Yassine Meriah",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Med Amine Tougaï",
+        "poste": "RCB"
+      },
+      {
         "nom": "Roger Aholou",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Ghaylène Chaâlali",
@@ -4163,7 +4163,7 @@
       },
       {
         "nom": "Houssem Tka",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Yan Sasse",
@@ -4171,11 +4171,11 @@
       },
       {
         "nom": "Oussama Bouguerra",
-        "poste": "ST"
+        "poste": "RW"
       },
       {
         "nom": "Rodrigo Rodrigues",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -4198,19 +4198,19 @@
       },
       {
         "nom": "Raed Bouchniba",
-        "poste": "RCB"
+        "poste": "RB"
       },
       {
         "nom": "Yassine Meriah",
-        "poste": "LCB"
+        "poste": "RCB"
       },
       {
         "nom": "Med Amine Tougaï",
-        "poste": "LB"
+        "poste": "RCB"
       },
       {
         "nom": "Roger Aholou",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Zakaria Ayeb",
@@ -4218,7 +4218,7 @@
       },
       {
         "nom": "Houssem Tka",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Yan Sasse",
@@ -4226,11 +4226,11 @@
       },
       {
         "nom": "Oussama Bouguerra",
-        "poste": "ST"
+        "poste": "RW"
       },
       {
         "nom": "Rodrigo Rodrigues",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -4253,11 +4253,11 @@
       },
       {
         "nom": "Raed Bouchniba",
-        "poste": "RCB"
+        "poste": "RB"
       },
       {
         "nom": "Yassine Meriah",
-        "poste": "LCB"
+        "poste": "RCB"
       },
       {
         "nom": "Med Amine Ben Hamida",
@@ -4265,7 +4265,7 @@
       },
       {
         "nom": "Roger Aholou",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Houssem Tka",
@@ -4273,7 +4273,7 @@
       },
       {
         "nom": "Onuche Ogbelu",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Andre Bukia",
@@ -4281,11 +4281,11 @@
       },
       {
         "nom": "Oussama Bouguerra",
-        "poste": "ST"
+        "poste": "RW"
       },
       {
         "nom": "Med Ali Ben Hammouda",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -4308,19 +4308,19 @@
       },
       {
         "nom": "Med Amine Ben Hamida",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Yassine Meriah",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Med Amine Tougaï",
         "poste": "LB"
       },
       {
+        "nom": "Yassine Meriah",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Med Amine Tougaï",
+        "poste": "RCB"
+      },
+      {
         "nom": "Roger Aholou",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Med Wael Derbali",
@@ -4328,7 +4328,7 @@
       },
       {
         "nom": "Houssem Tka",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Yan Sasse",
@@ -4336,11 +4336,11 @@
       },
       {
         "nom": "Med Youcef Belaïli",
-        "poste": "ST"
+        "poste": "LW"
       },
       {
         "nom": "Youssef Abdelli",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -4363,19 +4363,19 @@
       },
       {
         "nom": "Med Amine Ben Hamida",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Hamza Jelassi",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Yassine Meriah",
         "poste": "LB"
       },
       {
+        "nom": "Hamza Jelassi",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Yassine Meriah",
+        "poste": "RCB"
+      },
+      {
         "nom": "Roger Aholou",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Houssem Tka",
@@ -4383,7 +4383,7 @@
       },
       {
         "nom": "Abderramane Konaté",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Elias Mokwana",
@@ -4391,11 +4391,11 @@
       },
       {
         "nom": "Med Youcef Belaïli",
-        "poste": "ST"
+        "poste": "LW"
       },
       {
         "nom": "Rodrigo Rodrigues",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -4418,19 +4418,19 @@
       },
       {
         "nom": "Med Amine Ben Hamida",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Hamza Jelassi",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Med Amine Tougaï",
         "poste": "LB"
       },
       {
+        "nom": "Hamza Jelassi",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Med Amine Tougaï",
+        "poste": "RCB"
+      },
+      {
         "nom": "Roger Aholou",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Houssem Tka",
@@ -4438,7 +4438,7 @@
       },
       {
         "nom": "Abderramane Konaté",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Yan Sasse",
@@ -4446,11 +4446,11 @@
       },
       {
         "nom": "Med Youcef Belaïli",
-        "poste": "ST"
+        "poste": "LW"
       },
       {
         "nom": "Elias Mokwana",
-        "poste": "LW"
+        "poste": "RW"
       }
     ]
   },
@@ -4473,19 +4473,19 @@
       },
       {
         "nom": "Aymen Ben Mohamed",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Koussay Smiri",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Med Amine Tougaï",
         "poste": "LB"
       },
       {
+        "nom": "Koussay Smiri",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Med Amine Tougaï",
+        "poste": "RCB"
+      },
+      {
         "nom": "Roger Aholou",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Onuche Ogbelu",
@@ -4493,7 +4493,7 @@
       },
       {
         "nom": "Abderramane Konaté",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Yan Sasse",
@@ -4501,11 +4501,11 @@
       },
       {
         "nom": "Med Youcef Belaïli",
-        "poste": "ST"
+        "poste": "LW"
       },
       {
         "nom": "Achraf Jabri",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -4528,19 +4528,19 @@
       },
       {
         "nom": "Med Amine Ben Hamida",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Hamza Jelassi",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Med Amine Tougaï",
         "poste": "LB"
       },
       {
+        "nom": "Hamza Jelassi",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Med Amine Tougaï",
+        "poste": "RCB"
+      },
+      {
         "nom": "Onuche Ogbelu",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Khalil Guennichi",
@@ -4548,7 +4548,7 @@
       },
       {
         "nom": "Abderramane Konaté",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Yan Sasse",
@@ -4556,11 +4556,11 @@
       },
       {
         "nom": "Med Youcef Belaïli",
-        "poste": "ST"
+        "poste": "LW"
       },
       {
         "nom": "Elias Mokwana",
-        "poste": "LW"
+        "poste": "RW"
       }
     ]
   },
@@ -4583,19 +4583,19 @@
       },
       {
         "nom": "Med Amine Ben Hamida",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Hamza Jelassi",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Med Amine Tougaï",
         "poste": "LB"
       },
       {
+        "nom": "Hamza Jelassi",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Med Amine Tougaï",
+        "poste": "RCB"
+      },
+      {
         "nom": "Onuche Ogbelu",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Houssem Tka",
@@ -4603,7 +4603,7 @@
       },
       {
         "nom": "Abderramane Konaté",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Yan Sasse",
@@ -4611,11 +4611,11 @@
       },
       {
         "nom": "Med Youcef Belaïli",
-        "poste": "ST"
+        "poste": "LW"
       },
       {
         "nom": "Rodrigo Rodrigues",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -4638,11 +4638,11 @@
       },
       {
         "nom": "Aymen Ben Mohamed",
-        "poste": "RCB"
+        "poste": "LB"
       },
       {
         "nom": "Aziz Koudhaï",
-        "poste": "LCB"
+        "poste": "RCB"
       },
       {
         "nom": "Med Amine Ben Hamida",
@@ -4650,7 +4650,7 @@
       },
       {
         "nom": "Larry Azouni",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Chiheb Jebali",
@@ -4658,19 +4658,19 @@
       },
       {
         "nom": "Med Wael Derbali",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Med Rayen Hamrouni",
-        "poste": "RW"
+        "poste": "LW"
       },
       {
         "nom": "Mouhamed Mouhli",
-        "poste": "ST"
+        "poste": "CM"
       },
       {
         "nom": "Achraf Jabri",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -4693,19 +4693,19 @@
       },
       {
         "nom": "Med Amine Ben Hamida",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Med Amine Tougaï",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Hamza Jelassi",
         "poste": "LB"
       },
       {
+        "nom": "Med Amine Tougaï",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Hamza Jelassi",
+        "poste": "RCB"
+      },
+      {
         "nom": "Onuche Ogbelu",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Khalil Guennichi",
@@ -4713,19 +4713,19 @@
       },
       {
         "nom": "Abderramane Konaté",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Chiheb Jebali",
-        "poste": "RW"
+        "poste": "CM"
       },
       {
         "nom": "Yan Sasse",
-        "poste": "ST"
+        "poste": "RW"
       },
       {
         "nom": "Achraf Jabri",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -4748,19 +4748,19 @@
       },
       {
         "nom": "Aymen Ben Mohamed",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Hamza Jelassi",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Khalil Guennichi",
         "poste": "LB"
       },
       {
+        "nom": "Hamza Jelassi",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Khalil Guennichi",
+        "poste": "CM"
+      },
+      {
         "nom": "Larry Azouni",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Chiheb Jebali",
@@ -4768,19 +4768,19 @@
       },
       {
         "nom": "Med Wael Derbali",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Med Rayen Hamrouni",
-        "poste": "RW"
+        "poste": "LW"
       },
       {
         "nom": "Mouhamed Mouhli",
-        "poste": "ST"
+        "poste": "CM"
       },
       {
         "nom": "Achraf Jabri",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -4803,19 +4803,19 @@
       },
       {
         "nom": "Med Amine Ben Hamida",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Hamza Jelassi",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Khalil Guennichi",
         "poste": "LB"
       },
       {
+        "nom": "Hamza Jelassi",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Khalil Guennichi",
+        "poste": "CM"
+      },
+      {
         "nom": "Onuche Ogbelu",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Chiheb Jebali",
@@ -4823,7 +4823,7 @@
       },
       {
         "nom": "Med Wael Derbali",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Yan Sasse",
@@ -4831,11 +4831,11 @@
       },
       {
         "nom": "Med Youcef Belaïli",
-        "poste": "ST"
+        "poste": "LW"
       },
       {
         "nom": "Rodrigo Rodrigues",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -4858,19 +4858,19 @@
       },
       {
         "nom": "Raed Bouchniba",
-        "poste": "RCB"
+        "poste": "RB"
       },
       {
         "nom": "Hamza Jelassi",
-        "poste": "LCB"
+        "poste": "RCB"
       },
       {
         "nom": "Khalil Guennichi",
-        "poste": "LB"
+        "poste": "CM"
       },
       {
         "nom": "Onuche Ogbelu",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Chiheb Jebali",
@@ -4878,7 +4878,7 @@
       },
       {
         "nom": "Med Wael Derbali",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Yan Sasse",
@@ -4886,11 +4886,11 @@
       },
       {
         "nom": "Med Youcef Belaïli",
-        "poste": "ST"
+        "poste": "LW"
       },
       {
         "nom": "Rodrigo Rodrigues",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -4913,19 +4913,19 @@
       },
       {
         "nom": "Med Amine Ben Hamida",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Hamza Jelassi",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Med Amine Tougaï",
         "poste": "LB"
       },
       {
+        "nom": "Hamza Jelassi",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Med Amine Tougaï",
+        "poste": "RCB"
+      },
+      {
         "nom": "Khalil Guennichi",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Onuche Ogbelu",
@@ -4933,7 +4933,7 @@
       },
       {
         "nom": "Chiheb Jebali",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Yan Sasse",
@@ -4941,11 +4941,11 @@
       },
       {
         "nom": "Med Youcef Belaïli",
-        "poste": "ST"
+        "poste": "LW"
       },
       {
         "nom": "Achraf Jabri",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -4968,19 +4968,19 @@
       },
       {
         "nom": "Med Amine Ben Hamida",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Hamza Jelassi",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Med Amine Tougaï",
         "poste": "LB"
       },
       {
+        "nom": "Hamza Jelassi",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Med Amine Tougaï",
+        "poste": "RCB"
+      },
+      {
         "nom": "Khalil Guennichi",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Onuche Ogbelu",
@@ -4988,7 +4988,7 @@
       },
       {
         "nom": "Chiheb Jebali",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Yan Sasse",
@@ -4996,11 +4996,11 @@
       },
       {
         "nom": "Med Youcef Belaïli",
-        "poste": "ST"
+        "poste": "LW"
       },
       {
         "nom": "Achraf Jabri",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -5023,19 +5023,19 @@
       },
       {
         "nom": "Med Amine Ben Hamida",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Yassine Meriah",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Med Amine Tougaï",
         "poste": "LB"
       },
       {
+        "nom": "Yassine Meriah",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Med Amine Tougaï",
+        "poste": "RCB"
+      },
+      {
         "nom": "Khalil Guennichi",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Med Wael Derbali",
@@ -5043,7 +5043,7 @@
       },
       {
         "nom": "Abderramane Konaté",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Younes Rached",
@@ -5051,11 +5051,11 @@
       },
       {
         "nom": "Med Youcef Belaïli",
-        "poste": "ST"
+        "poste": "LW"
       },
       {
         "nom": "Achraf Jabri",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -5078,19 +5078,19 @@
       },
       {
         "nom": "Med Amine Ben Hamida",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Hamza Jelassi",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Yassine Meriah",
         "poste": "LB"
       },
       {
+        "nom": "Hamza Jelassi",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Yassine Meriah",
+        "poste": "RCB"
+      },
+      {
         "nom": "Onuche Ogbelu",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Houssem Tka",
@@ -5098,7 +5098,7 @@
       },
       {
         "nom": "Chiheb Jebali",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Kousaila Boualia",
@@ -5106,11 +5106,11 @@
       },
       {
         "nom": "Abderramane Konaté",
-        "poste": "ST"
+        "poste": "CM"
       },
       {
         "nom": "Florian Danho",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -5133,19 +5133,19 @@
       },
       {
         "nom": "Med Amine Ben Hamida",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Hamza Jelassi",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Yassine Meriah",
         "poste": "LB"
       },
       {
+        "nom": "Hamza Jelassi",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Yassine Meriah",
+        "poste": "RCB"
+      },
+      {
         "nom": "Onuche Ogbelu",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Houssem Tka",
@@ -5153,7 +5153,7 @@
       },
       {
         "nom": "Chiheb Jebali",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Kousaila Boualia",
@@ -5161,11 +5161,11 @@
       },
       {
         "nom": "Abderramane Konaté",
-        "poste": "ST"
+        "poste": "CM"
       },
       {
         "nom": "Florian Danho",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -5188,11 +5188,11 @@
       },
       {
         "nom": "Nidhal Laifi",
-        "poste": "RCB"
+        "poste": "LB"
       },
       {
         "nom": "Hamza Jelassi",
-        "poste": "LCB"
+        "poste": "RCB"
       },
       {
         "nom": "Med Amine Ben Hamida",
@@ -5200,7 +5200,7 @@
       },
       {
         "nom": "Onuche Ogbelu",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Houssem Tka",
@@ -5208,7 +5208,7 @@
       },
       {
         "nom": "Abderramane Konaté",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Yan Sasse",
@@ -5220,7 +5220,7 @@
       },
       {
         "nom": "Aboubacar Diakité",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -5243,11 +5243,11 @@
       },
       {
         "nom": "Nidhal Laifi",
-        "poste": "RCB"
+        "poste": "LB"
       },
       {
         "nom": "Hamza Jelassi",
-        "poste": "LCB"
+        "poste": "RCB"
       },
       {
         "nom": "Med Amine Ben Hamida",
@@ -5255,7 +5255,7 @@
       },
       {
         "nom": "Onuche Ogbelu",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Houssem Tka",
@@ -5263,7 +5263,7 @@
       },
       {
         "nom": "Abderramane Konaté",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Yan Sasse",
@@ -5275,7 +5275,7 @@
       },
       {
         "nom": "Aboubacar Diakité",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -5298,19 +5298,19 @@
       },
       {
         "nom": "Med Amine Ben Hamida",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Hamza Jelassi",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Yassine Meriah",
         "poste": "LB"
       },
       {
+        "nom": "Hamza Jelassi",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Yassine Meriah",
+        "poste": "RCB"
+      },
+      {
         "nom": "Onuche Ogbelu",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Moez Hadj-Ali",
@@ -5318,19 +5318,19 @@
       },
       {
         "nom": "Abderramane Konaté",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Chiheb Jebali",
-        "poste": "RW"
+        "poste": "CM"
       },
       {
         "nom": "Kousaila Boualia",
-        "poste": "ST"
+        "poste": "RW"
       },
       {
         "nom": "Aboubacar Diakité",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -5353,19 +5353,19 @@
       },
       {
         "nom": "Med Amine Ben Hamida",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Hamza Jelassi",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Med Amine Tougaï",
         "poste": "LB"
       },
       {
+        "nom": "Hamza Jelassi",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Med Amine Tougaï",
+        "poste": "RCB"
+      },
+      {
         "nom": "Onuche Ogbelu",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Houssem Tka",
@@ -5373,7 +5373,7 @@
       },
       {
         "nom": "Moez Hadj-Ali",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Yan Sasse",
@@ -5385,7 +5385,7 @@
       },
       {
         "nom": "Florian Danho",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -5408,19 +5408,19 @@
       },
       {
         "nom": "Med Amine Ben Hamida",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Hamza Jelassi",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Med Amine Tougaï",
         "poste": "LB"
       },
       {
+        "nom": "Hamza Jelassi",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Med Amine Tougaï",
+        "poste": "RCB"
+      },
+      {
         "nom": "Onuche Ogbelu",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Houssem Tka",
@@ -5428,7 +5428,7 @@
       },
       {
         "nom": "Abderramane Konaté",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Kousaila Boualia",
@@ -5440,7 +5440,7 @@
       },
       {
         "nom": "Florian Danho",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -5463,19 +5463,19 @@
       },
       {
         "nom": "Med Amine Ben Hamida",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Hamza Jelassi",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Med Amine Tougaï",
         "poste": "LB"
       },
       {
+        "nom": "Hamza Jelassi",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Med Amine Tougaï",
+        "poste": "RCB"
+      },
+      {
         "nom": "Onuche Ogbelu",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Houssem Tka",
@@ -5483,7 +5483,7 @@
       },
       {
         "nom": "Abderramane Konaté",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Kousaila Boualia",
@@ -5491,11 +5491,11 @@
       },
       {
         "nom": "Yan Sasse",
-        "poste": "ST"
+        "poste": "RW"
       },
       {
         "nom": "Florian Danho",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -5518,19 +5518,19 @@
       },
       {
         "nom": "Med Amine Ben Hamida",
-        "poste": "RCB"
-      },
-      {
-        "nom": "Hamza Jelassi",
-        "poste": "LCB"
-      },
-      {
-        "nom": "Med Amine Tougaï",
         "poste": "LB"
       },
       {
+        "nom": "Hamza Jelassi",
+        "poste": "RCB"
+      },
+      {
+        "nom": "Med Amine Tougaï",
+        "poste": "RCB"
+      },
+      {
         "nom": "Onuche Ogbelu",
-        "poste": "RCM"
+        "poste": "CM"
       },
       {
         "nom": "Houssem Tka",
@@ -5538,7 +5538,7 @@
       },
       {
         "nom": "Abderramane Konaté",
-        "poste": "LCM"
+        "poste": "CM"
       },
       {
         "nom": "Kousaila Boualia",
@@ -5546,11 +5546,11 @@
       },
       {
         "nom": "Yan Sasse",
-        "poste": "ST"
+        "poste": "RW"
       },
       {
         "nom": "Florian Danho",
-        "poste": "LW"
+        "poste": "ST"
       }
     ]
   },
@@ -5569,7 +5569,7 @@
       },
       {
         "nom": "Hamza Jelassi",
-        "poste": "RB"
+        "poste": "RCB"
       },
       {
         "nom": "Raed Chikhaoui",
@@ -5577,31 +5577,31 @@
       },
       {
         "nom": "Adem Alilet",
-        "poste": "LCB"
+        "poste": "RCB"
       },
       {
         "nom": "Mouhamed Dräger",
-        "poste": "LB"
+        "poste": "RB"
       },
       {
         "nom": "Jesús Castillo",
-        "poste": "RCM"
-      },
-      {
-        "nom": "Lucas Ribeiro",
         "poste": "CM"
       },
       {
-        "nom": "Mouhamed Belhadj-Mahmoud",
-        "poste": "LCM"
-      },
-      {
-        "nom": "Abderramane Konaté",
+        "nom": "Lucas Ribeiro",
         "poste": "RW"
       },
       {
+        "nom": "Mouhamed Belhadj-Mahmoud",
+        "poste": "CM"
+      },
+      {
+        "nom": "Abderramane Konaté",
+        "poste": "CM"
+      },
+      {
         "nom": "Imad Faraj",
-        "poste": "ST"
+        "poste": "RW"
       },
       {
         "nom": "Med Youcef Belaïli",
@@ -5628,35 +5628,35 @@
       },
       {
         "nom": "Raed Chikhaoui",
-        "poste": "LCB"
+        "poste": "RCB"
       },
       {
         "nom": "Adem Alilet",
-        "poste": "LB"
+        "poste": "RCB"
       },
       {
         "nom": "Mouhamed Dräger",
-        "poste": "LB"
+        "poste": "RB"
       },
       {
         "nom": "Jesús Castillo",
-        "poste": "RCM"
-      },
-      {
-        "nom": "Lucas Ribeiro",
         "poste": "CM"
       },
       {
-        "nom": "Mouhamed Belhadj-Mahmoud",
-        "poste": "LCM"
-      },
-      {
-        "nom": "Abderramane Konaté",
+        "nom": "Lucas Ribeiro",
         "poste": "RW"
       },
       {
+        "nom": "Mouhamed Belhadj-Mahmoud",
+        "poste": "CM"
+      },
+      {
+        "nom": "Abderramane Konaté",
+        "poste": "CM"
+      },
+      {
         "nom": "Imad Faraj",
-        "poste": "ST"
+        "poste": "RW"
       },
       {
         "nom": "Med Youcef Belaïli",
