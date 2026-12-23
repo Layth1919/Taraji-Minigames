@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taraji Mini Games</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="index.html"><img src="logo.png" alt="" onerror="this.remove()"><span>Taraji <b>Play</b></span></a>
+  <nav><a href="#games">Games</a><a href="#leaderboard">Leaderboard</a><a href="#" data-soon>Trophies</a><a href="#" data-soon>Curva Sud</a></nav>
+  <span class="pill">🏆 1919</span>
+</div></header>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="pitch" id="pitch" aria-label="Formation 4-3-3"></div>
+    <div class="text">
+      <h1>Daily derby challenge:<br>Missing 11</h1>
+      <p class="timer">⏱ <span id="timer">00:00:00</span> until reset</p>
+      <a class="btn" href="#" data-game="missing11">Play now</a>
+    </div>
+  </section>
+
+  <div class="filters" id="filters"></div>
+
+  <div class="layout">
+    <section class="games" id="games"></section>
+    <aside>
+      <div class="side" id="leaderboard">
+        <h2>Daily leaderboard</h2>
+        <ol>
+          <li><span>1. Fan1</span><b>38 pts</b></li>
+          <li><span>2. Taraji_99</span><b>29 pts</b></li>
+          <li><span>3. Blood&amp;Gold</span><b>24 pts</b></li>
+        </ol>
+      </div>
+      <div class="side">
+        <h2>Your progress</h2>
+        <p id="count"></p>
+        <p class="streak" id="streak"></p>
+        <div class="bar"><div id="fill"></div></div>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<p class="toast" id="toast" role="status" hidden></p>
+<script src="script.js"></script>
+</body>
+</html>
