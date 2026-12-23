@@ -7,7 +7,7 @@
   border: 2px solid rgba(238,243,236,.72);
   border-radius: 16px;
   text-align: center;
-  background: rgba(6,36,26,.82);
+  background: rgba(18, 19, 25,.82);
   box-shadow: 5px 5px 0 rgba(0,0,0,.2);
 }
 .match-header__competition { margin: 0 0 .35rem; color: var(--gold); font-size: .78rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
@@ -18,7 +18,7 @@
 .match-header__target { margin: .55rem 0 0; font-weight: 700; font-size: .9rem; }
 
 .game-stats { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .45rem; }
-.game-stats__item { min-width: 0; display: grid; gap: .12rem; padding: .55rem .65rem; border: 1px solid rgba(238,243,236,.22); border-radius: 11px; background: rgba(10,53,39,.8); text-align: center; }
+.game-stats__item { min-width: 0; display: grid; gap: .12rem; padding: .55rem .65rem; border: 1px solid rgba(238,243,236,.22); border-radius: 11px; background: rgba(18, 19, 25,.8); text-align: center; }
 .game-stats__label { color: var(--chalk-dim); font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
 .game-stats__value { overflow: hidden; color: var(--gold); font-family: var(--font-display); font-size: 1.45rem; line-height: 1.05; text-overflow: ellipsis; white-space: nowrap; }
 .game-stats__item.is-urgent { border-color: var(--red); background: rgba(217,31,43,.18); }
@@ -77,7 +77,7 @@
 .player-slot.is-found { color: var(--ink); background: #9ce7b0; border-color: #d9ffe2; }
 .player-slot:disabled { cursor: default; opacity: 1; }
 
-.answer-panel { width: min(100%, 35rem); margin: 0 auto; padding: 1rem; border: 1px solid rgba(238,243,236,.35); border-radius: 15px; background: rgba(6,36,26,.88); }
+.answer-panel { width: min(100%, 35rem); margin: 0 auto; padding: 1rem; border: 1px solid rgba(238,243,236,.35); border-radius: 15px; background: rgba(18, 19, 25,.88); }
 .answer-panel__selected { margin: 0 0 .75rem; color: var(--gold); font-weight: 800; }
 .answer-panel .field__label { display: block; margin-bottom: .4rem; }
 .answer-panel .field__input { font-size: 1rem; }
