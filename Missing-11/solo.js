@@ -52,16 +52,30 @@
     return "LINEUP QUIZ · DAILY " + day + "\n" + blocks + "\n" + state.points + " pts · " + found + "/" + total + " joueurs cachés\nStreak : " + streak + " 🔥";
   }
 
-  async function shareResult(text) {
+  function countdown() {
+    /* Minuit à Tunis (UTC+1, sans heure d'été). */
+    const next = Date.parse(day + "T00:00:00+01:00") + 86400000;
+    const node = U.el("p", "panel__next");
+    const tick = () => {
+      const s = Math.max(0, Math.floor((next - Date.now()) / 1000));
+      const pad = (n) => String(n).padStart(2, "0");
+      node.textContent = s ? "Prochain Daily dans " + pad(Math.floor(s / 3600)) + ":" + pad(Math.floor(s / 60) % 60) + ":" + pad(s % 60) : "Le nouveau Daily est là : recharge la page.";
+    };
+    tick();
+    const timer = setInterval(() => { if (!node.isConnected) clearInterval(timer); else tick(); }, 1000);
+    return node;
+  }
+
+  async function shareResult(text, back) {
     if (navigator.share) {
       try { await navigator.share({ title: "Lineup Quiz", text }); return; }
       catch (error) { if (error && error.name === "AbortError") return; }
     }
     try {
       await navigator.clipboard.writeText(text);
-      U.panel("Résultat copié", ["Le résultat ne contient aucun nom de joueur."], [["Fermer", () => U.close()]]);
+      U.panel("Résultat copié", ["Le résultat ne contient aucun nom de joueur."], [["Retour", back]]);
     } catch (_) {
-      U.panel("Partage indisponible", [text], [["Fermer", () => U.close()]]);
+      U.panel("Partage indisponible", [text], [["Retour", back]]);
     }
   }
 
@@ -104,13 +118,15 @@
         result.found + "/" + result.total + " joueurs cachés trouvés",
         result.tries + " essais",
       ];
-      if (daily) lines.push("Streak : " + streak + " 🔥", "Le prochain Daily sera disponible demain.");
+      if (daily) lines.push("Streak : " + streak + " 🔥 · Record : " + currentStats.bestStreak);
       else lines.push(result.abandoned ? "Tu peux relancer une nouvelle partie." : "Bien joué !");
       const actions = [];
-      if (daily) actions.push(["Partager résultat", () => shareResult(shareText(result.state, streak))]);
+      const showEnd = () => U.panel(title, daily ? lines.concat(countdown()) : lines, actions);
+      if (daily) actions.push(["Partager résultat", () => shareResult(shareText(result.state, streak), showEnd)]);
       else actions.push(["Rejouer", () => location.reload()]);
+      actions.push(["Voir ma compo", () => U.view(showEnd)]);
       actions.push(["Menu", () => { location.href = "index.html"; }]);
-      U.panel(title, lines, actions);
+      showEnd();
     },
   });
 
@@ -132,15 +148,18 @@
     const found = currentState.found.filter((index) => !currentState.visibleIndices.includes(index)).length;
     const total = 11 - currentState.visibleIndices.length;
     const text = currentState.abandoned ? "Tu as abandonné : les réponses sont révélées." : "Cette partie Daily est déjà terminée.";
-    U.panel(currentState.abandoned ? "Réponses révélées" : "Daily terminé", [
+    const showLocked = () => U.panel(currentState.abandoned ? "Réponses révélées" : "Daily terminé", [
       U.el("p", "panel__score", currentState.points + " pts"),
       found + "/" + total + " joueurs cachés trouvés",
       text,
-      "Streak : " + streak + " 🔥",
+      "Streak : " + streak + " 🔥 · Record : " + currentStats.bestStreak,
+      countdown(),
     ], [
-      ["Partager résultat", () => shareResult(shareText(currentState, streak))],
+      ["Partager résultat", () => shareResult(shareText(currentState, streak), showLocked)],
+      ["Voir ma compo", () => U.view(showLocked)],
       ["Menu", () => { location.href = "index.html"; }],
     ]);
+    showLocked();
   }
 })().catch((error) => {
   console.error(error);

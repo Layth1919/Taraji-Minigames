@@ -124,10 +124,18 @@ function showRanking(source) {
         ? "Égalité aux points : " + winner.nickname + " passe devant car son score final a été atteint en premier."
         : "Vainqueur : " + winner.nickname + ".")
     : "Partie terminée.";
-  U.panel("Fin du match", [summary, list], [["Retour au menu", async () => {
-    try { await net.leaveRoom(code, false); } catch (error) { console.warn(error); }
-    location.href = "index.html";
-  }]]);
+  const showEnd = () => U.panel("Fin du match", [summary, list], [
+    ["Voir ma compo", () => {
+      /* Le classement est affiché : on fige la grille et on révèle les réponses. */
+      if (game && !game.getState().ended) game.finish("timeout");
+      U.view(showEnd);
+    }],
+    ["Retour au menu", async () => {
+      try { await net.leaveRoom(code, false); } catch (error) { console.warn(error); }
+      location.href = "index.html";
+    }],
+  ]);
+  showEnd();
 }
 
 function updateOpponent(source) {

@@ -181,7 +181,12 @@
         pitch.append(button);
         slotButtons.push({ button, name, role, player, index });
       });
-      pitchSection.append(pitchTitle, pitch);
+      const legend = el("ul", "legend");
+      [["found", "Trouvé"], ["missed", "Manqué"], ["given", "Donné au départ"]].forEach(([kind, text]) => {
+        legend.append(el("li", "legend__item legend__item--" + kind, text));
+      });
+      legend.hidden = true;
+      pitchSection.append(pitchTitle, pitch, legend);
 
       const answerPanel = el("section", "answer-panel");
       const selectedLabel = el("p", "answer-panel__selected", "Clique sur un ? pour choisir un poste.");
@@ -251,7 +256,16 @@
         if (opponentStat && opponentScore !== null) opponentStat.output.textContent = String(opponentScore) + " pts";
       }
 
+      function animateSlot(index, className) {
+        const button = slotButtons[index].button;
+        button.classList.remove("just-found", "is-wrong");
+        void button.offsetWidth; /* relance l'animation */
+        button.classList.add(className);
+      }
+
       function renderSlots() {
+        page.classList.toggle("is-ended", state.ended);
+        legend.hidden = !state.ended;
         slotButtons.forEach(({ button, name, player, index }) => {
           const alreadyFound = state.found.includes(index);
           const visible = visibleIndices.includes(index);
@@ -262,6 +276,7 @@
           button.classList.toggle("is-found", alreadyFound);
           button.classList.toggle("is-selected", selectedIndex.value === index);
           button.classList.toggle("is-hidden", !showName);
+          button.classList.toggle("is-missed", revealed && !visible && !alreadyFound);
           button.disabled = state.ended || visible || alreadyFound;
           button.setAttribute("aria-label", showName ? player.nom + " – " + player.poste : "Joueur à trouver – " + player.poste);
         });
@@ -344,6 +359,7 @@
         else if (reason === "timeout") showMessage("Temps écoulé : les réponses sont révélées.", "error");
         else showMessage("Bravo ! Tous les joueurs cachés ont été trouvés. Bonus +100 pts inclus.", "good");
         publishProgress();
+        if (reason === "complete") U.confetti();
         lastEndResult = makeResult(reason);
         onEnd(lastEndResult);
       }
@@ -370,12 +386,14 @@
           }
           showMessage("Bonne réponse !", "good");
           publishProgress();
+          animateSlot(index, "just-found");
           if (allHiddenFound()) finish("complete");
         } else {
           showMessage("Réessaie", "error");
           searchInput.value = "";
           suggestions.replaceChildren();
           publishProgress();
+          animateSlot(index, "is-wrong");
           searchInput.focus();
         }
       }
