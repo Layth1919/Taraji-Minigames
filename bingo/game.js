@@ -484,6 +484,7 @@
   function showResults(returning) {
     const complete = filled.size === game.grid.length;
     const info = daily ? streakInfo(readStore().days, dayKey) : null;
+    if (daily) (window.dailyScores = window.dailyScores || []).push(["bingo", stats.score]);
 
     showPanel((p) => {
       const rows = el("dl", "panel__rows");
