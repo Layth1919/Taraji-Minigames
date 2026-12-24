@@ -23,8 +23,8 @@
     data, saved,
     rnd: U.rng(daily ? "daily-" + day : Math.random()),
     onProgress: (moves) => { if (daily) try { localStorage.setItem(KEY, JSON.stringify({ day, moves })); } catch (e) {} },
-    onEnd: (r) => U.panel(r.solved ? "Found it" : "Full time",
+    onEnd: (r) => (daily && (window.dailyScores = window.dailyScores || []).push(["careerpath", r.points]), U.panel(r.solved ? "Found it" : "Full time",
       [r.answer, U.el("p", "panel__score", r.points + " pts"), daily ? "Come back after midnight." : ""],
-      [...(daily ? [] : [["Play again", () => location.reload()]]), ["Menu", () => { location.href = "index.html"; }], ["View my game", () => { U.close(); showBar(); }]]),
+      [...(daily ? [] : [["Play again", () => location.reload()]]), ["Menu", () => { location.href = "index.html"; }], ["View my game", () => { U.close(); showBar(); }]])),
   });
 })().catch((e) => { console.error(e); document.getElementById("msg").textContent = "Can't load the game: " + e.message; });
