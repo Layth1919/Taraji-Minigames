@@ -6,6 +6,23 @@ import { syncDaily, startGame } from "./sync.js";
 
 let started = false;
 
+// style commun à toutes les pages protégées
+const polish = document.createElement("link");
+polish.rel = "stylesheet";
+polish.href = new URL("polish.css", import.meta.url).href;
+document.head.appendChild(polish);
+
+// photo dans le header + copie publique pour le leaderboard
+async function showAvatar(uid) {
+  const img = document.querySelector(".me-chip img");
+  try {
+    const data = (await get(ref(db, "users/" + uid + "/avatar"))).val();
+    if (!data) return;
+    if (img) img.src = data;
+    await set(ref(db, "avatars/" + uid), data);
+  } catch (e) { console.warn("Avatar:", e.message); }
+}
+
 function toLogin() {
   const url = new URL("login.html", import.meta.url);
   url.searchParams.set("next", location.href);
@@ -39,8 +56,12 @@ function addLogout(username) {
   if (!bar || document.getElementById("logout")) return;
   const profile = document.createElement("a");
   profile.href = new URL("profile.html", import.meta.url).href;
-  profile.textContent = "👤 " + username;
-  profile.style.cssText = "font:600 14px Barlow,sans-serif;color:#ffcc12";
+  profile.className = "me-chip";
+  const photo = document.createElement("img"), label = document.createElement("span");
+  photo.src = new URL("icons/est-logo.png", import.meta.url).href;
+  photo.alt = "";
+  label.textContent = username;
+  profile.append(photo, label);
   bar.appendChild(profile);
   const button = document.createElement("button");
   button.id = "logout";
@@ -57,6 +78,7 @@ onAuthStateChanged(auth, async (user) => {
     const name = (await get(ref(db, "users/" + user.uid + "/username"))).val();
     if (!name) return toLogin();
     addLogout(name);
+    showAvatar(user.uid);
     linkProfile();
     sendScores(user.uid, name);
     if (!started) {                        // la partie du compte est chargée avant le jeu

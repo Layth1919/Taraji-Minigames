@@ -29,7 +29,7 @@ function render() {
   $('games').innerHTML = GAMES.filter(g => filter === 'All' || g.cat === filter).map(g => {
     const ok = done.includes(g.id);
     return `<article class="card ${ok ? 'done' : ''}"><img class="icon" src="${g.icon}" alt="" width="64" height="64"><h3>${g.name}</h3><p>${g.text}</p>
-      <a class="btn" href="${g.link}" data-game="${g.id}">${ok ? 'Completed ✓' : 'Play now'}</a></article>`;
+      <a class="btn ${g.link === '#' ? 'soon' : ''}" href="${g.link}" data-game="${g.id}">${g.link === '#' ? 'Coming soon' : ok ? 'Completed ✓' : 'Play now'}</a></article>`;
   }).join('');
 
   $('count').textContent = `${done.length}/${GAMES.length} games completed`;
@@ -92,6 +92,7 @@ heroButton.href = GAMES.find(g => g.id === 'missing11').link;
   shirt.className = 'shirt' + (i === 10 ? ' gk' : '');
   shirt.style.left = x + '%';
   shirt.style.top = y + '%';
+  shirt.style.animationDelay = i * 60 + 'ms';
   shirt.dataset.game = 'missing11';
   shirt.setAttribute('aria-label', `Player ${i + 1}: play Missing 11`);
   $('pitch').appendChild(shirt);

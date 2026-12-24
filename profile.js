@@ -68,14 +68,20 @@ $("file").onchange = async () => {
   try {
     const data = await shrink(file);
     await set(ref(db, "users/" + uid + "/avatar"), data);
+    await set(ref(db, "avatars/" + uid), data).catch((e) => console.warn(e.message));
     $("avatar").src = data;
+    const chip = document.querySelector(".me-chip img");
+    if (chip) chip.src = data;
     say("Photo saved.");
   } catch (e) { console.error(e); say("Could not save this photo."); }
 };
 $("reset").onclick = async () => {
   try {
     await remove(ref(db, "users/" + uid + "/avatar"));
+    await remove(ref(db, "avatars/" + uid)).catch((e) => console.warn(e.message));
     $("avatar").src = DEFAULT;
+    const chip = document.querySelector(".me-chip img");
+    if (chip) chip.src = DEFAULT;
     say("");
   } catch (e) { console.error(e); say("Could not change the photo."); }
 };
