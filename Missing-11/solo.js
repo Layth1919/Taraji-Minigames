@@ -101,6 +101,7 @@
       catch (_) { /* Le jeu reste jouable si le navigateur bloque le stockage. */ }
     },
     onEnd: (result) => {
+      if (daily) (window.dailyScores = window.dailyScores || []).push(["missing11", result.points]);
       const currentStats = daily ? updateStreak() : null;
       const streak = currentStats ? currentStats.currentStreak : 0;
       const nextRecord = {
@@ -133,6 +134,7 @@
   /* Une partie Daily terminée reste verrouillée au rechargement et ne compte pas deux fois dans le streak. */
   const currentState = game.getState();
   if (daily && currentState.ended) {
+    (window.dailyScores = window.dailyScores || []).push(["missing11", currentState.points]);
     const currentStats = savedRecord && savedRecord.statsUpdated ? readStats() : updateStreak();
     const streak = currentStats.currentStreak;
     if (!savedRecord || !savedRecord.statsUpdated) {

@@ -18,6 +18,7 @@
     },
     onEnd: (list) => {
       const r = W.score(list, answer, max);
+      if (daily) (window.dailyScores = window.dailyScores || []).push(["wordle", r.points]);
       const squares = list.map((g) => W.evaluate(g, answer).map((c) => ({ green: "🟩", orange: "🟧", gray: "⬛" })[c]).join("")).join("\n");
       const share = ["Share result", async (b) => {
         const text = "Name Wordle " + day + " " + (r.solved ? r.tries : "X") + "/" + max + "\n" + squares;
