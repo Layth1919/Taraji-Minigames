@@ -4,71 +4,49 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Name Wordle</title>
-  <meta name="description" content="Guess the player, letter by letter. Tunisian Ligue 1 football bingo.">
-  <meta name="theme-color" content="#0b3a2b">
+  <meta name="description" content="Guess the player, letter by letter.">
+  <meta name="theme-color" content="#121319">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800;900&family=Barlow:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="icon" href="logo.png" type="image/png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main class="stage">
-
-    <header class="intro">
-      <img class="logo" src="logo.png" alt="" width="80" height="80" onerror="this.remove()">
-      <h1 class="panel__title">Name Wordle</h1>
-      <p class="tagline">Guess the player, letter by letter.</p>
-    </header>
-
-    <div class="modes" role="group" aria-label="Choose a game mode">
-
-      <a class="mode mode--daily" href="daily.html">
-        <span class="mode__icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="3" y="4.5" width="18" height="16.5" rx="2.5"/>
-            <path d="M3 9.5h18M8 2.5v4M16 2.5v4M9 15.2l2.1 2.1 4-4.2"/>
-          </svg>
-        </span>
-        <span class="mode__text">
-          <span class="mode__title">Daily Challenge</span>
-          <span class="mode__desc">One player, the same for everyone. A new one every day.</span>
-        </span>
+  <nav class="nav">
+    <a class="nav__brand" href="../index.html"><img src="logo.png" alt="" width="40" height="40"><span>TARAJI <b>PLAY</b></span></a>
+    <div class="nav__links"><a href="../index.html#games">Games</a><a href="../index.html#leaderboard">Leaderboard</a><a href="#">Trophies</a><a href="#">Curva Sud</a></div>
+    <span class="nav__pill">1919</span>
+  </nav>
+  <main class="menu">
+    <a class="back" href="../index.html">← Back to Games / Name Wordle</a>
+    <img src="logo.png" alt="" width="72" height="72">
+    <h1 class="panel__title">Name Wordle</h1>
+    <p>Guess the player, letter by letter.</p>
+    <div class="cards">
+      <a class="card-mode card-mode--daily" href="daily.html">
+        <h2>📅 Daily</h2>
+        <span class="badge">One challenge a day</span>
+        <p>One player, the same for everyone. A new one every day.</p>
+        <span class="art" aria-hidden="true"><svg viewBox="0 0 120 100" height="100" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="26" y="16" width="68" height="72" rx="10" fill="#121319" stroke="#ffcc12" stroke-width="4"/><path d="M26 36h68" stroke="#ffcc12" stroke-width="4"/><path d="M42 9v14M78 9v14" stroke="#f5f3ee" stroke-width="6"/><path d="M60 44l6 12 13 2-10 9 3 13-12-7-12 7 3-13-10-9 13-2z" fill="#ffcc12"/></svg></span>
+        <span class="go">Play daily</span>
       </a>
-
-      <a class="mode mode--quick" href="game.html">
-        <span class="mode__icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M13 2.5 4.5 14H11l-1 7.5L19.5 9.5H13z"/>
-          </svg>
-        </span>
-        <span class="mode__text">
-          <span class="mode__title">Quick Play</span>
-          <span class="mode__desc">A new random player every round.</span>
-        </span>
+      <a class="card-mode card-mode--solo" href="game.html">
+        <h2>⚡ Solo</h2>
+        <span class="badge">Unlimited practice</span>
+        <p>A new random player every round.</p>
+        <span class="art" aria-hidden="true"><svg viewBox="0 0 120 100" height="100" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="68" cy="50" r="34" fill="#f5f3ee"/><path d="M68 37l12 9-5 14H61l-5-14z" fill="#121319"/><path d="M68 37V17M80 46l20-7M75 60l12 18M61 60L49 78M56 46l-20-7" stroke="#121319" stroke-width="3"/><path d="M6 34h20M2 50h24M6 66h20" stroke="#ffcc12" stroke-width="5"/></svg></span>
+        <span class="go">Play solo</span>
       </a>
-
-      <a class="mode mode--online" href="online.html">
-        <span class="mode__icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="8.5" cy="8" r="3.2"/>
-            <path d="M2.5 20c0-3.6 2.7-6 6-6s6 2.4 6 6"/>
-            <circle cx="17" cy="9" r="2.5"/>
-            <path d="M16.4 14.2c3 .2 5.1 2.2 5.1 5.3"/>
-          </svg>
-        </span>
-        <span class="mode__text">
-          <span class="mode__title">Online Game</span>
-          <span class="mode__desc">Up to 10 players, same name, 15 tries.</span>
-        </span>
+      <a class="card-mode card-mode--online" href="online.html">
+        <h2>⚔️ Online</h2>
+        <span class="badge">Live duel</span>
+        <p>Up to 10 players, same name, 15 tries.</p>
+        <span class="art" aria-hidden="true"><span class="vs">VS</span></span>
+        <span class="go">Play online</span>
       </a>
-
     </div>
-
-    <!-- Decorative board: the 4x4 grid drawn in chalk, with the next player waiting -->
-    
-
     <footer class="foot">Created by Layth · <a class="foot__link" href="mailto:laythmessadi1919@gmail.com">Contact me</a></footer>
   </main>
 </body>
