@@ -2,14 +2,17 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+  <script>document.documentElement.style.visibility="hidden"</script>
+  <script type="module" src="auth.js"></script>
+  <script src="music.js" defer></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Taraji Mini Games</title>
+<title>Taraji Minigames</title>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header><div class="wrap">
-  <a class="logo" href="index.html"><img src="logo.png" alt="" onerror="this.remove()"><span>Taraji <b>Play</b></span></a>
+  <a class="logo" href="index.html"><img src="logo.png" alt="" onerror="this.remove()"><span>Taraji <b>Minigames</b></span></a>
   <nav><a href="#games">Games</a><a href="#leaderboard">Leaderboard</a><a href="#" data-soon>Trophies</a><a href="#" data-soon>Curva Sud</a></nav>
   <span class="pill">🏆 1919</span>
 </div></header>
@@ -30,12 +33,10 @@
     <section class="games" id="games"></section>
     <aside>
       <div class="side" id="leaderboard">
-        <h2>Daily leaderboard</h2>
-        <ol>
-          <li><span>1. Fan1</span><b>38 pts</b></li>
-          <li><span>2. Taraji_99</span><b>29 pts</b></li>
-          <li><span>3. Blood&amp;Gold</span><b>24 pts</b></li>
-        </ol>
+        <h2>Leaderboard</h2>
+        <div class="filters" style="margin:0 0 6px;gap:6px"><button type="button" data-period="today" aria-pressed="true">Today</button><button type="button" data-period="week" aria-pressed="false">Week</button><button type="button" data-period="all" aria-pressed="false">All time</button></div>
+        <ol id="board"></ol>
+        <p id="board-empty" class="streak"></p>
       </div>
       <div class="side">
         <h2>Your progress</h2>
@@ -49,5 +50,6 @@
 
 <p class="toast" id="toast" role="status" hidden></p>
 <script src="script.js"></script>
+<script type="module" src="leaderboard.js"></script>
 </body>
 </html>

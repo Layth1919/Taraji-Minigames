@@ -1,9 +1,9 @@
 // HOT HNA LES LIENS MTE3 EL GAMES (link)
 const GAMES = [
-  {id:'missing11', icon:'icons/missing11.svg', name:'Missing 11',      text:'Guess the starting XI',            cat:'Lineups',     link:'Missing-11'},
+  {id:'missing11', icon:'icons/missing11.png', name:'Missing 11',      text:'Guess the starting XI',            cat:'Lineups',     link:'Missing-11'},
   {id:'career',    icon:'icons/career.svg', name:'Career Path',     text:'Guess the player by club history', cat:'Career Path', link:'careerpath'},
   {id:'bingo',     icon:'icons/bingo.svg', name:'EST Bingo',       text:'Complete 5 in a row',              cat:'Bingo',       link:'bingo'},
-  {id:'wordle',    icon:'icons/wordle.svg', name:'Mercato Wordle',  text:'Guess the transfer player',        cat:'Career Path', link:'#'},
+  {id:'wordle',    icon:'icons/wordle.svg', name:'Name Wordle',     text:'Guess the player, letter by letter', cat:'Career Path', link:'namewordle/index.html'},
   {id:'trivia',    icon:'icons/trivia.svg', name:'1919 Trivia',     text:'Test your Taraji history',         cat:'Derby Quiz',  link:'#'},
   {id:'duel',      icon:'icons/duel.svg', name:'1v1 Ultras Duel', text:'Compete head to head',             cat:'Derby Quiz',  link:'#'}
 ];
@@ -34,10 +34,6 @@ function render() {
 
   $('count').textContent = `${done.length}/${GAMES.length} games completed`;
   $('fill').style.width = done.length / GAMES.length * 100 + '%';
-
-  const streak = load('taraji-streak', {days: 0, last: ''});
-  const alive = streak.last === today || streak.last === yesterday();
-  $('streak').textContent = `🔥 Streak: ${alive ? streak.days : 0} day(s)`;
 }
 
 function markDone(id) {

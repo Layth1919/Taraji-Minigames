@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <script>document.documentElement.style.visibility="hidden"</script>
+  <script type="module" src="auth.js"></script>
+  <script src="music.js" defer></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My profile · Taraji Minigames</title>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .profile{max-width:760px;margin:28px auto 80px;display:grid;gap:18px}
+    .top{text-align:center;display:grid;justify-items:center;gap:10px}
+    #avatar{width:200px;height:200px;border-radius:50%;object-fit:cover;border:3px solid var(--gold)}
+    .box img{width:56px;height:56px;object-fit:contain;display:block;margin:0 auto 6px}
+    .count{display:inline-block;margin-top:6px;color:var(--gold)}
+    .actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+    .actions button{background:none;color:var(--txt);border:1px solid var(--line);border-radius:99px;padding:7px 14px;font:500 14px Barlow,sans-serif;cursor:pointer}
+    .name{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;justify-content:center}
+    .name h1{font-size:40px} .name b{color:var(--gold);font-size:24px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+    .box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;text-align:center;color:var(--mute)}
+    .box strong{display:block;color:var(--txt);font:800 30px 'Barlow Condensed',Impact,sans-serif}
+    .box.on{border-color:var(--gold);background:#352d14}
+    .box.off{opacity:.4;filter:grayscale(1)}
+    h2{margin-top:10px}
+  </style>
+</head>
+<body>
+  <header><div class="wrap">
+    <a class="logo" href="index.html"><span>Taraji <b>Minigames</b></span></a>
+    <nav><a href="index.html#games">Games</a><a href="index.html#leaderboard">Leaderboard</a><a href="profile.html#trophies">Trophies</a></nav>
+  </div></header>
+  <main class="wrap profile">
+    <div class="top">
+      <img id="avatar" src="icons/est-logo.png" alt="Profile picture">
+      <div class="actions">
+        <button type="button" id="change">Change photo</button>
+        <button type="button" id="reset">Use EST logo</button>
+        <input type="file" id="file" accept="image/*" hidden>
+      </div>
+      <div class="name"><h1 id="name">…</h1><b id="total"></b></div>
+      <p id="since" class="streak"></p>
+      <p id="message" role="status"></p>
+    </div>
+    <h2>Stats</h2><div class="grid" id="stats"></div>
+    <h2>Best score per game</h2><div class="grid" id="games"></div>
+    <h2 id="trophies">Trophies</h2><div class="grid" id="cups"></div>
+  </main>
+  <script type="module" src="profile.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "rules": {
+    "usernames": {
+      "$name": {
+        ".read": true,
+        ".write": "auth != null && auth.token.firebase.sign_in_provider != 'anonymous' && !data.exists() && newData.child('uid').val() === auth.uid",
+        ".validate": "newData.hasChildren(['uid']) && $name.matches(/^[a-z0-9_]{3,20}$/) && (!newData.child('email').exists() || newData.child('email').val() === auth.token.email)"
+      }
+    },
+    "users": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        "username": {
+          ".write": "auth != null && auth.uid === $uid && !data.exists()",
+          ".validate": "newData.isString() && root.child('usernames').child(newData.val().toLowerCase()).child('uid').val() === auth.uid"
+        }
+      }
+    }
+  }
+}

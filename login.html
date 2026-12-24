@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log in · Taraji Minigames</title>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body{min-height:100vh;overflow-x:hidden;background:radial-gradient(circle at var(--x,50%) var(--y,20%),#5a0e1c,#121319 60%)}
+    .blob{position:fixed;z-index:-1;width:340px;height:340px;border-radius:50%;filter:blur(90px);opacity:.35;animation:float 12s ease-in-out infinite alternate}
+    .blob.a{background:var(--red);top:-80px;left:-80px} .blob.b{background:var(--gold);bottom:-120px;right:-80px;animation-delay:-6s}
+    @keyframes float{to{transform:translate(60px,40px) scale(1.2)}}
+    @keyframes rise{from{opacity:0;transform:translateY(18px)}}
+    .auth{max-width:420px;margin:0 auto;padding:48px 16px;text-align:center}
+    .auth h1{font-size:46px;line-height:1;color:var(--red);animation:rise .5s} .auth h1 b{color:var(--gold)}
+    .auth .sub{color:var(--mute);margin-top:6px}
+    .auth section{background:#1c1e27cc;backdrop-filter:blur(14px);border:1px solid #ffffff1a;border-radius:20px;padding:26px;margin-top:22px;display:grid;gap:13px;box-shadow:0 24px 60px #0008;animation:rise .4s}
+    .auth form{display:grid;gap:12px}
+    .field{position:relative;display:grid}
+    .auth input{width:100%;background:#12131999;color:var(--txt);border:1px solid var(--line);border-radius:12px;padding:14px;font:inherit;transition:border-color .2s,box-shadow .2s}
+    .auth input:focus{outline:0;border-color:var(--gold);box-shadow:0 0 0 3px #ffcc1233}
+    .eye{position:absolute;right:8px;top:50%;translate:0 -50%;background:none;border:0;color:var(--mute);font:600 13px Barlow,sans-serif;cursor:pointer;padding:6px}
+    .auth .btn{border-radius:12px;padding:13px}
+    .auth button:disabled{opacity:.6;cursor:wait}
+    .auth .google{display:flex;align-items:center;justify-content:center;gap:10px;background:#fff;color:#1f1f1f}
+    .or{display:flex;align-items:center;gap:10px;color:var(--mute);font-size:13px} .or::before,.or::after{content:"";flex:1;border-top:1px solid var(--line)}
+    .auth .alt{background:none;color:var(--txt);border:1px solid var(--line)}
+    .auth .link{background:none;border:0;color:var(--gold);font:inherit;cursor:pointer}
+    .auth .link:hover{text-decoration:underline}
+    #message{margin-top:14px;min-height:22px}
+  </style>
+</head>
+<body>
+  <div class="blob a"></div><div class="blob b"></div>
+  <main class="auth">
+    <h1>Taraji <b>Minigames</b></h1>
+    <p class="sub">Log in and play ⚽</p>
+
+    <section data-view="login" hidden>
+      <form id="login-form">
+        <input name="login" placeholder="Username or email" aria-label="Username or email" autocomplete="username" required>
+        <input name="password" type="password" placeholder="Password" aria-label="Password" autocomplete="current-password" required>
+        <button class="btn" type="submit">Log in</button>
+      </form>
+      <div class="or">or</div>
+      <button class="btn google" type="button" id="google"><img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg" alt="" width="20" height="20">Continue with Google</button>
+      <button class="link" type="button" id="forgot">Forgot password?</button>
+      <button class="link" type="button" data-show="signup">No account? Create one</button>
+    </section>
+
+    <section data-view="signup" hidden>
+      <form id="signup-form">
+        <input name="username" placeholder="Username" aria-label="Username" autocomplete="username" required>
+        <input name="email" type="email" placeholder="Email" aria-label="Email" autocomplete="email" required>
+        <input name="password" type="password" placeholder="Password (6+ characters)" aria-label="Password" autocomplete="new-password" minlength="6" required>
+        <button class="btn" type="submit">Create account</button>
+      </form>
+      <button class="link" type="button" data-show="login">Back to log in</button>
+    </section>
+
+    <section data-view="verify" hidden>
+      <p>Confirm your email: we sent a link to <b id="verify-email"></b>.</p>
+      <button class="btn" type="button" id="verified">I confirmed my email</button>
+      <button class="btn alt" type="button" id="resend">Send the email again</button>
+      <button class="link" type="button" data-logout>Use another account</button>
+    </section>
+
+    <section data-view="username" hidden>
+      <p>Choose your username to finish.</p>
+      <form id="username-form">
+        <input name="username" placeholder="Username" aria-label="Username" required>
+        <button class="btn" type="submit">Continue</button>
+      </form>
+      <button class="link" type="button" data-logout>Use another account</button>
+    </section>
+
+    <p id="message" role="status"></p>
+  </main>
+  <script type="module" src="login.js"></script>
+  <script src="music.js"></script>
+  <script>
+    // bouton Show / Hide sur les mots de passe
+    document.querySelectorAll('input[type=password]').forEach((input) => {
+      const box = document.createElement('div'), eye = document.createElement('button');
+      box.className = 'field'; eye.className = 'eye'; eye.type = 'button'; eye.textContent = 'Show';
+      input.replaceWith(box); box.append(input, eye);
+      eye.onclick = () => { const hidden = input.type === 'password'; input.type = hidden ? 'text' : 'password'; eye.textContent = hidden ? 'Hide' : 'Show'; };
+    });
+    // la lumière du fond suit la souris
+    addEventListener('pointermove', (e) => {
+      document.body.style.setProperty('--x', e.clientX + 'px');
+      document.body.style.setProperty('--y', e.clientY + 'px');
+    });
+  </script>
+</body>
+</html>
