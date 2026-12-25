@@ -1,29 +1,46 @@
 /* Présentation du terrain et des interactions propres à Lineup Quiz. */
+
+/* ---------- Structure ---------- */
 #board { width: min(100%, 58rem); }
 .lineup-game { display: grid; gap: 1rem; width: 100%; }
 
+/* ---------- En-tête de page ---------- */
+.play__bar { display: flex; align-items: center; flex-wrap: wrap; gap: .8rem 1.1rem; }
+.play__back { display: inline-flex; align-items: center; gap: .35rem; color: var(--chalk-dim); font-weight: 700; }
+.play__back:hover { color: var(--gold); }
+.play__brand { display: flex; align-items: center; flex-wrap: wrap; gap: .4rem .55rem; margin: 0; font-family: var(--font-display); font-size: clamp(1.55rem,4vw,2.2rem); font-weight: 900; line-height: 1; text-transform: uppercase; }
+.play__mode { color: var(--gold); font-size: .66em; }
+
+/* ---------- Fiche du match ---------- */
 .match-header {
   padding: 1rem 1.1rem .9rem;
   border: 2px solid rgba(238,243,236,.72);
   border-radius: 16px;
   text-align: center;
-  background: rgba(18, 19, 25,.82);
+  background: rgba(18,19,25,.82);
   box-shadow: 5px 5px 0 rgba(0,0,0,.2);
 }
 .match-header__competition { margin: 0 0 .35rem; color: var(--gold); font-size: .78rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
 .match-header__teams { display: grid; grid-template-columns: minmax(0,1fr) auto minmax(0,1fr); align-items: center; gap: .65rem; }
-.match-header__team { font-family: var(--font-display); font-size: clamp(1.45rem,4vw,2.2rem); font-weight: 900; line-height: 1; overflow-wrap: anywhere; }
-.match-header__score { padding: .3rem .55rem; border-radius: 9px; color: var(--ink); background: var(--gold); font-family: var(--font-display); font-size: 1.55rem; line-height: 1; }
+.match-header__team { display: grid; justify-items: center; align-self: start; gap: .45rem; font-family: var(--font-display); font-size: clamp(1.45rem,4vw,2.2rem); font-weight: 900; line-height: 1; overflow-wrap: anywhere; }
+.match-header__score { max-width: 6.5em; padding: .3rem .55rem; border-radius: 9px; color: var(--ink); background: var(--gold); font-family: var(--font-display); font-size: 1.55rem; line-height: 1; text-align: center; }
 .match-header__details { margin: .55rem 0 0; color: var(--chalk-dim); font-size: .88rem; }
 .match-header__target { margin: .55rem 0 0; font-weight: 700; font-size: .9rem; }
 
+/* ---------- Logos des clubs ---------- */
+.club-logo { display: grid; place-items: center; width: clamp(3.2rem,12vw,4.2rem); height: clamp(3.2rem,12vw,4.2rem); aspect-ratio: 1; border: 2px dashed rgba(238,243,236,.45); border-radius: 50%; font-size: 1.1rem; color: var(--chalk-dim); }
+.club-logo.has-image { border: 0; border-radius: 0; background: none; }
+.club-logo :is(img, canvas) { display: block; width: clamp(3.2rem,12vw,4.2rem); height: clamp(3.2rem,12vw,4.2rem); object-fit: contain; }
+
+/* ---------- Statistiques ---------- */
 .game-stats { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .45rem; }
-.game-stats__item { min-width: 0; display: grid; gap: .12rem; padding: .55rem .65rem; border: 1px solid rgba(238,243,236,.22); border-radius: 11px; background: rgba(18, 19, 25,.8); text-align: center; }
+.game-stats__item { min-width: 0; display: grid; gap: .12rem; padding: .55rem .65rem; border: 1px solid rgba(238,243,236,.22); border-radius: 11px; background: rgba(18,19,25,.8); text-align: center; }
 .game-stats__label { color: var(--chalk-dim); font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
 .game-stats__value { overflow: hidden; color: var(--gold); font-family: var(--font-display); font-size: 1.45rem; line-height: 1.05; text-overflow: ellipsis; white-space: nowrap; }
 .game-stats__item.is-urgent { border-color: var(--red); background: rgba(217,31,43,.18); }
 .game-stats__item.is-urgent .game-stats__value { color: #ff9ea3; }
 
+/* ---------- Terrain ---------- */
 .pitch-section { display: grid; gap: .45rem; }
 .pitch-section__heading { display: flex; align-items: baseline; justify-content: space-between; padding: 0 .2rem; }
 .pitch-section__title { margin: 0; font-family: var(--font-display); font-size: 1.8rem; font-weight: 900; line-height: 1; text-transform: uppercase; }
@@ -48,13 +65,15 @@
 .pitch__box { position: absolute; left: 26%; width: 48%; height: 17%; border: 1.5px solid rgba(238,243,236,.7); }
 .pitch__box--top { top: 3.5%; border-top: 0; }
 .pitch__box--bottom { bottom: 3.5%; border-bottom: 0; }
+
+/* ---------- Cartes des joueurs ---------- */
 .player-slot {
   position: absolute;
   z-index: 2;
   display: grid;
   place-content: center;
   gap: .08rem;
-  width: clamp(2.9rem, 10vw, 4.35rem);
+  width: clamp(3.35rem, 9vw, 4.55rem);
   min-height: clamp(2.45rem, 8vw, 3.5rem);
   padding: .25rem .16rem;
   border: 2px solid var(--chalk);
@@ -69,15 +88,17 @@
 }
 .player-slot:hover:not(:disabled) { transform: translate(-50%,-55%); box-shadow: 3px 6px 0 rgba(0,0,0,.35); }
 .player-slot:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
-.player-slot__name { display: block; max-width: 100%; font-size: clamp(.62rem, 2.2vw, .78rem); font-weight: 800; line-height: 1.05; overflow-wrap: anywhere; }
+.player-slot__name { display: block; max-width: 100%; font-size: clamp(.56rem, 1.65vw, .73rem); font-weight: 800; line-height: 1.05; overflow-wrap: normal; word-break: normal; hyphens: none; }
 .player-slot__role { display: block; font-size: .55rem; font-weight: 800; opacity: .7; }
 .player-slot.is-hidden { color: var(--chalk); background: var(--red); }
 .player-slot.is-hidden .player-slot__name { font-family: var(--font-display); font-size: 1.65rem; }
 .player-slot.is-selected { outline: 3px solid var(--chalk); outline-offset: 2px; background: #fff; }
 .player-slot.is-found { color: var(--ink); background: #9ce7b0; border-color: #d9ffe2; }
+.player-slot.is-missed { color: var(--chalk); background: var(--red-deep); border-style: dashed; }
 .player-slot:disabled { cursor: default; opacity: 1; }
 
-.answer-panel { width: min(100%, 35rem); margin: 0 auto; padding: 1rem; border: 1px solid rgba(238,243,236,.35); border-radius: 15px; background: rgba(18, 19, 25,.88); }
+/* ---------- Panneau de réponse ---------- */
+.answer-panel { width: min(100%, 35rem); margin: 0 auto; padding: 1rem; border: 1px solid rgba(238,243,236,.35); border-radius: 15px; background: rgba(18,19,25,.88); }
 .answer-panel__selected { margin: 0 0 .75rem; color: var(--gold); font-weight: 800; }
 .answer-panel .field__label { display: block; margin-bottom: .4rem; }
 .answer-panel .field__input { font-size: 1rem; }
@@ -92,38 +113,7 @@
 .suggestions__item:hover, .suggestions__item:focus-visible { border-color: var(--gold); background: rgba(244,196,48,.16); outline: none; }
 .suggestions__empty { margin: .3rem 0; color: var(--chalk-dim); font-size: .9rem; }
 
-@media (min-width: 700px) {
-  .lineup-game { gap: 1.1rem; }
-  .pitch { aspect-ratio: 1.15 / 1; }
-  .game-stats { grid-template-columns: repeat(3,minmax(0,1fr)); }
-}
-@media (max-width: 390px) {
-  .match-header { padding-inline: .65rem; }
-  .match-header__team { font-size: 1.35rem; }
-  .game-stats__item { padding-inline: .35rem; }
-  .game-stats__value { font-size: 1.25rem; }
-  .player-slot { width: 2.65rem; min-height: 2.25rem; border-radius: 8px; }
-  .player-slot__name { font-size: .59rem; }
-}
-@media (min-width: 700px) {
-  .game-stats--online { grid-template-columns: repeat(5,minmax(0,1fr)); }
-}
-
-/* En-tête de jeu et lisibilité des noms sur les petits écrans. */
-.play__bar { display: flex; align-items: center; flex-wrap: wrap; gap: .8rem 1.1rem; }
-.play__back { display: inline-flex; align-items: center; gap: .35rem; color: var(--chalk-dim); font-weight: 700; }
-.play__back:hover { color: var(--gold); }
-.play__brand { display: flex; align-items: center; flex-wrap: wrap; gap: .4rem .55rem; margin: 0; font-family: var(--font-display); font-size: clamp(1.55rem,4vw,2.2rem); font-weight: 900; line-height: 1; text-transform: uppercase; }
-.play__mode { color: var(--gold); font-size: .66em; }
-.player-slot { width: clamp(3.35rem, 9vw, 4.55rem); }
-.player-slot__name { overflow-wrap: normal; word-break: normal; hyphens: none; font-size: clamp(.56rem, 1.65vw, .73rem); }
-@media (max-width: 390px) {
-  .player-slot { width: clamp(3.25rem, 15vw, 3.75rem); min-height: 2.4rem; }
-  .player-slot__name { font-size: .57rem; }
-}
-
-/* ---------- Fin de partie : voir ma compo ---------- */
-.player-slot.is-missed { color: var(--chalk); background: var(--red-deep); border-style: dashed; }
+/* ---------- Fin de partie ---------- */
 .lineup-game.is-ended .answer-panel > :is(.field__label, .field__input, .suggestions, .answer-panel__actions) { display: none; }
 .legend { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem 1.1rem; margin: .3rem 0 0; padding: 0; list-style: none; font-size: .85rem; color: var(--chalk-dim); }
 .legend__item { display: flex; align-items: center; gap: .4rem; }
@@ -144,15 +134,36 @@
 @keyframes confetti-fall { to { translate: 0 105vh; rotate: 700deg; } }
 @media (prefers-reduced-motion: reduce) { .player-slot.just-found, .player-slot.is-wrong { animation: none; } }
 
-/* ---------- Logos des clubs ---------- */
-.match-header__team { display: grid; justify-items: center; align-self: start; gap: .45rem; }
-.club-logo { display: grid; place-items: center; width: clamp(3.2rem, 12vw, 4.2rem); aspect-ratio: 1; border: 2px dashed rgba(238,243,236,.45); border-radius: 50%; font-size: 1.1rem; color: var(--chalk-dim); }
-.club-logo { height: clamp(3.2rem, 12vw, 4.2rem); }
-.club-logo.has-image { border: 0; border-radius: 0; background: none; }
-.club-logo :is(img, canvas) { display: block; width: clamp(3.2rem, 12vw, 4.2rem); height: clamp(3.2rem, 12vw, 4.2rem); object-fit: contain; }
-/* Petits écrans : un score long (tirs au but) ne doit pas couper les noms. */
-.match-header__score { max-width: 6.5em; text-align: center; }
+/* ---------- Grand écran (PC) ---------- */
+@media (min-width: 700px) {
+  .lineup-game { gap: 1.1rem; }
+  .pitch { aspect-ratio: 1.15 / 1; }
+  .game-stats--online { grid-template-columns: repeat(5,minmax(0,1fr)); }
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 699px) {
+  .lineup-game { padding-bottom: 4.5rem; } /* place pour le bouton Sound */
+
+  /* Hauteur mobile : se change ici seulement */
+  .lineup-game .pitch {
+    aspect-ratio: auto;
+    height: 450px; /* toul el terrain fil mobile */
+    max-height: none;
+  }
+
+  .lineup-game .player-slot { width: clamp(3rem, 15vw, 3.6rem); min-height: 2.6rem; padding: .2rem .1rem; border-radius: 8px; }
+  .lineup-game .player-slot__name { font-size: .57rem; }
+  .lineup-game .player-slot.is-hidden .player-slot__name { font-size: 1.4rem; }
+}
+
 @media (max-width: 480px) {
   .match-header__team { font-size: 1.15rem; overflow-wrap: break-word; }
   .match-header__score { font-size: 1.3rem; }
+}
+
+@media (max-width: 390px) {
+  .match-header { padding-inline: .65rem; }
+  .game-stats__item { padding-inline: .35rem; }
+  .game-stats__value { font-size: 1.25rem; }
 }
