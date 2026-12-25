@@ -1,0 +1,23 @@
+/* banner + badge + mobile */
+.hero{display:block;padding:0}
+.banner{display:block;width:100%;height:auto;aspect-ratio:12/5;object-fit:cover}
+.badge-done{display:block;width:max-content;margin:0 auto 10px;padding:5px 14px;border:1px solid #3ecf7a;border-radius:99px;background:#123d27;color:#7df0ab;font:700 14px Barlow,sans-serif}
+.card>.badge-done{margin-top:auto}
+.card>.badge-done+.btn{margin-top:0}
+.art img{width:84px;height:84px;object-fit:contain}
+img,svg,canvas,table{max-width:100%}
+@media(max-width:600px){
+  header .wrap,.nav{justify-content:center;padding-inline:12px}
+  header nav,.nav__links{order:3;width:100%;display:flex;justify-content:center;flex-wrap:wrap;gap:6px 18px}
+  .me-chip span{display:none}
+  .games,.cards,.layout{grid-template-columns:minmax(0,1fr)!important}
+  input,select{font-size:16px!important;max-width:100%}
+  .btn,.filters button{min-height:44px}
+}
+
+/* banner : animation + hover */
+.hero{animation:banner-in .8s ease backwards}
+.banner{transition:scale .6s ease,filter .6s ease}
+.hero:hover .banner{scale:1.05;filter:brightness(1.12) saturate(1.15)}
+@keyframes banner-in{from{opacity:0;scale:.96}}
+@media(prefers-reduced-motion:reduce){.hero{animation:none}.hero:hover .banner{scale:none}}

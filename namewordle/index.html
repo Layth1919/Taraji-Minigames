@@ -7,24 +7,24 @@
   <script src="../music.js" defer></script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Name Wordle</title>
+  <link rel="icon" type="image/png" href="../favicon.png?v=3">
   <meta name="description" content="Guess the player, letter by letter.">
   <meta name="theme-color" content="#121319">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800;900&family=Barlow:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="icon" href="logo.png" type="image/png">
   <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../mobile.css">
 </head>
 <body>
   <nav class="nav">
-    <a class="nav__brand" href="../index.html"><img src="logo.png" alt="" width="40" height="40"><span>TARAJI <b>MINIGAMES</b></span></a>
-    <div class="nav__links"><a href="../index.html#games">Games</a><a href="../index.html#leaderboard">Leaderboard</a><a href="#">Trophies</a><a href="#">Curva Sud</a></div>
-    <span class="nav__pill">1919</span>
+    <a class="nav__brand" href="../index.html"><img class="brand-logo" src="../logo.png" alt="Taraji Minigames"></a>
+    <div class="nav__links"><a href="../index.html#games">Games</a><a href="../index.html#leaderboard">Leaderboard</a><a href="../profile.html#trophies">Trophies</a><a href="#">Curva Sud</a></div>
   </nav>
   <main class="menu">
     <a class="back" href="../index.html">← Back to Games / Name Wordle</a>
-    <img src="logo.png" alt="" width="72" height="72">
+    <img class="menu-logo" src="../logo.png" alt="Taraji Minigames">
     <h1 class="panel__title">Name Wordle</h1>
     <p>Guess the player, letter by letter.</p>
     <div class="cards">
@@ -32,21 +32,21 @@
         <h2>📅 Daily</h2>
         <span class="badge">One challenge a day</span>
         <p>One player, the same for everyone. A new one every day.</p>
-        <span class="art" aria-hidden="true"><svg viewBox="0 0 120 100" height="100" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="26" y="16" width="68" height="72" rx="10" fill="#121319" stroke="#ffcc12" stroke-width="4"/><path d="M26 36h68" stroke="#ffcc12" stroke-width="4"/><path d="M42 9v14M78 9v14" stroke="#f5f3ee" stroke-width="6"/><path d="M60 44l6 12 13 2-10 9 3 13-12-7-12 7 3-13-10-9 13-2z" fill="#ffcc12"/></svg></span>
+        <span class="art" aria-hidden="true"><img src="../icons/wordle.svg" alt=""></span>
         <span class="go">Play daily</span>
       </a>
       <a class="card-mode card-mode--solo" href="game.html">
         <h2>⚡ Solo</h2>
         <span class="badge">Unlimited practice</span>
         <p>A new random player every round.</p>
-        <span class="art" aria-hidden="true"><svg viewBox="0 0 120 100" height="100" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="68" cy="50" r="34" fill="#f5f3ee"/><path d="M68 37l12 9-5 14H61l-5-14z" fill="#121319"/><path d="M68 37V17M80 46l20-7M75 60l12 18M61 60L49 78M56 46l-20-7" stroke="#121319" stroke-width="3"/><path d="M6 34h20M2 50h24M6 66h20" stroke="#ffcc12" stroke-width="5"/></svg></span>
+        <span class="art" aria-hidden="true"><img src="../icons/wordle.svg" alt=""></span>
         <span class="go">Play solo</span>
       </a>
       <a class="card-mode card-mode--online" href="online.html">
         <h2>⚔️ Online</h2>
         <span class="badge">Live duel</span>
         <p>Up to 10 players, same name, 15 tries.</p>
-        <span class="art" aria-hidden="true"><span class="vs">VS</span></span>
+        <span class="art" aria-hidden="true"><img src="../icons/wordle.svg" alt=""></span>
         <span class="go">Play online</span>
       </a>
     </div>

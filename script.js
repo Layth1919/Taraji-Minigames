@@ -21,24 +21,26 @@ function save(key, value) {
 const dayKey = (date = new Date()) => 'taraji-' + date.toDateString();
 const yesterday = () => { const d = new Date(); d.setDate(d.getDate() - 1); return dayKey(d); };
 
+// les dailies terminés sont enregistrés par auth.js (date de Tunis)
+const tunisDay = () => new Intl.DateTimeFormat('en-CA', {timeZone: 'Africa/Tunis'}).format(new Date());
+const readDone = () => load('done.' + load('done.uid', '') + '.' + tunisDay(), []);
 let today = dayKey();
-let done = load(today, []);
+let done = readDone();
 let filter = 'All';
 
 function render() {
   $('games').innerHTML = GAMES.filter(g => filter === 'All' || g.cat === filter).map(g => {
     const ok = done.includes(g.id);
     return `<article class="card ${ok ? 'done' : ''}"><img class="icon" src="${g.icon}" alt="" width="64" height="64"><h3>${g.name}</h3><p>${g.text}</p>
-      <a class="btn ${g.link === '#' ? 'soon' : ''}" href="${g.link}" data-game="${g.id}">${g.link === '#' ? 'Coming soon' : ok ? 'Completed ✓' : 'Play now'}</a></article>`;
+      ${ok ? '<span class="badge-done">✓ Completed</span>' : ''}<a class="btn ${g.link === '#' ? 'soon' : ''}" href="${g.link}" data-game="${g.id}">${g.link === '#' ? 'Coming soon' : 'Play now'}</a></article>`;
   }).join('');
 
-  $('count').textContent = `${done.length}/${GAMES.length} games completed`;
-  $('fill').style.width = done.length / GAMES.length * 100 + '%';
+  if (done.length) keepStreak();
+  $('count').textContent = `${done.length}/4 games completed`;
+  $('fill').style.width = done.length / 4 * 100 + '%';
 }
 
-function markDone(id) {
-  if (!done.includes(id)) done.push(id);
-  save(today, done);
+function keepStreak() {
   const streak = load('taraji-streak', {days: 0, last: ''});
   if (streak.last !== today) {
     save('taraji-streak', {days: streak.last === yesterday() ? streak.days + 1 : 1, last: today});
@@ -78,42 +80,24 @@ document.addEventListener('click', e => {
     e.preventDefault();
     return toast(`${game.name}: coming soon`);
   }
-  markDone(game.id);
   if (el.tagName !== 'A') location.href = game.link;
-  else setTimeout(render);
+  
 });
 
-const heroButton = document.querySelector('.hero .btn');
-heroButton.href = GAMES.find(g => g.id === 'missing11').link;
-
-// shirts: [left %, top %]
-[[50,9],[30,25],[70,25],[15,42],[50,40],[85,42],[30,61],[70,61],[18,79],[82,79],[50,87]].forEach(([x, y], i) => {
-  const shirt = document.createElement('button');
-  shirt.className = 'shirt' + (i === 10 ? ' gk' : '');
-  shirt.style.left = x + '%';
-  shirt.style.top = y + '%';
-  shirt.style.animationDelay = i * 60 + 'ms';
-  shirt.dataset.game = 'missing11';
-  shirt.setAttribute('aria-label', `Player ${i + 1}: play Missing 11`);
-  $('pitch').appendChild(shirt);
-});
 
 function tick() {
   // new day while the page is open: reset without reloading
   if (dayKey() !== today) {
     today = dayKey();
-    done = load(today, []);
+    done = readDone();
     render();
   }
-  const now = new Date(), end = new Date(now);
-  end.setHours(24, 0, 0, 0);
-  const t = Math.floor((end - now) / 1000);
-  $('timer').textContent = [t / 3600, t / 60 % 60, t % 60].map(n => String(Math.floor(n)).padStart(2, '0')).join(':');
 }
 
 // refresh the cards when the player comes back from a game
-window.addEventListener('pageshow', () => { done = load(today, []); render(); });
+window.addEventListener('pageshow', () => { done = readDone(); render(); });
 
 setInterval(tick, 1000);
 tick();
 render();
+window.addEventListener('daily-done', () => { done = readDone(); render(); });

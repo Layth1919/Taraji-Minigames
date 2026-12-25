@@ -30,8 +30,22 @@ function toLogin() {
 }
 
 // Les jeux ajoutent leur score Daily ici : (window.dailyScores ||= []).push([jeu, score])
+function markDaily(uid, game) {
+  try {
+    const id = game === "careerpath" ? "career" : game;
+    const day = new Intl.DateTimeFormat("en-CA", { timeZone: "Africa/Tunis" }).format(new Date());
+    const key = "done." + uid + "." + day;
+    const list = JSON.parse(localStorage.getItem(key) || "[]");
+    if (!list.includes(id)) localStorage.setItem(key, JSON.stringify([...list, id]));
+    window.dispatchEvent(new Event("daily-done"));
+  } catch (e) {}
+}
+
 function sendScores(uid, name) {
+  try { localStorage.setItem("done.uid", JSON.stringify(uid)); } catch (e) {}
+  window.dispatchEvent(new Event("daily-done"));
   const send = ([game, score]) => {
+    markDaily(uid, game);
     const day = new Intl.DateTimeFormat("en-CA", { timeZone: "Africa/Tunis", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
     // les règles refusent un 2e score pour le même jeu le même jour
     set(ref(db, "scores/" + uid + "/" + day + "/" + game), { score: Math.max(0, Math.round(score)), name, at: serverTimestamp() })

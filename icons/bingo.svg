@@ -1,1 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect x="8" y="8" width="14" height="14" rx="3" fill="#ffcc12"/><rect x="8" y="25" width="14" height="14" rx="3" fill="#c8102e"/><rect x="8" y="42" width="14" height="14" rx="3" fill="#c8102e"/><rect x="25" y="8" width="14" height="14" rx="3" fill="#c8102e"/><rect x="25" y="25" width="14" height="14" rx="3" fill="#ffcc12"/><rect x="25" y="42" width="14" height="14" rx="3" fill="#c8102e"/><rect x="42" y="8" width="14" height="14" rx="3" fill="#c8102e"/><rect x="42" y="25" width="14" height="14" rx="3" fill="#c8102e"/><rect x="42" y="42" width="14" height="14" rx="3" fill="#ffcc12"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="1024" height="1024" fill="none">
+  <defs>
+    <linearGradient id="pitchGrad" x1="8" y1="8" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D41132"/>
+      <stop offset="55%" stop-color="#9E0B22"/>
+      <stop offset="100%" stop-color="#690616"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF099"/>
+      <stop offset="55%" stop-color="#FACC15"/>
+      <stop offset="100%" stop-color="#D99B00"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Squircle Frame -->
+  <rect x="6" y="6" width="116" height="116" rx="26" fill="url(#pitchGrad)" stroke="url(#goldGrad)" stroke-width="4"/>
+
+  <!-- Subtle Pitch Markings -->
+  <line x1="6" y1="64" x2="122" y2="64" stroke="#FACC15" stroke-width="1.6" stroke-opacity="0.35"/>
+  <rect x="38" y="6" width="52" height="14" rx="2" stroke="#FACC15" stroke-width="1.6" stroke-opacity="0.35"/>
+  <rect x="38" y="108" width="52" height="14" rx="2" stroke="#FACC15" stroke-width="1.6" stroke-opacity="0.35"/>
+
+  <!-- Inner Card -->
+  <rect x="18" y="18" width="92" height="92" rx="12" fill="#7A091B" fill-opacity="0.65" stroke="url(#goldGrad)" stroke-width="2.8"/>
+
+  <!-- Header -->
+  <text x="64" y="38" text-anchor="middle" fill="url(#goldGrad)" stroke="#090A0F" stroke-width="1.2" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="18" letter-spacing="1.5">BINGO</text>
+
+  <!-- 3x3 Bingo Grid -->
+  <!-- Row 1 -->
+  <rect x="26" y="45" width="22" height="18" rx="4" fill="#FACC15" stroke="#090A0F" stroke-width="1.6"/>
+  <circle cx="37" cy="54" r="5" fill="#FFFFFF" stroke="#090A0F" stroke-width="1.2"/>
+  <polygon points="37,51 39,53 38,56 36,56 35,53" fill="#090A0F"/>
+
+  <rect x="53" y="45" width="22" height="18" rx="4" fill="#FFF7D6" stroke="#090A0F" stroke-width="1.6"/>
+  <polygon points="64,48 66,52 70,52 67,55 68,59 64,57 60,59 61,55 58,52 62,52" fill="#FACC15" stroke="#090A0F" stroke-width="1"/>
+
+  <rect x="80" y="45" width="22" height="18" rx="4" fill="#FACC15" stroke="#090A0F" stroke-width="1.6"/>
+  <rect x="86" y="49" width="6" height="9" rx="1" fill="#D41132" stroke="#090A0F" stroke-width="1"/>
+  <rect x="90" y="50" width="6" height="9" rx="1" fill="#FFE066" stroke="#090A0F" stroke-width="1"/>
+
+  <!-- Row 2 -->
+  <rect x="26" y="66" width="22" height="18" rx="4" fill="#FFF7D6" stroke="#090A0F" stroke-width="1.6"/>
+  <circle cx="37" cy="75" r="4.5" fill="none" stroke="#090A0F" stroke-width="1.5"/>
+  <line x1="37" y1="70.5" x2="37" y2="79.5" stroke="#090A0F" stroke-width="1.2"/>
+
+  <!-- Center Free Space (Soccer Ball) -->
+  <rect x="53" y="66" width="22" height="18" rx="4" fill="#10B981" stroke="#090A0F" stroke-width="1.6"/>
+  <circle cx="64" cy="75" r="7" fill="#FFFFFF" stroke="#090A0F" stroke-width="1.4"/>
+  <polygon points="64,71 67.5,73.5 66,77.5 62,77.5 60.5,73.5" fill="#090A0F"/>
+
+  <rect x="80" y="66" width="22" height="18" rx="4" fill="#FFF7D6" stroke="#090A0F" stroke-width="1.6"/>
+  <path d="M87 79 V71 H95 V79" stroke="#090A0F" stroke-width="1.5" fill="none"/>
+  <line x1="87" y1="75" x2="95" y2="75" stroke="#090A0F" stroke-width="1" stroke-opacity="0.5"/>
+
+  <!-- Row 3 -->
+  <rect x="26" y="87" width="22" height="18" rx="4" fill="#FACC15" stroke="#090A0F" stroke-width="1.6"/>
+  <path d="M33 93 H41 L39 98 H35 Z" fill="#FFF099" stroke="#090A0F" stroke-width="1.1"/>
+  <rect x="35.5" y="98" width="3" height="2.5" fill="#090A0F"/>
+
+  <rect x="53" y="87" width="22" height="18" rx="4" fill="#FFF7D6" stroke="#090A0F" stroke-width="1.6"/>
+  <circle cx="64" cy="96" r="5" fill="#FFFFFF" stroke="#090A0F" stroke-width="1.2"/>
+  <polygon points="64,93 66,95 65,98 63,98 62,95" fill="#090A0F"/>
+
+  <rect x="80" y="87" width="22" height="18" rx="4" fill="#FACC15" stroke="#090A0F" stroke-width="1.6"/>
+  <polygon points="91,90 93,94 97,94 94,97 95,101 91,99 87,101 88,97 85,94 89,94" fill="#FFFFFF" stroke="#090A0F" stroke-width="1"/>
+</svg>

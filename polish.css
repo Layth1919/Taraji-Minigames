@@ -55,8 +55,8 @@ img,svg{max-width:100%}
   header .pill,.nav__pill{display:none}
   header .logo{font-size:22px}
   .me-chip span{max-width:9ch}
+  .pitch{height:450px}
   .hero{padding:14px;margin-top:14px}
-  .pitch{height:230px}
   .hero .btn{display:block}
   #filters{flex-wrap:nowrap;overflow-x:auto;margin:16px 0;padding:3px}
   #filters button{flex:none}
@@ -70,3 +70,12 @@ img,svg{max-width:100%}
 }
 @media(max-width:360px){.games{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* logo */
+.brand-logo,.play .play__logo{object-fit:contain;transition:scale .2s}
+header .logo img.brand-logo,.nav .nav__brand img.brand-logo{width:auto;height:72px}
+.auth h1 .brand-logo{width:min(340px,90%);height:auto}
+.play .play__logo{width:auto;height:52px;vertical-align:middle}
+a:hover>.brand-logo{scale:1.05}
+@media(max-width:600px){header .logo img.brand-logo,.nav .nav__brand img.brand-logo{height:54px}.play .play__logo{height:40px}}
+.menu img.menu-logo{width:min(380px,85%);height:auto;margin-inline:auto}
